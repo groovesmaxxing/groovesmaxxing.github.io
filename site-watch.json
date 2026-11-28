@@ -1,80 +1,80 @@
 {
- "generated": "2026-11-28T16:23:38Z",
+ "generated": "2026-11-28T22:35:09Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 143,
+   "ms": 179,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 82,
+   "ms": 178,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 76,
+   "ms": 117,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 161,
+   "ms": 149,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 340,
+   "ms": 194,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 178,
+   "ms": 179,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 140,
+   "ms": 152,
    "state": "ok",
    "note": "generated 2026-11-27"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 434,
+   "ms": 124,
    "state": "ok",
    "note": "generated 2026-11-27"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 136,
+   "ms": 155,
    "state": "ok",
-   "note": "generated 2026-11-27T19:04:04"
+   "note": "generated 2026-11-28T17:38:48"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 89,
+   "ms": 304,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 73,
+   "ms": 105,
    "state": "ok",
    "note": null
   }
@@ -82,7 +82,7 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 51,
+  "ms": 227,
   "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
@@ -97,8 +97,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-27T19:04:32Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46053686745",
+    "at": "2026-11-28T17:39:29Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46171390208",
     "state": "ok"
    },
    {
@@ -107,8 +107,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-27T22:39:16Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46077923507",
+    "at": "2026-11-28T21:41:18Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46192833941",
     "state": "ok"
    },
    {
@@ -117,8 +117,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-27T19:39:04Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46058042560",
+    "at": "2026-11-28T18:25:06Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46175692464",
     "state": "ok"
    },
    {
@@ -127,8 +127,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-11-27T19:05:15Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46054069483",
+    "at": "2026-11-28T17:40:13Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46171645131",
     "state": "ok"
    },
    {
@@ -137,8 +137,8 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-28T10:51:29Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46137124185",
+    "at": "2026-11-28T18:41:49Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46177231801",
     "state": "failed"
    },
    {
@@ -184,12 +184,12 @@
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-11-27, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-11-28, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-11-27, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-11-28, 0 days old"
    },
    {
     "state": "ok",
