@@ -1,80 +1,80 @@
 {
- "generated": "2026-11-29T03:15:11Z",
+ "generated": "2026-11-29T12:29:41Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 213,
+   "ms": 95,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 207,
+   "ms": 61,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 120,
+   "ms": 61,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 145,
+   "ms": 78,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 118,
+   "ms": 75,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 113,
+   "ms": 74,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 180,
+   "ms": 89,
    "state": "ok",
    "note": "generated 2026-11-27"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 135,
+   "ms": 65,
    "state": "ok",
    "note": "generated 2026-11-27"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 102,
+   "ms": 107,
    "state": "ok",
    "note": "generated 2026-11-28T17:38:48"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 213,
+   "ms": 141,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 125,
+   "ms": 63,
    "state": "ok",
    "note": null
   }
@@ -82,7 +82,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 1065,
+  "ms": 1098,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -90,10 +90,8 @@
   }
  },
  "workflows": {
-  "state": "failed",
-  "failed": [
-   "recognizer uptime"
-  ],
+  "state": "ok",
+  "failed": [],
   "runs": [
    {
     "name": "events radar sweep",
@@ -138,12 +136,12 @@
    {
     "name": "recognizer uptime",
     "status": "completed",
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-29T00:14:49Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46205438899",
-    "state": "failed"
+    "at": "2026-11-29T07:40:20Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46239043007",
+    "state": "ok"
    },
    {
     "name": "site check",
@@ -228,5 +226,5 @@
   ]
  },
  "state": "wrong",
- "summary": "recognizer up; failed workflows: recognizer uptime; freshness fail"
+ "summary": "recognizer up; freshness fail"
 }
