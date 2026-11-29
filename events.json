@@ -1,6 +1,34 @@
 {
- "generated": "2026-11-28T22:35:09Z",
+ "generated": "2026-11-29T03:15:11Z",
  "events": [
+  {
+   "at": "2026-11-29T03:15:11Z",
+   "what": "recognizer",
+   "from": "down",
+   "to": "up",
+   "detail": "1065 ms"
+  },
+  {
+   "at": "2026-11-29T03:15:11Z",
+   "what": "freshness F-18",
+   "from": "ok",
+   "to": "warn",
+   "detail": "friday.html carries the newest week: 2026-11-20, 9 days old"
+  },
+  {
+   "at": "2026-11-29T03:15:11Z",
+   "what": "freshness F-42",
+   "from": "warn",
+   "to": "fail",
+   "detail": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-11-07, 22 days old (limit 21)"
+  },
+  {
+   "at": "2026-11-29T03:15:11Z",
+   "what": "site watch",
+   "from": "down",
+   "to": "wrong",
+   "detail": "recognizer up; failed workflows: recognizer uptime; freshness fail"
+  },
   {
    "at": "2026-11-28T16:23:38Z",
    "what": "recognizer",
