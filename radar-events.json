@@ -1,35 +1,8 @@
 {
-"generated": "2026-11-29T17:57:54+00:00",
+"generated": "2026-11-30T22:44:58+00:00",
 "artist_count": 704,
-"artists_with_events": 117,
+"artists_with_events": 121,
 "events": [
-{
-"date": "2026-11-29",
-"event": "JOHN SUMMIT - CTRL ESCAPE ARENA TOUR",
-"venue": "Barclays Center",
-"city": "Brooklyn",
-"region": "NY",
-"url": "https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tour-brooklyn-new-york-11-29-2026/event/300064BA7F8B1EA7",
-"artist": "Jackie Hollander"
-},
-{
-"date": "2026-11-29",
-"event": "JOHN SUMMIT - CTRL ESCAPE ARENA TOUR",
-"venue": "Barclays Center",
-"city": "Brooklyn",
-"region": "NY",
-"url": "https://www.ticketmaster.com/john-summit-ctrl-escape-arena-tour-brooklyn-new-york-11-29-2026/event/300064BA7F8B1EA7",
-"artist": "John Summit"
-},
-{
-"date": "2026-11-29",
-"event": "LAYTON GIORDANI",
-"venue": "LONDON MUSIC HALL",
-"city": "London",
-"region": "ON",
-"url": "https://www.ticketweb.ca/event/layton-giordani-london-music-hall-tickets/14335304?REFERRAL_ID=tmfeed",
-"artist": "Layton Giordani"
-},
 {
 "date": "2026-12-02",
 "event": "John Summit",
@@ -272,6 +245,15 @@
 "region": "IL",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Ptae",
 "artist": "Rhye"
+},
+{
+"date": "2026-12-05",
+"event": "Sidepiece at Exit 206 - Ages 21+",
+"venue": "The Shop - Seattle",
+"city": "Seattle",
+"region": "WA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJ3_",
+"artist": "SIDEPIECE"
 },
 {
 "date": "2026-12-05",
@@ -551,6 +533,15 @@
 "region": "NY",
 "url": "https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F",
 "artist": "Fcukers"
+},
+{
+"date": "2026-12-18",
+"event": "SnowRow Festival Arosa | Weekend Pass (18.-20.12.2026)",
+"venue": "Arosa",
+"city": "Switzerland",
+"region": "CH",
+"url": "https://www.ticketmaster.ch/event/snowrow-festival-arosa-%7C-weekend-pass-18-20122026--tickets/1982622580?language=en-us",
+"artist": "Jansons"
 },
 {
 "date": "2026-12-18",
@@ -1076,6 +1067,15 @@
 },
 {
 "date": "2027-01-02",
+"event": "D.O.D",
+"venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
+"city": "Atlantic City",
+"region": "NJ",
+"url": "https://www.ticketweb.com/event/dod-ocean-casino-resort-tickets/15078863?REFERRAL_ID=tmfeed",
+"artist": "D.O.D"
+},
+{
+"date": "2027-01-02",
 "event": "Polo and Pan",
 "venue": "Berhta",
 "city": "Washington",
@@ -1271,6 +1271,15 @@
 "region": "NSW",
 "url": "https://www.moshtix.com.au/v2/event/tmrw-music-one-hit-pres-brighter-daze-sydney/201289",
 "artist": "Mousse T."
+},
+{
+"date": "2027-01-23",
+"event": "Bohemia Presents Shimza",
+"venue": "Bohemia Beach Club | FIVE Palm",
+"city": "Dubai",
+"region": "AE",
+"url": "https://www.ticketmaster.ae/event/bohemia-presents-shimza-tickets/1384690938",
+"artist": "Shimza"
 },
 {
 "date": "2027-01-24",
@@ -1487,6 +1496,24 @@
 "region": "BE",
 "url": "https://www.ticketmaster.be/event/john-summit--europe-ctrl-escape-arena-tour-tickets/206059935",
 "artist": "John Summit"
+},
+{
+"date": "2027-02-12",
+"event": "Insomniac x Tomorrowland: UNITY",
+"venue": "Sphere",
+"city": "Las Vegas",
+"region": "NV",
+"url": "https://www.ticketmaster.com/insomniac-x-tomorrowland-unity-las-vegas-nevada-02-12-2027/event/17006579CF6A207A",
+"artist": "ZHU"
+},
+{
+"date": "2027-02-13",
+"event": "Insomniac x Tomorrowland: UNITY",
+"venue": "Sphere",
+"city": "Las Vegas",
+"region": "NV",
+"url": "https://www.ticketmaster.com/insomniac-x-tomorrowland-unity-las-vegas-nevada-02-13-2027/event/17006579CF712083",
+"artist": "Alok"
 },
 {
 "date": "2027-02-13",
@@ -2606,6 +2633,24 @@
 },
 {
 "date": "2027-06-19",
+"event": "Daresbury Festival 2027",
+"venue": "Walton Hall and Gardens",
+"city": "Warrington",
+"region": "GB",
+"url": "https://www.universe.com/events/daresbury-festival-2027-tickets-FYM587?ref=ticketmaster",
+"artist": "Eats Everything"
+},
+{
+"date": "2027-06-19",
+"event": "Daresbury Festival 2027",
+"venue": "Walton Hall and Gardens",
+"city": "Warrington",
+"region": "GB",
+"url": "https://www.universe.com/events/daresbury-festival-2027-tickets-FYM587?ref=ticketmaster",
+"artist": "Horse Meat Disco"
+},
+{
+"date": "2027-06-19",
 "event": "Pete Tong Ibiza Classics - Thetford High Lodge",
 "venue": "High Lodge, Thetford Forest",
 "city": "Thetford",
@@ -2693,6 +2738,15 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/josh-baker-b2b-kettama-b2b-prospa-london-04-07-2027/event/3700653CA09C1F1E",
 "artist": "Prospa"
+},
+{
+"date": "2027-07-09",
+"event": "Badlands Music Festival With Disco Lines",
+"venue": "Badland's Tent",
+"city": "Calgary",
+"region": "AB",
+"url": "https://www.ticketweb.ca/event/badlands-music-festival-with-disco-badlands-tent-tickets/15078683",
+"artist": "Disco Lines"
 },
 {
 "date": "2027-07-11",
