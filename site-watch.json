@@ -1,93 +1,89 @@
 {
- "generated": "2026-11-30T02:39:04Z",
+ "generated": "2026-11-30T13:23:17Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 167,
+   "ms": 229,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 111,
+   "ms": 112,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 86,
+   "ms": 97,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 114,
+   "ms": 123,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 114,
+   "ms": 273,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 90,
+   "ms": 178,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 376,
+   "ms": 141,
    "state": "ok",
    "note": "generated 2026-11-30"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 204,
+   "ms": 130,
    "state": "ok",
    "note": "generated 2026-11-30"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 121,
+   "ms": 132,
    "state": "ok",
    "note": "generated 2026-11-29T17:57:54"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 122,
+   "ms": 147,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 106,
+   "ms": 113,
    "state": "ok",
    "note": null
   }
  ],
  "recognizer": {
-  "state": "up",
-  "code": 200,
-  "ms": 735,
-  "health": {
-   "status": "ok",
-   "version": "0.1.2",
-   "mail": true
-  }
+  "state": "down",
+  "code": 0,
+  "ms": 79,
+  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
   "state": "failed",
@@ -131,8 +127,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-11-30T02:03:16Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46338399578",
+    "at": "2026-11-30T03:17:44Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46346086019",
     "state": "ok"
    },
    {
@@ -141,8 +137,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-11-29T22:59:27Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46320771222",
+    "at": "2026-11-30T04:06:23Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46351105548",
     "state": "ok"
    },
    {
@@ -151,8 +147,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-11-30T02:03:48Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46338274672",
+    "at": "2026-11-30T03:18:24Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46345914920",
     "state": "ok"
    },
    {
@@ -161,8 +157,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-11-30T02:04:11Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46338274651",
+    "at": "2026-11-30T03:18:50Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/46345914883",
     "state": "ok"
    }
   ]
@@ -227,6 +223,6 @@
    }
   ]
  },
- "state": "wrong",
- "summary": "recognizer up; failed workflows: freshness; freshness fail"
+ "state": "down",
+ "summary": "recognizer down; failed workflows: freshness; freshness fail"
 }
