@@ -1,6 +1,20 @@
 {
- "generated": "2026-11-30T13:23:17Z",
+ "generated": "2026-12-01T04:10:23Z",
  "events": [
+  {
+   "at": "2026-12-01T04:10:23Z",
+   "what": "recognizer",
+   "from": "down",
+   "to": "up",
+   "detail": "636 ms"
+  },
+  {
+   "at": "2026-12-01T04:10:23Z",
+   "what": "site watch",
+   "from": "down",
+   "to": "wrong",
+   "detail": "recognizer up; failed workflows: freshness; freshness fail"
+  },
   {
    "at": "2026-11-30T13:23:17Z",
    "what": "recognizer",
