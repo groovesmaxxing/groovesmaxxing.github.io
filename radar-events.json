@@ -1,7 +1,7 @@
 {
-"generated": "2026-11-30T22:44:58+00:00",
+"generated": "2026-12-02T07:01:50+00:00",
 "artist_count": 704,
-"artists_with_events": 121,
+"artists_with_events": 122,
 "events": [
 {
 "date": "2026-12-02",
@@ -239,6 +239,15 @@
 },
 {
 "date": "2026-12-05",
+"event": "it's murph (18+)",
+"venue": "Bill Graham Civic Auditorium",
+"city": "San Francisco",
+"region": "CA",
+"url": "https://www.ticketmaster.com/its-murph-18-san-francisco-california-12-05-2026/event/1C0065043113836F",
+"artist": "Mindchatter"
+},
+{
+"date": "2026-12-05",
 "event": "Rhye",
 "venue": "Vic Theatre",
 "city": "Chicago",
@@ -263,15 +272,6 @@
 "region": "CA",
 "url": "https://www.ticketweb.com/event/san-pacho-time-nightclub-tickets/14384044",
 "artist": "San Pacho"
-},
-{
-"date": "2026-12-05",
-"event": "it's murph (18+)",
-"venue": "Bill Graham Civic Auditorium",
-"city": "San Francisco",
-"region": "CA",
-"url": "https://www.ticketmaster.com/its-murph-18-san-francisco-california-12-05-2026/event/1C0065043113836F",
-"artist": "Tobiahs"
 },
 {
 "date": "2026-12-05",
@@ -569,6 +569,15 @@
 "region": "CH",
 "url": "https://www.ticketmaster.ch/event/snowrow-festival-arosa-%7C-weekend-pass-18-20122026--tickets/1982622580?language=en-us",
 "artist": "Us Two"
+},
+{
+"date": "2026-12-19",
+"event": "Bohemia Presents Avangart Tabldot",
+"venue": "Bohemia Beach Club | FIVE Palm",
+"city": "Dubai",
+"region": "AE",
+"url": "https://www.ticketmaster.ae/event/bohemia-presents-avangart-tabldot-tickets/236386214",
+"artist": "Avangart Tabldot"
 },
 {
 "date": "2026-12-19",
@@ -1490,12 +1499,30 @@
 },
 {
 "date": "2027-02-12",
+"event": "James Hype",
+"venue": "Echostage",
+"city": "Washington",
+"region": "DC",
+"url": "https://www.ticketmaster.com/james-hype-washington-district-of-columbia-02-12-2027/event/1500657C0D0DD34E",
+"artist": "James Hype"
+},
+{
+"date": "2027-02-12",
 "event": "JOHN SUMMIT – EUROPE CTRL ESCAPE ARENA TOUR",
 "venue": "Vorst Nationaal/Forest National",
 "city": "Forest (Brussels)",
 "region": "BE",
 "url": "https://www.ticketmaster.be/event/john-summit--europe-ctrl-escape-arena-tour-tickets/206059935",
 "artist": "John Summit"
+},
+{
+"date": "2027-02-12",
+"event": "Josh Baker",
+"venue": "South Bank - Rainforest Green",
+"city": "South Brisbane",
+"region": "QLD",
+"url": "https://www.ticketmaster.com.au/josh-baker-south-brisbane-12-02-2027/event/25006577EE07BF7E",
+"artist": "Josh Baker"
 },
 {
 "date": "2027-02-12",
@@ -1787,6 +1814,15 @@
 },
 {
 "date": "2027-02-27",
+"event": "Glitterbox Bristol",
+"venue": "Electric Bristol",
+"city": "Bristol",
+"region": "GB",
+"url": "https://www.universe.com/events/glitterbox-bristol-tickets-9L562R?ref=ticketmaster",
+"artist": "Mousse T."
+},
+{
+"date": "2027-02-27",
 "event": "San Antonio Stock Show & Rodeo Finals Followed By Wade Bowen",
 "venue": "Frost Bank Center",
 "city": "San Antonio",
@@ -1867,6 +1903,15 @@
 "artist": "Mau P"
 },
 {
+"date": "2027-03-11",
+"event": "Igloofest Edmonton - 3-DAY PASS March 11-13 2027",
+"venue": "Fan Park at ICE District",
+"city": "Edmonton",
+"region": "AB",
+"url": "https://www.ticketmaster.ca/igloofest-edmonton-3day-pass-march-1113-edmonton-alberta-03-11-2027/event/1100657170501A25",
+"artist": "Cloonee"
+},
+{
 "date": "2027-03-12",
 "event": "D.O.D",
 "venue": "REBEL",
@@ -1883,6 +1928,15 @@
 "region": "VIC",
 "url": "https://www.moshtix.com.au/v2/event/glitterbox-melbourne-2027/200383",
 "artist": "Horse Meat Disco"
+},
+{
+"date": "2027-03-13",
+"event": "Igloofest Edmonton - Cloonee",
+"venue": "Fan Park at ICE District",
+"city": "Edmonton",
+"region": "AB",
+"url": "https://www.ticketmaster.ca/igloofest-edmonton-cloonee-edmonton-alberta-03-13-2027/event/11006571704C1A22",
+"artist": "Cloonee"
 },
 {
 "date": "2027-03-13",
@@ -2206,6 +2260,15 @@
 "city": "Indianapolis",
 "region": "IN",
 "url": "https://www.ticketmaster.com/elderbrook-heart-on-a-wire-tour-indianapolis-indiana-03-30-2027/event/0500654DBAD0D199",
+"artist": "Elderbrook"
+},
+{
+"date": "2027-03-31",
+"event": "Elderbrook",
+"venue": "Ozark Music Hall",
+"city": "Fayetteville",
+"region": "AR",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIZk",
 "artist": "Elderbrook"
 },
 {
@@ -2801,15 +2864,6 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/franky-rizardo-cardiff-07-08-2027/event/1F00655794A82E80",
 "artist": "Franky Rizardo"
-},
-{
-"date": "2027-08-07",
-"event": "Hugel Make The Girls Dance on the Thames",
-"venue": "",
-"city": "",
-"region": "",
-"url": "https://www.universe.com/events/hugel-make-the-girls-dance-on-the-thames-tickets-8MV9NZ?ref=ticketmaster",
-"artist": "HUGEL"
 },
 {
 "date": "2027-08-21",
