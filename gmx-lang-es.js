@@ -922,7 +922,7 @@ rules:[
 ['run by (.+)','a cargo de $1'],['created by (.+)','creado por $1'],['presented by (.+)','presentado por $1'],
 ['(\\d+) tracks of sunshine','$1 tracks de puro sol'],['(\\d+) tracks for the night shift','$1 tracks para el turno de noche'],
 ['(\\d+) tracks, the long swim','$1 tracks para nadar largo'],['(\\d+) tracks for golden hour','$1 tracks para la hora dorada'],
-['(\\d+) tracks on cruise control','$1 tracks en piloto automático'],['(\\d+) to (\\d+) bpm, slow to fast','de $1 a $2 bpm, de lento a rápido'],
+['(\\d+) tracks on cruise control','$1 tracks en piloto automático'],['(\\d+) tracks, the slow end','$1 tracks, el lado lento'],['(\\d+) to (\\d+) bpm, slow to fast','de $1 a $2 bpm, de lento a rápido'],
 ['(\\d+) mixes, front to back','$1 mixes, de principio a fin'],['(\\d+) hours off the airwaves','$1 horas directo de la radio'],
 ['(.+) playlist on (Spotify|SoundCloud)','playlist $1 en $2'],
 /* the viberate pills (2026-11-09): the listeners tier, subgenre and country ranks, the /badges credit line. above the general 'on' rule */
