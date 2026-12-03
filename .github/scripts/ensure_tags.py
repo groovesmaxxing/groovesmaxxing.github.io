@@ -24,7 +24,7 @@ T = {
     'player_css': '<link rel="stylesheet" href="/gmx-player.css?v=3">',
     'nav_css': '<link rel="stylesheet" href="/gmx-nav.css?v=22">',
     'player_js': '<script src="/gmx-player.js?v=1" defer></script>',
-    'nav_js': '<script src="/gmx-nav.js?v=46" defer></script>',
+    'nav_js': '<script src="/gmx-nav.js?v=47" defer></script>',
     'follow_js': '<script src="/gmx-follow.js?v=2" defer></script>',
     'crate_js': '<script src="/gmx-crate.js?v=1" defer></script>',
     'related_js': '<script src="/gmx-related.js?v=3" defer></script>',
@@ -466,11 +466,12 @@ def artists_dir(path='artists.html'):
 FLINKS = ('groovesMAXXING · <a href="/">home</a> · <a href="/artists">the roster</a> · <a href="/labels">the labels</a>'
     ' · <a href="/tracklists/">the tracklists</a> · <a href="/sets">the sets</a> · <a href="/events">the radar</a>'
     ' · <a href="/upcoming">dropping soon</a> · <a href="/friday">fresh grooves friday</a> · <a href="/newsletter">the newsletter</a>'
-    ' · <a href="/calendar">the calendar</a> · <a href="/moods">pick a mood</a>')
-# the run as it stood before /friday joined it (2026-11-09, ia-journeys-3): swapped for FLINKS where it sits
+    ' · <a href="/calendar">the calendar</a> · <a href="/moods">pick a mood</a>'
+    ' · <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice</a>')
+# the run as it stood before the ko-fi link joined it (2026-12-03): swapped for FLINKS where it sits
 FLINKS_PREV = ('groovesMAXXING · <a href="/">home</a> · <a href="/artists">the roster</a> · <a href="/labels">the labels</a>'
     ' · <a href="/tracklists/">the tracklists</a> · <a href="/sets">the sets</a> · <a href="/events">the radar</a>'
-    ' · <a href="/upcoming">dropping soon</a> · <a href="/newsletter">the newsletter</a>'
+    ' · <a href="/upcoming">dropping soon</a> · <a href="/friday">fresh grooves friday</a> · <a href="/newsletter">the newsletter</a>'
     ' · <a href="/calendar">the calendar</a> · <a href="/moods">pick a mood</a>')
 FLINKS_OLD = ['<p class="fine">groovesMAXXING · <a href="/">home</a> · <a href="%s">the roster</a> · <a href="/events">the radar</a> · <a href="/sets">the sets</a></p>' % h
     for h in ('/artists', '/roster')]

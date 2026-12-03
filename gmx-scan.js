@@ -1110,6 +1110,8 @@ function resultCard(cur){
   out+=timingLine(cur);
   out+=whereBlock();
   out+='<div class="msg" id="cardmsg" role="status"></div>';
+  /* a named match (not an unnamed library ID) gets the ko-fi line under the card (2026-12-03) */
+  if(c.kind==='match'&&cand&&head!=='ID')out+='<p class="note">found your track? the scanner is free. <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice to keep it running 🧃</a></p>';
   if(c.kind==='match')out+='<div class="row"><button class="btn ghost" data-act="again">scan again</button></div>';
   return out;
 }

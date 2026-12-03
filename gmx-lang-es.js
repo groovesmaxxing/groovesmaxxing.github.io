@@ -22,6 +22,13 @@ words:{
 'email groovesmaxxing':'escríbele a groovesmaxxing','say hi':'saluda',
 'groovesmaxxing logo: vinyl grooves crossed by a glowing waveform ribbon':'logo de groovesmaxxing: surcos de vinil cruzados por una onda de luz',
 'made with love, zero budget':'hecho con amor, cero presupuesto',
+/* the ko-fi links (2026-12-03): the footer run, the homepage foot, /more, the tracklist card, the scan card */
+'buy us a juice':'invítanos un jugo',
+'like our work on here?':'¿te gusta lo que hacemos aquí?',
+"the site is free with no ads. your support keeps the grooves comin'.":'el sitio es gratis y sin anuncios. tu apoyo hace que los grooves sigan llegando.',
+"like our work on here? these tracklists are free and each one takes hours. you can support us to keep the grooves comin'.":'¿te gusta lo que hacemos aquí? estos tracklists son gratis y cada uno lleva horas. puedes apoyarnos para que los grooves sigan llegando.',
+'found your track? the scanner is free.':'¿encontraste tu track? el escáner es gratis.',
+'buy us a juice to keep it running':'invítanos un jugo para que siga funcionando',
 /* the homepage */
 'your friend with permanent aux privileges':'tu compa con el aux de por vida',
 'where to start':'por dónde empezar','what actually got played':'lo que de verdad sonó',
