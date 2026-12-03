@@ -1,26 +1,8 @@
 {
-"generated": "2026-12-02T07:01:50+00:00",
+"generated": "2026-12-03T11:42:58+00:00",
 "artist_count": 704,
 "artists_with_events": 122,
 "events": [
-{
-"date": "2026-12-02",
-"event": "John Summit",
-"venue": "LIV Nightclub Miami",
-"city": "Miami Beach",
-"region": "FL",
-"url": "https://www.ticketweb.com/event/john-summit-liv-nightclub-miami-tickets/15066323",
-"artist": "John Summit"
-},
-{
-"date": "2026-12-02",
-"event": "SG Lewis (18+ Event)",
-"venue": "ZeyZey Miami",
-"city": "Miami",
-"region": "FL",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ufy",
-"artist": "SG Lewis"
-},
 {
 "date": "2026-12-03",
 "event": "Prospa",
@@ -1068,10 +1050,10 @@
 {
 "date": "2027-01-01",
 "event": "Wax Motif",
-"venue": "Time Nightclub",
-"city": "Costa Mesa",
+"venue": "Nova SD",
+"city": "San Diego",
 "region": "CA",
-"url": "https://www.ticketweb.com/event/wax-motif-time-nightclub-tickets/14391524",
+"url": "https://www.ticketweb.com/event/wax-motif-nova-sd-tickets/15086023",
 "artist": "WAX MOTIF"
 },
 {
@@ -1676,6 +1658,15 @@
 "region": "CO",
 "url": "https://on.fgtix.com/trk/v1yW",
 "artist": "HUGEL"
+},
+{
+"date": "2027-02-20",
+"event": "James Hype - Ages 18+",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsjZ",
+"artist": "James Hype"
 },
 {
 "date": "2027-02-20",
@@ -2299,6 +2290,24 @@
 "artist": "Mindchatter"
 },
 {
+"date": "2027-04-03",
+"event": "Sidepiece ( 21+ )",
+"venue": "Big Night Live",
+"city": "Boston",
+"region": "MA",
+"url": "https://www.ticketmaster.com/sidepiece-21-boston-massachusetts-04-03-2027/event/0100657944608291",
+"artist": "SIDEPIECE"
+},
+{
+"date": "2027-04-04",
+"event": "FRANKY RIZARDO | FLOW GLASGOW",
+"venue": "OVO Hydro",
+"city": "Glasgow",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/franky-rizardo-flow-glasgow-glasgow-04-04-2027/event/3600657E93142ADE",
+"artist": "Franky Rizardo"
+},
+{
 "date": "2027-04-20",
 "event": "Midnight Generation - Rooted Tour 2027",
 "venue": "Summit Music Hall",
@@ -2747,6 +2756,24 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/pete-tong-ibiza-classics-westonbirt-arboretum-gloucestershire-26-06-2027/event/37006545F9408B1E",
 "artist": "Pete Tong"
+},
+{
+"date": "2027-07-01",
+"event": "Down The Rabbit Hole 2027 - Festivalticket",
+"venue": "",
+"city": "Beuningen Gld",
+"region": "NL",
+"url": "https://www.ticketmaster.nl/event/down-the-rabbit-hole-2027-festivalticket-tickets/1273618088?language=en-us",
+"artist": "Barry Can't Swim"
+},
+{
+"date": "2027-07-01",
+"event": "Down The Rabbit Hole 2027 - Festivalticket",
+"venue": "",
+"city": "Beuningen Gld",
+"region": "NL",
+"url": "https://www.ticketmaster.nl/event/down-the-rabbit-hole-2027-festivalticket-tickets/1273618088?language=en-us",
+"artist": "Channel Tres"
 },
 {
 "date": "2027-07-02",
