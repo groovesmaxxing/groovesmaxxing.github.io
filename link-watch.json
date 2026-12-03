@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-02T08:13:10Z",
- "pages": 1179,
+ "generated": "2026-12-03T12:51:01Z",
+ "pages": 1180,
  "links": {
-  "checkable": 17013,
+  "checkable": 17047,
   "by_kind": {
-   "other": 8075,
-   "spotify": 6062,
-   "soundcloud": 1518,
-   "youtube": 1358
+   "other": 8090,
+   "spotify": 6076,
+   "soundcloud": 1522,
+   "youtube": 1359
   },
   "checked_within_recheck": 6974,
   "asked_this_run": 700,
-  "unknown": 6162,
+  "unknown": 6376,
   "budget": 700,
   "recheck_days": 10
  },
@@ -575,6 +575,23 @@
    "first_seen": "2026-10-30T16:48:35Z"
   },
   {
+   "url": "https://soundcloud.com/maxstyler/uh-oh-feat-benni-ola",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Uh Oh! (feat. Benni Ola) by Max Styler",
+   "pages": [
+    "/tracklists/amour-propre-long-feng-burning-man-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 5,
+   "checked": "2026-11-11T18:01:29Z",
+   "first_seen": "2026-10-21T15:34:18Z"
+  },
+  {
    "url": "https://soundcloud.com/ragieban/toxic",
    "kind": "soundcloud",
    "code": 200,
@@ -688,6 +705,22 @@
    "first_seen": "2026-10-15T15:18:47Z"
   },
   {
+   "url": "https://open.spotify.com/track/2gyyB70dNaYPD5yKWCpOlV",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Backtrack Blow Up - Max Styler Remix",
+   "pages": [
+    "/tracklists/adam-sellouk-abstract-festival-2025",
+    "/tracklists/chris-lorenzo-day-trip-festival-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
+   ],
+   "page_count": 4,
+   "checked": "2026-11-18T19:00:26Z",
+   "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
    "url": "https://open.spotify.com/track/3ISqUJgszdv0r51jRBM2aZ",
    "kind": "spotify",
    "code": 200,
@@ -762,6 +795,22 @@
     "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
     "/tracklists/vintage-culture-warung-beach-club-closing-2026",
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-11-11T18:01:29Z",
+   "first_seen": "2026-10-21T15:34:18Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/5cefCIhgIJgsG3r3LcRmwB",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Freaky 1",
+   "pages": [
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 4,
    "checked": "2026-11-11T18:01:29Z",
@@ -912,13 +961,13 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
-   "url": "https://soundcloud.com/maxstyler/uh-oh-feat-benni-ola",
+   "url": "https://soundcloud.com/maxstyler/freaky-1",
    "kind": "soundcloud",
    "code": 200,
    "note": "page says: listen on soundcloud",
-   "title": "Uh Oh! (feat. Benni Ola) by Max Styler",
+   "title": "Freaky 1 by Max Styler",
    "pages": [
-    "/tracklists/amour-propre-long-feng-burning-man-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
     "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
     "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
@@ -1065,6 +1114,21 @@
    "page_count": 3,
    "checked": "2026-11-23T22:12:25Z",
    "first_seen": "2026-11-23T22:12:25Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/0oz5HfryxH2aVdGbIwzU9O",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Inferno",
+   "pages": [
+    "/tracklists/dom-dolla-creamfields-steel-yard-2025",
+    "/tracklists/hayden-james-crssd-festival-san-diego-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-11-21T17:45:35Z"
   },
   {
    "url": "https://open.spotify.com/track/1DFzUEFhOXRiYQcArxEEsk",
@@ -1337,21 +1401,6 @@
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
-   "url": "https://open.spotify.com/track/2gyyB70dNaYPD5yKWCpOlV",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Backtrack Blow Up - Max Styler Remix",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/chris-lorenzo-day-trip-festival-2025",
-    "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/2pGybTaIPRo3IHjqXnVAkV",
    "kind": "spotify",
    "code": 200,
@@ -1487,6 +1536,21 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
+   "url": "https://open.spotify.com/track/3kFGYfnYWraDZ8iAWx45QR",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "London's On Fire",
+   "pages": [
+    "/tracklists/adam-sellouk-abstract-festival-2025",
+    "/tracklists/chris-lorenzo-day-trip-festival-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-18T19:00:26Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
    "url": "https://open.spotify.com/track/3pCnL6BOtSueW8XaF63gDN",
    "kind": "spotify",
    "code": 200,
@@ -1500,6 +1564,36 @@
    "page_count": 3,
    "checked": "2026-11-18T19:00:26Z",
    "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/3qhf5WajCHsJibQ7cQ2qYS",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "I Know You Want To",
+   "pages": [
+    "/tracklists/kevin-mckay-beyond-fire-london-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/walker-royce-club-space-2025"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-23T22:12:25Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/3sCdCkVglGCFx5ZtOjS4wC",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Cardio",
+   "pages": [
+    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/tobehonest-splash-house-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-14T16:42:49Z",
+   "first_seen": "2026-12-03T12:51:01Z"
   },
   {
    "url": "https://open.spotify.com/track/3vF5tKs2uDgmFd3TzwrJ17",
@@ -1815,21 +1909,6 @@
    "page_count": 3,
    "checked": "2026-11-14T16:42:49Z",
    "first_seen": "2026-10-31T15:51:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/5cefCIhgIJgsG3r3LcRmwB",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Freaky 1",
-   "pages": [
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-21T15:34:18Z"
   },
   {
    "url": "https://open.spotify.com/track/5nPbKG04fhLkIAjcPFaZq7",
@@ -2552,19 +2631,34 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://soundcloud.com/maxstyler/freaky-1",
+   "url": "https://soundcloud.com/maxstyler/inferno",
    "kind": "soundcloud",
    "code": 200,
    "note": "page says: listen on soundcloud",
-   "title": "Freaky 1 by Max Styler",
+   "title": "Inferno by Max Styler",
    "pages": [
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+    "/tracklists/dom-dolla-creamfields-steel-yard-2025",
+    "/tracklists/hayden-james-crssd-festival-san-diego-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-21T15:34:18Z"
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
+   "url": "https://soundcloud.com/maxstyler/max-styler-i-know-you-want-to",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "I Know You Want To by Max Styler",
+   "pages": [
+    "/tracklists/kevin-mckay-beyond-fire-london-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/walker-royce-club-space-2025"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-23T22:12:25Z",
+   "first_seen": "2026-12-03T12:51:01Z"
   },
   {
    "url": "https://soundcloud.com/monolink/light-up-my-dark-1",
@@ -2672,6 +2766,21 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
+   "url": "https://soundcloud.com/viotmusic/cardio",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Cardio by Viot",
+   "pages": [
+    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/tobehonest-splash-house-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-14T16:42:49Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
    "url": "https://soundcloud.com/volkoder/move-baby",
    "kind": "soundcloud",
    "code": 200,
@@ -2711,7 +2820,7 @@
     "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
    ],
    "page_count": 2,
-   "checked": "2026-11-07T16:36:19Z",
+   "checked": "2026-12-03T12:51:01Z",
    "first_seen": "2026-11-07T16:36:19Z"
   },
   {
@@ -3023,20 +3132,6 @@
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
-   "url": "https://open.spotify.com/track/0oz5HfryxH2aVdGbIwzU9O",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Inferno",
-   "pages": [
-    "/tracklists/dom-dolla-creamfields-steel-yard-2025",
-    "/tracklists/hayden-james-crssd-festival-san-diego-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
-   "first_seen": "2026-11-21T17:45:35Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0v6S9HPCQPylz0JbDGD4mN",
    "kind": "spotify",
    "code": 200,
@@ -3287,90 +3382,6 @@
    "page_count": 2,
    "checked": "2026-11-22T18:00:13Z",
    "first_seen": "2026-11-22T18:00:13Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1NUIuPjVHeH3jsLQAZ58ee",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Can't Stop",
-   "pages": [
-    "/tracklists/franky-rizardo-flow-superclub-peru-2025",
-    "/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-14T16:42:49Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1PjydXKswaCmzLdORc1X29",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Zero Azucar",
-   "pages": [
-    "/tracklists/franky-rizardo-coachella-2026",
-    "/tracklists/franky-rizardo-flow-superclub-peru-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
-   "first_seen": "2026-11-21T17:45:35Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1QH3YI2AsxNFo5T8RUkXb7",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Moving Blind - Gorgon City Remix",
-   "pages": [
-    "/tracklists/dom-dolla-allianz-stadium-sydney-2025",
-    "/tracklists/dom-dolla-creamfields-steel-yard-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
-   "first_seen": "2026-11-21T17:45:35Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1SB3vBA3V37paKqQ4BfLVn",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Sweet Boy",
-   "pages": [
-    "/tracklists/camelphat-pacha-yacht-party-ibiza-2025",
-    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-29T18:50:49Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1TtkiapicAnn1NxK2aARnp",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Flex",
-   "pages": [
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-15T17:22:35Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1WTwQNFh3pTu3FbYRY5GTk",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Saxisfaction",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
   }
  ],
  "anchors_broken": [
@@ -3383,5 +3394,5 @@
    "href": "/calendar#e-seismic-2026"
   }
  ],
- "summary": "22 broken, 4 moved, 3240 read differently, 2 broken anchors, 6974 of 17013 links checked in the last 10 days"
+ "summary": "22 broken, 4 moved, 3255 read differently, 2 broken anchors, 6974 of 17047 links checked in the last 10 days"
 }
