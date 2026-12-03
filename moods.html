@@ -97,6 +97,8 @@ h1 .rd{color:var(--racing)}
 .mz-t{font-weight:900;font-size:clamp(1.9rem,5.4vw,2.5rem);line-height:1.05;letter-spacing:-.02em;text-transform:lowercase;overflow-wrap:anywhere}
 .mz-t.mz-q{font-size:clamp(1.5rem,4.6vw,2.1rem)}
 .mz-d{color:#b9b9b4;font-size:.95rem;margin-top:8px;max-width:620px;line-height:1.5}
+/* v5: the bpm range line under the mood's description */
+.mz-d.mz-bpm{margin-top:4px;font-size:.85rem;color:#8A8A93}
 .mz-read{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel)}
 .mz-read .pill{color:var(--day);border:1px solid rgba(255,28,2,.45);border-radius:999px;padding:3px 10px}
 .mz-auto{font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel);margin-top:10px;line-height:1.6}
@@ -168,7 +170,7 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:30px 0 60px}
 <header class="mast">
 <span class="eyebrow">mood picker</span>
 <h1>what's the <span class="rd">mood?</span></h1>
-<p class="lede">pick one or type your own. you get 30 tracks from our four playlists, every one out now and one tap from spotify.</p>
+<p class="lede">pick one or type your own. you get 30 tracks from our six playlists, every one out now and one tap from spotify.</p>
 </header>
 
 <div class="mz" id="mz" role="region" aria-label="mood picker">
@@ -189,14 +191,14 @@ footer{border-top:1px solid var(--line);margin-top:56px;padding:30px 0 60px}
 <div class="mz-seg mz-when" id="mz-when" role="group" aria-label="when" translate="no" hidden></div>
 <p class="vh" id="mz-live" aria-live="polite"></p>
 <div class="mz-res" id="mz-res">
-<noscript><p class="mz-state">the mood picker runs in your browser, so it needs javascript. the four playlists are on <a href="/#listen">the home page</a>.</p></noscript>
+<noscript><p class="mz-state">the mood picker runs in your browser, so it needs javascript. the playlists are on <a href="/#listen">the home page</a>.</p></noscript>
 </div>
 </div>
 
 <p class="mz-meta" id="mz-meta"></p>
 <div class="mz-how" data-more="fold" data-more-label="how it works">
-<p>every track comes from one of our four playlists: good vibe juice, bumpy, waaavy and wen playa. we only add what survives a week of listening, so nothing here is filler, and nothing is unreleased.</p>
-<p>each mood is a rule over those playlists, plus the tempo, key and genre where we know them. type a feeling, a place, a genre, a tempo like 122 bpm, or an artist we play. it all runs in your browser, nothing you type is sent anywhere.</p>
+<p>every track comes from one of our six playlists: good vibe juice, bumpy, waaavy, wen playa, smooth sailin' and mid-vibe cruisin'. we only add what survives a week of listening, so nothing here is filler, and nothing is unreleased.</p>
+<p>each mood is a rule over those playlists, plus the tempo, key and genre where we know them. every mood has its own tempo range and plays slow to fast. type a feeling, a place, a genre, a tempo like 122 bpm, or an artist we play. it all runs in your browser, nothing you type is sent anywhere.</p>
 <p>want them in spotify? copy the links, open a playlist in the spotify desktop app and paste.</p>
 </div>
 

@@ -1,6 +1,6 @@
 /* groovesmaxxing mood picker (2026-11-04). vanilla, no dependencies, nothing leaves the browser.
-   moods.html loads this. it fetches /moods-index.json once: his four lane playlists (good vibe juice, bumpy,
-   waaavy, wen playa), released tracks only, one version per song, written by moodindex.py on the laptop. the
+   moods.html loads this. it fetches /moods-index.json once: his lane playlists (good vibe juice, bumpy,
+   waaavy, wen playa, and since v5 smooth sailin' and mid-vibe cruisin'), released tracks only, one version per song, written by moodindex.py on the laptop. the
    page paints the mood chips, reads a typed mood (english or spanish, a genre, a tempo, an artist or a label we
    play) and builds a list of up to 30 tracks with listen links built from ids the catalog already holds.
    the mood, the typed words and the shuffle seed sit in the address hash (#mood=late-night&s=123 or
@@ -25,7 +25,12 @@
    v4 (2026-11-07), the visual pass: mood tiles with the playlist covers (tileBtn), the when chips as one switch,
    the playlist as the one big button with shuffle, copy and share as icons, and two-line rows with the track's
    cover (C.art, a 24-hex image hash from moodart.py) that open on tap for the label, sound, dates and links.
-   the list itself (candidates, pick, the seeds, the hash) is unchanged, so moodplaylists.py still matches it. */
+   the list itself (candidates, pick, the seeds, the hash) is unchanged, so moodplaylists.py still matches it.
+   v5 (2026-12-03), bpm ramps: six lanes (smooth sailin' and mid-vibe cruisin' join, LANE_EMO), a tempo column
+   (C.tp, the clean bpm from moodindex.py v4) and a bpm range per mood chip (D.chips[i].bpm). with a mood chip on,
+   the picked list runs slow to fast (ramp(), after pick(), the same in moodplaylists.py), and a line under the
+   mood's name says its range (D.txt.range, or D.txt.ramp for a chip with no range). a typed list keeps the pick's
+   order. the row's bpm and a typed tempo read C.tp first, then the backcat bpm (bpmOf). */
 (function(){
 'use strict';
 var root=document.getElementById('mz');if(!root)return;
@@ -34,7 +39,7 @@ var chipsEl=document.getElementById('mz-chips'),res=document.getElementById('mz-
     whenEl=document.getElementById('mz-when');
 var D=null,loading=null,names=null,cur=null,MOOD={},GW={},NEVER=[],ALL=[];
 var N=30,PER_ARTIST=2,PER_FILL=3,PRIMARY=6;
-var C={sp:0,t:1,a:2,l:3,g:4,ag:5,b:6,k:7,ln:8,f:9,r:10,bp:11,dz:12,ar:13,h:14,dc:15,art:16},MAX_DISC=10;
+var C={sp:0,t:1,a:2,l:3,g:4,ag:5,b:6,k:7,ln:8,f:9,r:10,bp:11,dz:12,ar:13,h:14,dc:15,art:16,tp:17},MAX_DISC=10;
 var STOP={};('a an the and or for to of in on at with my me i some music songs song tracks track playlist mix mood moods vibe something '+
   'give want need please like que el la los las un una unos unas de del y o para por con mi musica cancion canciones algo dame quiero tracks rolas').split(' ').forEach(function(w){STOP[w]=1});
 var MON=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
@@ -76,6 +81,8 @@ function poolOf(c){
   return [];
 }
 function lead(i){return fold(D.rows[i][C.a].split(', ')[0])}
+/* the row's tempo: the clean bpm (C.tp), else the backcat bpm. 0 when neither */
+function bpmOf(r){return r[C.tp]>0?r[C.tp]:(r[C.b]||0)}
 
 /* ---- the catalog ---- */
 function load(){
@@ -173,7 +180,7 @@ function candidates(st){
   var ls={};p.labels.forEach(function(l){ls[l]=1});
   function keep(useG,useB){return base.filter(function(i){var r=D.rows[i];
     if(useG&&p.genres.length&&!gs[r[C.g]]&&!gs[r[C.ag]])return false;
-    if(useB&&p.bpm&&!(r[C.b]&&r[C.b]>=p.bpm[0]&&r[C.b]<=p.bpm[1]))return false;
+    if(useB&&p.bpm&&!(bpmOf(r)&&bpmOf(r)>=p.bpm[0]&&bpmOf(r)<=p.bpm[1]))return false;
     if(p.labels.length&&!p.artists.length&&!ls[normLabel(r[C.l])])return false;
     return true})}
   var other=p.moods.length||p.artists.length||p.labels.length;
@@ -232,6 +239,18 @@ function pick(cand,seed){
   var pi=0,ri=0;
   while(pi<prim.length||ri<rest.length){if(pi<prim.length&&(out.length%3===0||ri>=rest.length))out.push(prim[pi++]);else out.push(rest[ri++])}
   return pin[out[0]]?spread(out.slice(1),[out[0]]):spread(out);
+}
+/* v5: a mood list runs slow to fast on the tempo column (C.tp). a row with no tempo goes last, and equal tempos keep
+   the pick's order (a stable sort on the position). moodplaylists.py ramp() is the same, so the playlist matches */
+function ramp(l){
+  return l.map(function(i,p){return [i,p]}).sort(function(a,b){var x=D.rows[a[0]][C.tp],y=D.rows[b[0]][C.tp],hx=x>0,hy=y>0;
+    if(hx!==hy)return hx?-1:1;if(hx&&x!==y)return x-y;return a[1]-b[1]}).map(function(k){return k[0]});
+}
+/* v5: the line under a mood's name, its bpm range, or just slow to fast for a mood with no range (vibes, fresh) */
+function rangeLine(c){
+  if(!c||!D.txt||!D.txt.range||!D.txt.ramp)return '';
+  var b=c.bpm,t=b&&b.length===2?T('range').replace('{lo}',b[0]).replace('{hi}',b[1]):T('ramp');
+  return t?'<p class="mz-d mz-bpm" translate="no">'+esc(t)+'</p>':'';
 }
 
 /* ---- painting ---- */
@@ -305,8 +324,8 @@ var ICO={
   chev:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>'
 };
 function icoBtn(act,k,en){var t=TX(k,en);return '<button type="button" class="mz-ib" data-act="'+act+'" aria-label="'+esc(t)+'" title="'+esc(t)+'" translate="no">'+ICO[act]+'</button>'}
-/* the lanes as their emoji in the closed row (good vibe juice, bumpy, waaavy, wen playa, the D.lanes order) */
-var LANE_EMO=['🧃','🚧','🌊','🌴'];
+/* the lanes as their emoji in the closed row (good vibe juice, bumpy, waaavy, wen playa, smooth sailin', mid-vibe cruisin', the D.lanes order) */
+var LANE_EMO=['🧃','🚧','🌊','🌴','⛵️','🛥️'];
 /* the row's cover from its art hash (C.art): 64 px, 300 px for a dense screen. no hash, a drawn record */
 function art(h){
   if(!h)return '<span class="mz-art mz-art0" aria-hidden="true"></span>';
@@ -320,7 +339,7 @@ function row(i,n){
   var r=D.rows[i],sp=r[C.sp],m=[],l=[];
   if(r[C.l])m.push('<span translate="no">'+esc(r[C.l])+'</span>');
   if(r[C.g])m.push('<span class="nb" translate="no">'+esc(D.genres[r[C.g]])+'</span>');
-  if(r[C.b])m.push('<span class="nb" translate="no">'+r[C.b]+' bpm</span>');
+  var bp=bpmOf(r);if(bp)m.push('<span class="nb" translate="no">'+Math.round(bp)+' bpm</span>');
   if(r[C.k])m.push('<span class="nb" translate="no">'+esc(r[C.k])+'</span>');
   if(r[C.r])m.push('<span class="nb">'+month(r[C.r])+'</span>');
   D.lanes.forEach(function(ln,b){if(r[C.ln]&(1<<b))m.push('<a class="ln" href="https://open.spotify.com/playlist/'+esc(ln[1])+'" target="_blank" rel="noopener" translate="no">'+esc(ln[0])+'</a>')});
@@ -387,11 +406,11 @@ function render(st,quiet){
     msg='nothing in our playlists matches that yet. try one of these:';
     res.innerHTML=h+'<div class="mz-empty"><p>'+msg+'</p>'+suggest(['late-night','at-the-beach','vibes'])+'</div>';if(!quiet)announce(msg);refocus(act);return;
   }
-  var list=pick(c,st.seed);
+  var list=pick(c,st.seed);if(st.mood)list=ramp(list);
   var count=list.length+' tracks · picked from '+c.size.toLocaleString('en-US');
   /* a heading role, not an h2: gmx-read.css restyles every .wrap h2 as a section rule */
   h+='<div class="mz-head">'+(st.mood?'<div class="mz-t" role="heading" aria-level="2">'+esc(c.title)+'</div>':'<div class="mz-t mz-q" role="heading" aria-level="2" translate="no">“'+esc(c.title)+'”</div>')+
-     (c.desc?'<p class="mz-d">'+esc(c.desc)+'</p>':'')+(c.read?readLine(c.read):'')+
+     (c.desc?'<p class="mz-d">'+esc(c.desc)+'</p>':'')+(st.mood?rangeLine(chip(st.mood)):'')+(c.read?readLine(c.read):'')+
      c.relaxed.map(function(x){return '<p class="mz-auto">loosened the '+x+' to fill the list.</p>'}).join('')+
      '<p class="mz-n">'+count+'</p></div>'+
      /* v4: one big button (the playlist, or copy the links for a typed list), the rest as icons */
