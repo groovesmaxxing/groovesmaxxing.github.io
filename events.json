@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-03T19:56:02Z",
+ "generated": "2026-12-04T10:13:24Z",
  "events": [
+  {
+   "at": "2026-12-04T10:13:24Z",
+   "what": "workflow site check",
+   "from": "failed",
+   "to": "ok",
+   "detail": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/47287788011"
+  },
+  {
+   "at": "2026-12-04T10:13:24Z",
+   "what": "freshness F-42",
+   "from": "fail",
+   "to": "ok",
+   "detail": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 1 days old"
+  },
   {
    "at": "2026-12-03T19:56:02Z",
    "what": "workflow site check",
