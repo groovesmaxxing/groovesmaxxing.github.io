@@ -245,7 +245,7 @@ form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep
 </div>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 <script src="/gmx-clips.js"></script>
-<script src="/gmx-account.js?v=22"></script>
+<script src="/gmx-account.js?v=23"></script>
 <script>(function(){var b=document.getElementById('wipeall'),m=document.getElementById('wipemsg');if(!b)return;b.addEventListener('click',function(){
   var A=window.gmxAccount,signed=!!(A&&A.token&&A.token());
   if(!confirm(signed?'clear this phone? the device id, the recent scans, tonight\'s list and any kept clips go, and this phone signs out of your account and stops getting push. nothing is deleted on our side.':'clear the device id, the recent scans, tonight\'s list and any kept clips on this phone?'))return;
@@ -403,10 +403,10 @@ A.resumeWait(signedIn);
 A.on(function(w){if(w!=='session')return;var inNow=document.body.classList.contains('signed-in');if(!A.token()&&inNow)paintOut();else if(A.token()&&!inNow)render()});
 })();
 </script>
-<script src="/gmx-motion.js?v=3" defer></script>
+<script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-more.js?v=3" defer></script>
 <script src="/gmx-refresh.js?v=1" defer></script>
-<script src="/gmx-nav.js?v=47" defer></script>
+<script src="/gmx-nav.js?v=48" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>
 </body>
 </html>
