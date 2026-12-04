@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-03T12:51:01Z",
- "pages": 1180,
+ "generated": "2026-12-04T19:25:38Z",
+ "pages": 1195,
  "links": {
-  "checkable": 17047,
+  "checkable": 17250,
   "by_kind": {
-   "other": 8090,
-   "spotify": 6076,
-   "soundcloud": 1522,
-   "youtube": 1359
+   "other": 8113,
+   "spotify": 6234,
+   "soundcloud": 1532,
+   "youtube": 1371
   },
-  "checked_within_recheck": 6974,
+  "checked_within_recheck": 6972,
   "asked_this_run": 700,
-  "unknown": 6376,
+  "unknown": 6637,
   "budget": 700,
   "recheck_days": 10
  },
@@ -2432,7 +2432,7 @@
     "/tracklists/franky-rizardo-flow-superclub-peru-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-08T16:46:06Z",
+   "checked": "2026-12-04T19:25:38Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -3394,5 +3394,5 @@
    "href": "/calendar#e-seismic-2026"
   }
  ],
- "summary": "22 broken, 4 moved, 3255 read differently, 2 broken anchors, 6974 of 17047 links checked in the last 10 days"
+ "summary": "22 broken, 4 moved, 3260 read differently, 2 broken anchors, 6972 of 17250 links checked in the last 10 days"
 }
