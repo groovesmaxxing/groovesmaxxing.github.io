@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>studio · groovesMAXXING</title>
+<meta name="description" content="groovesMAXXING studio makes promo for artists and labels: cover art, reels, motion carousels and set tracklists, handed over with no logo so you post them as your own. cover art from $75.">
+<meta property="og:title" content="studio · groovesMAXXING">
+<meta property="og:description" content="we make it, you post it as your own. cover art, reels, motion carousels and set tracklists with no groovesMAXXING logo, from $75.">
+<meta property="og:url" content="https://groovesmaxxing.com/studio">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="groovesMAXX">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/poppins-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrainsmono-600-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/gmx-fonts.css?v=2">
+<style>
+:root{--night:#0B0B0D;--racing:#FF1C02;--deep:#CC1400;--day:#F2F2EF;--steel:#8A8A93;--line:rgba(242,242,239,.12)}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--night);color:var(--day);font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:920px;margin:0 auto;padding:0 26px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--racing);outline-offset:3px}
+.top{padding:34px 0 8px}
+.back{font-family:'Space Mono',monospace;font-size:.82rem;color:var(--steel);text-decoration:none;letter-spacing:.04em}
+.back:hover{color:var(--racing)}
+.mast{padding:44px 0 10px}
+.eyebrow{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.34em;color:var(--racing);text-transform:uppercase}
+h1{font-weight:900;font-size:clamp(2.4rem,7vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 16px}
+h1 .rd{color:var(--racing)}
+.lede{color:#c9c9c4;font-size:1.05rem;line-height:1.6;max-width:640px}
+h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-spacing:.3em;color:var(--steel);text-transform:uppercase;margin:52px 0 14px}
+.note{color:#c9c9c4;line-height:1.7;max-width:640px;margin-top:10px}
+.note b{color:var(--day);font-weight:600}
+.note a{text-decoration:none;border-bottom:1px solid var(--line)}
+.note a:hover{color:var(--racing);border-color:var(--racing)}
+.cta{display:inline-block;margin-top:22px;background:var(--racing);color:var(--night);font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px;min-height:44px}
+.cta:hover{background:var(--deep);color:var(--day)}
+.rule{border:1px solid var(--racing);border-radius:14px;padding:18px 20px;margin-top:30px;max-width:680px}
+.rule b{color:var(--racing)}
+.rule p{color:#c9c9c4;line-height:1.65}
+.looks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.look{border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.look .k{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.2em;color:var(--racing);text-transform:uppercase}
+.look .t{font-weight:600;line-height:1.35}
+.look .d{color:#a9a9a4;font-size:.9rem;line-height:1.5;flex:1}
+.look .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
+.look a{font-family:'Space Mono',monospace;font-size:.78rem;text-decoration:none;color:var(--steel);padding:8px 0}
+.look a:hover{color:var(--racing)}
+.pick{display:flex;align-items:center;gap:8px;font-size:.85rem;color:#c9c9c4;cursor:pointer;min-height:44px}
+.pick input{width:20px;height:20px;accent-color:var(--racing)}
+.tiers{display:grid;gap:12px}
+.tier{border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:start}
+.tier h3{font-size:1.1rem;font-weight:700}
+.tier .p{font-family:'Space Mono',monospace;color:var(--racing);white-space:nowrap;font-size:.95rem;padding-top:3px}
+.tier p{grid-column:1/-1;color:#c9c9c4;line-height:1.6;font-size:.95rem}
+.tier .m{grid-column:1/-1;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel);letter-spacing:.04em}
+.tier.add{border-style:dashed}
+.steps{counter-reset:s;list-style:none;max-width:660px}
+.steps li{counter-increment:s;position:relative;padding:10px 0 10px 46px;color:#c9c9c4;line-height:1.6;border-bottom:1px solid var(--line)}
+.steps li::before{content:counter(s);position:absolute;left:0;top:9px;width:30px;height:30px;border-radius:50%;border:1px solid var(--racing);color:var(--racing);font-family:'Space Mono',monospace;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.ticks{list-style:none;max-width:660px}
+.ticks li{padding:7px 0 7px 26px;position:relative;color:#c9c9c4;line-height:1.6}
+.ticks li::before{content:"·";position:absolute;left:8px;color:var(--racing);font-weight:900}
+form.req{max-width:660px;display:grid;gap:16px;margin-top:6px}
+.f label,.f .lab{display:block;font-family:'Space Mono',monospace;font-size:.76rem;letter-spacing:.08em;color:var(--steel);margin-bottom:6px}
+.f small{display:block;color:#8f8f8a;font-size:.8rem;margin-top:5px;line-height:1.45}
+.f input[type=text],.f input[type=email],.f input[type=date],.f select,.f textarea{width:100%;background:#141418;border:1px solid var(--line);border-radius:10px;color:var(--day);font:inherit;font-size:1rem;padding:12px 14px;min-height:46px}
+.f textarea{min-height:110px;resize:vertical;line-height:1.5}
+.f select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--steel) 50%),linear-gradient(135deg,var(--steel) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:38px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.seg label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;cursor:pointer;color:#c9c9c4;font-family:'Poppins',sans-serif;font-size:.95rem;letter-spacing:0;margin:0;min-height:44px}
+.seg input{accent-color:var(--racing);width:18px;height:18px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+button.send{background:var(--racing);color:var(--night);border:0;border-radius:999px;font:inherit;font-weight:700;font-size:1rem;padding:14px 26px;cursor:pointer;justify-self:start;min-height:48px}
+button.send:hover{background:var(--deep);color:var(--day)}
+button.send[disabled]{opacity:.5;cursor:wait}
+.msg{border-radius:12px;padding:14px 16px;line-height:1.55;display:none}
+.msg.on{display:block}
+.msg.ok{border:1px solid var(--steel);color:var(--day)}
+.msg.err{border:1px solid var(--racing);color:var(--day)}
+.msg a{color:var(--racing)}
+.chips{font-family:'Space Mono',monospace;font-size:.78rem;color:var(--steel)}
+.tip{border:1px solid var(--line);border-radius:16px;padding:22px;max-width:660px}
+.fine{font-family:'Space Mono',monospace;font-size:.76rem;color:var(--steel);letter-spacing:.04em;line-height:1.8;margin:64px 0 40px}
+.fine a{text-decoration:none}
+.fine a:hover{color:var(--racing)}
+@media (max-width:640px){
+.wrap{padding:0 18px}
+.two{grid-template-columns:1fr}
+.tier{grid-template-columns:1fr}
+.tier .p{padding-top:0}
+.looks{grid-template-columns:1fr}
+}
+</style>
+<link rel="canonical" href="https://groovesmaxxing.com/studio">
+<link rel="stylesheet" href="/gmx-motion.css?v=3">
+<link rel="stylesheet" href="/gmx-sheet.css?v=4">
+<link rel="stylesheet" href="/gmx-nav.css?v=22">
+<meta property="og:image" content="https://groovesmaxxing.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/gmx-read.css?v=10">
+</head>
+<body>
+<div class="wrap">
+
+<div class="top"><a class="back" href="/more">← more</a></div>
+
+<header class="mast">
+<span class="eyebrow">groovesMAXXING studio</span>
+<h1>we make the post.<br><span class="rd">you post it as yours.</span></h1>
+<p class="lede">cover art, reels, motion carousels and set tracklists in the same style you already see on our page, built from your record and handed over with no logo on them. you post it on your own account, no tag needed 🤝</p>
+<a class="cta" href="#request">send a request ↓</a>
+</header>
+
+<div class="rule">
+<p><b>picks are never for sale.</b> studio work is made for your channels. it never buys a spot in a playlist, the friday crate, a tracklist or anything else we pick. playlist consideration is free with every request, and if your record gets in, it got in on its own.</p>
+</div>
+
+<h2>the looks</h2>
+<p class="note">all of these are on our instagram. tick the ones you want yours to look like and they ride along with your request.</p>
+<div class="looks" id="looks" style="margin-top:18px">
+<div class="look"><span class="k">reel</span><span class="t">TOBEHONEST, HELP</span><span class="d">one record, one reel. his own footage of it flattening a field in arkansas, the day before release.</span><div class="row"><label class="pick"><input type="checkbox" value="Df2rWfySGwR" data-look> this look</label><a href="https://www.instagram.com/reel/Df2rWfySGwR/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">motion carousel</span><span class="t">16 tracks out friday, road-tested</span><span class="d">one slide per record, each one caught playing in a real set. a carousel in this style, made for you.</span><div class="row"><label class="pick"><input type="checkbox" value="Df5NdRREkhb" data-look> this look</label><a href="https://www.instagram.com/p/Df5NdRREkhb/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">motion carousel</span><span class="t">Fancy Inc &amp; Knorst, acid all night / superfreak</span><span class="d">an EP gets its own post. cover, artists, label, release date, everyone tagged.</span><div class="row"><label class="pick"><input type="checkbox" value="Df2Yl-Um9jj" data-look> this look</label><a href="https://www.instagram.com/p/Df2Yl-Um9jj/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">motion carousel</span><span class="t">the friday carousel style</span><span class="d">animated cover, every slide moving with the audio. this one's our weekly pick, yours would be all you.</span><div class="row"><label class="pick"><input type="checkbox" value="Df-fBjzEkF5" data-look> this look</label><a href="https://www.instagram.com/p/Df-fBjzEkF5/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">from a set</span><span class="t">yamagucci, sunrise at club space</span><span class="d">20 tracks from two hours of heat on the terrace, one clip each, the full list in the caption.</span><div class="row"><label class="pick"><input type="checkbox" value="Dfa93lHkc_H" data-look> this look</label><a href="https://www.instagram.com/p/Dfa93lHkc_H/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">from a set</span><span class="t">rafael, sunrise at burning man</span><span class="d">14 clips from the playa, four of them still unreleased, crew credited on slide one.</span><div class="row"><label class="pick"><input type="checkbox" value="DfGopLbEc_D" data-look> this look</label><a href="https://www.instagram.com/p/DfGopLbEc_D/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">from a set</span><span class="t">michael bibi, circoloco amsterdam</span><span class="d">45 minutes at ndsm-werf, 11 tracks from under the crane.</span><div class="row"><label class="pick"><input type="checkbox" value="Df7kX8Em7j7" data-look> this look</label><a href="https://www.instagram.com/p/Df7kX8Em7j7/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<div class="look"><span class="k">release week</span><span class="t">14 tracks out friday, road-tested</span><span class="d">release week energy. PAWSA's record caught on four dancefloors before it lands.</span><div class="row"><label class="pick"><input type="checkbox" value="DgGLZWPEh6H" data-look> this look</label><a href="https://www.instagram.com/p/DgGLZWPEh6H/" target="_blank" rel="noopener">see it ↗</a></div></div>
+</div>
+
+<h2>what you can get</h2>
+<p class="note">every price here is the no-logo price. you get the files clean, with no groovesMAXXING branding on them, and post them as your own. no tag needed.</p>
+<div class="rule" style="margin:16px 0 22px">
+<p><b>want 15% off?</b> tag @groovesmaxxing or invite us as a collaborator on the post and you get the tag rate. tick it in the request form. it doesn't apply to the newsletter spot, that one already runs on our channel.</p>
+</div>
+<div class="tiers">
+<div class="tier"><h3>cover art</h3><span class="p">from $75</span><p>cover art for your release, built from your record and the references you send. sized for the stores and your socials.</p><span class="m">one revision, ready within 7 days</span></div>
+<div class="tier add"><h3>animated cover / spotify canvas</h3><span class="p">+$40</span><p>add-on to cover art. your cover, moving, cut as a loop for your posts and as a spotify canvas.</p></div>
+<div class="tier"><h3>reel</h3><span class="p">from $95</span><p>a 9:16 reel with a track card. cut from a real set, or built audio-reactive around your art when there's no footage. we find the best 30 seconds of your track.</p><span class="m">one revision, ready within 7 days</span></div>
+<div class="tier"><h3>motion carousel</h3><span class="p">from $90</span><p>an animated cover and slides that move with your audio: cover, artists, label, release date.</p><span class="m">one revision, ready within 7 days</span></div>
+<div class="tier"><h3>set tracklist</h3><span class="p">from $95</span><p>a timestamped list of every track in your dj set, ready to pin under the upload or drop in the description.</p><span class="m">$195 for long sets or sets heavy on IDs</span></div>
+<div class="tier"><h3>3-reel set pack</h3><span class="p">from $240</span><p>three reels cut from one set, each one starting right before the drop. built from official footage, yours or your channel's.</p><span class="m">one revision, ready within 7 days</span></div>
+<div class="tier"><h3>release week bundle</h3><span class="p">from $295</span><p>cover art, two reels and a motion carousel, built for your release week.</p><span class="m">delivered before release day</span></div>
+<div class="tier"><h3>label month</h3><span class="p">$750 a month</span><p>6 reels, 4 motion carousels and 1 set tracklist every month, for labels with a steady run of releases.</p><span class="m">billed monthly</span></div>
+<div class="tier add"><h3>raw 4K footage cut</h3><span class="p">+$40 a moment</span><p>add-on to a reel, a set pack, the release week bundle or a label month. we cut the moment clean from your 4K footage, no graphics, no track card, ready for you to use as you like.</p></div>
+<div class="tier add"><h3>newsletter spot</h3><span class="p">$25</span><p>a studio partner spot in the fresh grooves friday newsletter, marked studio partner so readers know. the only thing here that runs on our own channel, so the tag rate doesn't apply.</p></div>
+</div>
+
+<h2>how it works</h2>
+<ol class="steps">
+<li>send the request below with links to the music. private soundcloud, dropbox or drive. links only, no attachments.</li>
+<li>we listen. if it fits what we play, we quote it back within a couple of days.</li>
+<li>you pay up front: venmo if you're in the us, card through stripe anywhere.</li>
+<li>we build it and you get one look before it's final.</li>
+<li>you get the files with no logo and post them on your account as your own. if you took the tag rate, tag @groovesmaxxing or invite us as a collaborator.</li>
+</ol>
+
+<h2>good to know</h2>
+<ul class="ticks">
+<li>we only take what fits the page: house, tech house, indie dance and the grooves in between.</li>
+<li>no promises on streams, followers or playlist adds. nobody can honestly promise those.</li>
+<li>the files are yours to post anywhere you want.</li>
+<li>reels and set packs use official footage only, never fan clips.</li>
+<li>every link you send gets checked on our side before we open anything.</li>
+</ul>
+
+<h2 id="request">send a request</h2>
+<form class="req" id="promo" novalidate>
+<div class="two">
+<div class="f"><label for="p-name">artist or label name</label><input type="text" id="p-name" name="name" maxlength="120" autocomplete="organization" required></div>
+<div class="f"><label for="p-email">email</label><input type="email" id="p-email" name="email" maxlength="320" autocomplete="email" inputmode="email" required><small>where we send the quote. nothing else.</small></div>
+</div>
+<div class="two">
+<div class="f"><label for="p-ig">instagram</label><input type="text" id="p-ig" name="ig_handle" maxlength="31" placeholder="@yourname" autocapitalize="none" autocomplete="off"></div>
+<div class="f"><label for="p-service">what you're after</label><select id="p-service" name="service" required>
+<option value="">pick one</option>
+<option value="cover">cover art, from $75</option>
+<option value="canvas_addon">cover art + animated cover / canvas, from $115</option>
+<option value="reel">reel, from $95</option>
+<option value="carousel">motion carousel, from $90</option>
+<option value="tracklist">set tracklist, from $95</option>
+<option value="tracklist_long">set tracklist, long or heavy-ID set, $195</option>
+<option value="set_pack">3-reel set pack, from $240</option>
+<option value="release_bundle">release week bundle, from $295</option>
+<option value="label_month">label month, $750 a month</option>
+<option value="newsletter">newsletter spot, $25</option>
+<option value="unsure">not sure yet</option>
+</select></div>
+</div>
+<div><label class="pick"><input type="checkbox" id="p-raw" name="raw_addon" value="1"> add raw 4K footage cuts (+$40 a moment, with a reel, set pack, bundle or label month)</label>
+<label class="pick"><input type="checkbox" id="p-tag" name="tag_rate" value="1"> i'll tag @groovesmaxxing or invite you as a collaborator (15% off)</label><p class="chips">the tag rate doesn't apply to the newsletter spot.</p></div>
+<div class="f"><span class="lab" id="p-us-lab">where are you based?</span><div class="seg" role="radiogroup" aria-labelledby="p-us-lab">
+<label><input type="radio" name="in_us" value="1" checked> the us (venmo or card)</label>
+<label><input type="radio" name="in_us" value="0"> anywhere else (card via stripe)</label>
+</div></div>
+<div class="f"><label for="p-links">links to the music</label><textarea id="p-links" name="links" rows="3" placeholder="https://soundcloud.com/you/track/s-private" required></textarea><small>one per line, up to 5. private soundcloud, dropbox, drive, a release page. no attachments.</small></div>
+<div class="f"><label for="p-date">release date</label><input type="date" id="p-date" name="release_date"><small>if there is one.</small></div>
+<div class="f"><label for="p-notes">looking for something specific?</label><textarea id="p-notes" name="notes" maxlength="1500" placeholder="the vibe, a post of ours you loved, the footage you have, a deadline..."></textarea></div>
+<p class="chips" id="p-looks" aria-live="polite">looks picked: none yet, tick some above</p>
+<div class="hp" aria-hidden="true"><label for="p-web">website</label><input type="text" id="p-web" name="website" tabindex="-1" autocomplete="off"></div>
+<button class="send" type="submit" id="p-send">send the request</button>
+<div class="msg" id="p-msg" role="status" aria-live="polite"></div>
+<noscript><p class="note">the form needs javascript. email <a href="mailto:groovesmaxxing@gmail.com?subject=studio%20request">groovesmaxxing@gmail.com</a> with your links instead.</p></noscript>
+</form>
+
+<h2>keep the grooves comin'</h2>
+<div class="tip">
+<p class="note" style="margin-top:0">like our work on here? every scan costs us a few cents in recognition credits and every tagged set costs a few hours, and the free stuff stays free. you can support us to keep the grooves comin'.</p>
+<a class="cta" href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice 🧃</a>
+<p class="note" style="font-size:.85rem">a juice never buys a say in the picks. the picks stay ours.</p>
+</div>
+
+<p class="fine">vibes + grooves, maxxed 📈 · questions: <a href="mailto:groovesmaxxing@gmail.com?subject=studio">groovesmaxxing@gmail.com</a> · <a href="/privacy">privacy</a> · <a href="/terms">terms</a></p>
+
+</div>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+<script src="/gmx-motion.js?v=3" defer></script>
+<script src="/gmx-more.js?v=3" defer></script>
+<script src="/gmx-studio.js?v=2" defer></script>
+<script src="/gmx-refresh.js?v=1" defer></script>
+<script src="/gmx-nav.js?v=47" defer></script>
+<script src="/gmx-sheet.js?v=5" defer></script>
+</body>
+</html>
