@@ -1,17 +1,8 @@
 {
-"generated": "2026-12-03T11:42:58+00:00",
+"generated": "2026-12-04T18:06:56+00:00",
 "artist_count": 704,
-"artists_with_events": 122,
+"artists_with_events": 123,
 "events": [
-{
-"date": "2026-12-03",
-"event": "Prospa",
-"venue": "LIV Nightclub Miami",
-"city": "Miami Beach",
-"region": "FL",
-"url": "https://www.ticketweb.com/event/prospa-liv-nightclub-miami-tickets/15050793",
-"artist": "Prospa"
-},
 {
 "date": "2026-12-04",
 "event": "Anyma presents ÆDEN",
@@ -427,6 +418,15 @@
 "artist": "Tiësto"
 },
 {
+"date": "2026-12-11",
+"event": "Westend - Ages 18+",
+"venue": "Decca Live",
+"city": "Jacksonville",
+"region": "FL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVkA",
+"artist": "Westend"
+},
+{
 "date": "2026-12-12",
 "event": "Defected Sydney 2026",
 "venue": "ivy Sydney",
@@ -434,6 +434,15 @@
 "region": "NSW",
 "url": "https://www.moshtix.com.au/v2/event/defected-sydney-2026/198268",
 "artist": "David Penn"
+},
+{
+"date": "2026-12-12",
+"event": "Nightvision x DJ Mag: JAZZY // Edinburgh - DAY PARTY",
+"venue": "The Pitt",
+"city": "Edinburgh",
+"region": "GB",
+"url": "https://www.universe.com/events/nightvision-x-dj-mag-jazzy-edinburgh-day-party-tickets-LVNY3S?ref=ticketmaster",
+"artist": "Jazzy"
 },
 {
 "date": "2026-12-12",
@@ -1049,6 +1058,15 @@
 },
 {
 "date": "2027-01-01",
+"event": "GORGON CITY",
+"venue": "REBEL",
+"city": "Toronto",
+"region": "ON",
+"url": "https://www.ticketweb.ca/event/gorgon-city-rebel-tickets/15085653",
+"artist": "Gorgon City"
+},
+{
+"date": "2027-01-01",
 "event": "Wax Motif",
 "venue": "Nova SD",
 "city": "San Diego",
@@ -1100,6 +1118,15 @@
 "region": "CA",
 "url": "https://www.ticketmaster.com/cid-hollywood-california-01-09-2027/event/0900653032FDAFBF",
 "artist": "CID"
+},
+{
+"date": "2027-01-15",
+"event": "Adam Beyer",
+"venue": "131 McCormack Street",
+"city": "Toronto",
+"region": "ON",
+"url": "https://www.ticketweb.ca/event/adam-beyer-131-mccormack-street-tickets/15088913?REFERRAL_ID=tmfeed",
+"artist": "Adam Beyer"
 },
 {
 "date": "2027-01-15",
@@ -1316,6 +1343,15 @@
 "region": "MA",
 "url": "https://www.ticketmaster.com/infected-mushroom-live-band-boston-massachusetts-01-30-2027/event/01006564A6CA7DFA",
 "artist": "Infected Mushroom"
+},
+{
+"date": "2027-01-30",
+"event": "J. Worra - 1.30.27 @ Forum - Columbus, OH",
+"venue": "",
+"city": "",
+"region": "",
+"url": "https://www.universe.com/events/j-worra-1-30-27-forum-columbus-oh-tickets-Z79LPS?ref=ticketmaster",
+"artist": "J. Worra"
 },
 {
 "date": "2027-01-30",
@@ -1760,6 +1796,15 @@
 },
 {
 "date": "2027-02-26",
+"event": "Horse Meat Disco at DEYA Brewery",
+"venue": "DEYA Brewery Taproom",
+"city": "Cheltenham ",
+"region": "GB",
+"url": "https://www.universe.com/events/horse-meat-disco-at-deya-brewery-tickets-N28Q9M?ref=ticketmaster",
+"artist": "Horse Meat Disco"
+},
+{
+"date": "2027-02-26",
 "event": "Westend - Ages 21+",
 "venue": "Brooklyn Steel",
 "city": "Brooklyn",
@@ -1858,6 +1903,24 @@
 "artist": "MEDUZA"
 },
 {
+"date": "2027-03-05",
+"event": "Glitterbox",
+"venue": "NX",
+"city": "Newcastle Upon Tyne",
+"region": "GB",
+"url": "https://www.universe.com/events/glitterbox-tickets-8BG59N?ref=ticketmaster",
+"artist": "Michael Gray"
+},
+{
+"date": "2027-03-05",
+"event": "OMAR+",
+"venue": "Outernet Live",
+"city": "London",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/omar-london-05-03-2027/event/37006584CF8695F2",
+"artist": "Omar+"
+},
+{
 "date": "2027-03-06",
 "event": "GORGON CITY",
 "venue": "Greenwood Hotel",
@@ -1892,6 +1955,15 @@
 "region": "NY",
 "url": "https://www.ticketmaster.com/mau-p-presents-generation-rebrand-new-york-new-york-03-06-2027/event/3B00656EEE6E5E03",
 "artist": "Mau P"
+},
+{
+"date": "2027-03-06",
+"event": "Ella Langley - The Dandelion Tour",
+"venue": "American Airlines Center",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
+"artist": "Wade"
 },
 {
 "date": "2027-03-11",
@@ -2306,6 +2378,15 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/franky-rizardo-flow-glasgow-glasgow-04-04-2027/event/3600657E93142ADE",
 "artist": "Franky Rizardo"
+},
+{
+"date": "2027-04-17",
+"event": "ENTER THE REALM - GORGON CITY & DENIS SULTA",
+"venue": "The Telegraph Building",
+"city": "Belfast",
+"region": "GB",
+"url": "https://www.ticketmaster.ie/enter-the-realm-gorgon-city-denis-belfast-17-04-2027/event/380065827C380BCF",
+"artist": "Gorgon City"
 },
 {
 "date": "2027-04-20",
