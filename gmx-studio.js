@@ -10,7 +10,7 @@
   /* the menu (2026-12-03): every price is the no-logo price. tag_rate = 15% off when they tag us or invite us as collaborator.
      keys are the service values the form posts. */
   var SERVICES={cover:'cover art, from $75', canvas_addon:'cover art + animated cover / canvas, from $115', reel:'reel, from $95',
-    carousel:'motion carousel, from $90', tracklist:'set tracklist, from $95', tracklist_long:'set tracklist, long or heavy-ID set, $195',
+    carousel:'motion carousel, from $90', support:'dj support carousel, up to 10 djs, $140', tracklist:'set tracklist, from $95', tracklist_long:'set tracklist, long or heavy-ID set, $195',
     set_pack:'3-reel set pack, from $240', release_bundle:'release week bundle, from $295', label_month:'label month, $750 a month',
     newsletter:'newsletter spot, $25', unsure:'not sure yet'};
   var RAW_OK={reel:1,set_pack:1,release_bundle:1,label_month:1,unsure:1};
