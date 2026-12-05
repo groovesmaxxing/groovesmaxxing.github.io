@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:25:38Z",
+ "generated": "2026-12-05T18:55:34Z",
  "pages": 1195,
  "links": {
   "checkable": 17250,
@@ -11,224 +11,11 @@
   },
   "checked_within_recheck": 6972,
   "asked_this_run": 700,
-  "unknown": 6637,
+  "unknown": 6850,
   "budget": 700,
   "recheck_days": 10
  },
  "broken": [
-  {
-   "url": "https://songstats.com/track/1ic3xo6j",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/san-pacho",
-    "/artists/tobehonest"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/t8vgyfln",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/max-styler",
-    "/artists/vintage-culture"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/uql1x3ds",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/no-static",
-    "/artists/welker"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/v39o8k0m",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/franky-wah",
-    "/artists/tripolism"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/yailsgxm",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/adam-ten",
-    "/artists/yamagucci"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/1go5c3lr",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/79dizylg",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/artists/gudfella"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/jhfmkt49",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/kjizghem",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/lt6rse91",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/mdw2a6br",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/oskrwl5q",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/pyoucq3f",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/syxfqpdm",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/v5lp2x7m",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://songstats.com/track/zjfkmvgr",
-   "kind": "other",
-   "code": 404,
-   "note": null,
-   "title": null,
-   "pages": [
-    "/dj-support"
-   ],
-   "page_count": 1,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-10T18:11:51Z"
-  },
   {
    "url": "https://soundcloud.com/brandonsounds/bountyhunter-dimitri-vegas-junkie-kid-woops-brandon-remix",
    "kind": "soundcloud",
@@ -486,7 +273,7 @@
     "/tracklists/dombresky-process-radio-128"
    ],
    "page_count": 5,
-   "checked": "2026-11-09T21:01:31Z",
+   "checked": "2026-12-05T18:55:34Z",
    "first_seen": "2026-11-02T20:29:27Z"
   },
   {
@@ -3118,20 +2905,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/0onnxQCUN3Kr2D8fMSpfq5",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Voltage",
-   "pages": [
-    "/friday",
-    "/tracklists/no-static-experts-only-radio-068"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0v6S9HPCQPylz0JbDGD4mN",
    "kind": "spotify",
    "code": 200,
@@ -3314,20 +3087,6 @@
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
-   "url": "https://open.spotify.com/track/1H3ognNITW8bmuYl2BEdf1",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "17",
-   "pages": [
-    "/friday",
-    "/tracklists/miss-monique-kappa-futurfestival-voyager-stage-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-10T18:11:51Z",
-   "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1HAflwKirsoDsun2cOIBvx",
    "kind": "spotify",
    "code": 200,
@@ -3382,6 +3141,34 @@
    "page_count": 2,
    "checked": "2026-11-22T18:00:13Z",
    "first_seen": "2026-11-22T18:00:13Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1NUIuPjVHeH3jsLQAZ58ee",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Can't Stop",
+   "pages": [
+    "/tracklists/franky-rizardo-flow-superclub-peru-2025",
+    "/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-14T16:42:49Z",
+   "first_seen": "2026-12-05T18:55:34Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1PjydXKswaCmzLdORc1X29",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Zero Azucar",
+   "pages": [
+    "/tracklists/franky-rizardo-coachella-2026",
+    "/tracklists/franky-rizardo-flow-superclub-peru-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-05T18:55:34Z"
   }
  ],
  "anchors_broken": [
@@ -3394,5 +3181,5 @@
    "href": "/calendar#e-seismic-2026"
   }
  ],
- "summary": "22 broken, 4 moved, 3260 read differently, 2 broken anchors, 6972 of 17250 links checked in the last 10 days"
+ "summary": "6 broken, 4 moved, 3254 read differently, 2 broken anchors, 6972 of 17250 links checked in the last 10 days"
 }
