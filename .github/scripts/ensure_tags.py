@@ -245,6 +245,16 @@ except OSError:
 def _plain(s):
     return _html.unescape(re.sub(r'<[^>]+>', ' ', re.sub(r'<(?:div|span) class="(?:get|thx|gnote|soft|sig[^"]*|lab)">.*?</(?:div|span)>', '', s, flags=re.S))).replace('\u00a0', ' ')
 
+# a row's cell as the clip name reads it (2026-12-06). the strip under the row goes whole: its closing tag has to
+# match its opening one, or the gnote span inside a follow strip ("we could not name it, follow") ends the match
+# early and the follow names land in the name ("Volkoder - ID Volkoder"). the artist links go for nothing, not
+# a space, so a comma after a linked name stays where the row has it ("Bipolar Sunshine , Nariman"). a line break
+# is the one tag that stands between two words
+def _cell(s):
+    s = re.sub(r'<(div|span) class="(?:get|thx|gnote|soft|sig[^"]*|lab)">.*?</\1>', '', s, flags=re.S)
+    s = re.sub(r'<br\s*/?>', ' ', s)
+    return ' '.join(_html.unescape(re.sub(r'<[^>]+>', '', s)).replace('\u00a0', ' ').split())
+
 def _secs(t):
     p = [int(x) for x in t.split(':')]
     return sum(v * 60 ** i for i, v in enumerate(reversed(p)))
@@ -269,7 +279,7 @@ def video(path, s):
     total = _secs(dur.group(1)) if dur else None
     rows = []
     for m in re.finditer(r'<tr[^>]*>\s*<td class="t"><a href="([^"]*[?&]t=(\d+)s)"[^>]*>[^<]*</a></td>\s*<td class="n">[^<]*</td>\s*<td class="x">(.*?)</td>\s*</tr>', s, re.S):
-        nm = ' '.join(_plain(m.group(3)).split())
+        nm = _cell(m.group(3))
         if not nm or re.match(r'^ID\s*-\s*ID\b', nm, re.I): continue
         rows.append((int(m.group(2)), _html.unescape(m.group(1)), nm))
     clips = []
