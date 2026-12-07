@@ -34,7 +34,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .mast{padding:44px 0 10px}
 .eyebrow{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.34em;color:var(--racing);text-transform:uppercase}
 h1{font-weight:900;font-size:clamp(2.4rem,7vw,3.6rem);line-height:1.02;letter-spacing:-.02em;margin:14px 0 16px}
-h1 .rd{color:var(--racing)}
+h1 .rd{color:var(--racing);-webkit-text-stroke:0;letter-spacing:-.005em}
 .lede{color:#c9c9c4;font-size:1.05rem;line-height:1.6;max-width:640px}
 h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-spacing:.3em;color:var(--steel);text-transform:uppercase;margin:52px 0 14px}
 .note{color:#c9c9c4;line-height:1.7;max-width:640px;margin-top:10px}
@@ -143,7 +143,7 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <h2>what you can get</h2>
 <p class="note">every job is quoted to the record and the scope. you get the price before any work starts, and nothing is charged for asking. you get the files clean, with no groovesMAXXING branding on them, and post them as your own. no tag needed.</p>
 <div class="rule" style="margin:16px 0 22px">
-<p><b>want 15% off your quote?</b> tag @groovesmaxxing or invite us as a collaborator on the post and you get the tag rate. tick it in the request form. it doesn't apply to the newsletter spot, that one already runs on our channel.</p>
+<p><b>want 15% off your quote?</b> tag @groovesmaxxing or invite us as a collaborator on the post and you get the tag rate. tick it in the request form. it doesn't apply to the newsletter spot, which already runs on our channel, or to the support report and the leak watch, where nothing gets posted.</p>
 </div>
 <div class="tiers">
 <div class="tier"><h3>cover art</h3><p>cover art for your release, built from your record and the references you send. sized for the stores and your socials.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/cover-art" aria-label="more on cover art">more →</a></div>
@@ -151,7 +151,9 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <div class="tier"><h3>reel</h3><p>a 9:16 reel with a track card. cut from a real set, or built audio-reactive around your art when there's no footage. we find the best 30 seconds of your track.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/reels" aria-label="more on reels">more →</a></div>
 <div class="tier"><h3>motion carousel</h3><p>an animated cover and slides that move with your audio: cover, artists, label, release date.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/motion-carousels" aria-label="more on motion carousels">more →</a></div>
 <div class="tier"><h3>dj support carousel</h3><p>other djs playing your record, one clip per slide. every clip checked to be your track, with the dj and the event named on the slide. we hunt the footage on official accounts, the djs', festivals' and promoters', and you can send links to clips you have. send only what you have the right to use.</p><span class="m">up to 10 djs. it has to be on film, and if we find fewer clips than you hoped, we tell you before you pay.</span><a class="more" href="/studio/dj-support-carousel" aria-label="more on the dj support carousel">more →</a></div>
+<div class="tier"><h3>dj support report</h3><p>one document listing every dj we can prove played your record, each with the date, the event and a link to the clip or the published tracklist. every play checked to be your track, no video editing.</p><span class="m">it has to be on film or in a published tracklist. if we find fewer plays than you hoped, we tell you before you pay.</span><a class="more" href="/studio/dj-support-report" aria-label="more on the dj support report">more →</a></div>
 <div class="tier"><h3>set tracklist</h3><p>a timestamped list of every track in your dj set, ready to pin under the upload or drop in the description.</p><span class="m">long sets and sets heavy on IDs too</span><a class="more" href="/studio/set-tracklists" aria-label="more on set tracklists">more →</a></div>
+<div class="tier"><h3>leak watch</h3><p>for a record that isn't out yet. we listen for it on soundcloud uploads and reposts and in dj sets until release day, and email you the link when it turns up. one summary on release day, including when nothing did.</p><span class="m">runs until release day. we tell you where it is, we don't take anything down.</span><a class="more" href="/studio/leak-watch" aria-label="more on the leak watch">more →</a></div>
 <div class="tier"><h3>3-reel set pack</h3><p>three reels cut from one set, each one starting right before the drop. built from official footage, yours or your channel's.</p><span class="m">one revision, ready within 7 days</span></div>
 <div class="tier"><h3>release week bundle</h3><p>cover art, two reels and a motion carousel, built for your release week.</p><span class="m">delivered before release day</span><a class="more" href="/studio/release-week" aria-label="more on the release week bundle">more →</a></div>
 <div class="tier"><h3>label month</h3><p>6 reels, 4 motion carousels and 1 set tracklist every month, for labels with a steady run of releases.</p><span class="m">billed monthly</span></div>
@@ -192,8 +194,10 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <option value="reel">reel</option>
 <option value="carousel">motion carousel</option>
 <option value="support">dj support carousel, up to 10 djs</option>
+<option value="support_report">dj support report</option>
 <option value="tracklist">set tracklist</option>
 <option value="tracklist_long">set tracklist, long or heavy-ID set</option>
+<option value="leak_watch">leak watch until release day</option>
 <option value="set_pack">3-reel set pack</option>
 <option value="release_bundle">release week bundle</option>
 <option value="label_month">label month</option>
@@ -202,7 +206,7 @@ button.send[disabled]{opacity:.5;cursor:wait}
 </select></div>
 </div>
 <div><label class="pick"><input type="checkbox" id="p-raw" name="raw_addon" value="1"> add raw 4K footage cuts (with a reel, set pack, bundle or label month)</label>
-<label class="pick"><input type="checkbox" id="p-tag" name="tag_rate" value="1"> i'll tag @groovesmaxxing or invite you as a collaborator (15% off your quote)</label><p class="chips">the tag rate doesn't apply to the newsletter spot.</p></div>
+<label class="pick"><input type="checkbox" id="p-tag" name="tag_rate" value="1"> i'll tag @groovesmaxxing or invite you as a collaborator (15% off your quote)</label><p class="chips">the tag rate doesn't apply to the newsletter spot, the support report or the leak watch.</p></div>
 <div class="f"><span class="lab" id="p-us-lab">where are you based?</span><div class="seg" role="radiogroup" aria-labelledby="p-us-lab">
 <label><input type="radio" name="in_us" value="1" checked> the us (venmo or card)</label>
 <label><input type="radio" name="in_us" value="0"> anywhere else (card via stripe)</label>
@@ -230,7 +234,7 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 <script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-more.js?v=3" defer></script>
-<script src="/gmx-studio.js?v=4" defer></script>
+<script src="/gmx-studio.js?v=5" defer></script>
 <script src="/gmx-refresh.js?v=1" defer></script>
 <script src="/gmx-nav.js?v=49" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>

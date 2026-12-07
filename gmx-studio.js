@@ -10,10 +10,13 @@
   /* the menu (2026-12-03): no prices on the page, every job is quoted by email. tag_rate = 15% off the quote when they tag us or invite us as collaborator.
      keys are the service values the form posts. */
   var SERVICES={cover:'cover art', canvas_addon:'cover art + animated cover / canvas', reel:'reel',
-    carousel:'motion carousel', support:'dj support carousel, up to 10 djs', tracklist:'set tracklist', tracklist_long:'set tracklist, long or heavy-ID set',
+    carousel:'motion carousel', support:'dj support carousel, up to 10 djs', support_report:'dj support report',
+    tracklist:'set tracklist', tracklist_long:'set tracklist, long or heavy-ID set', leak_watch:'leak watch until release day',
     set_pack:'3-reel set pack', release_bundle:'release week bundle', label_month:'label month',
     newsletter:'newsletter spot', unsure:'not sure yet'};
   var RAW_OK={reel:1,set_pack:1,release_bundle:1,label_month:1,unsure:1};
+  /* nothing gets posted with these, so the tag rate is off (2026-12-06, same set as NO_TAG_RATE in the api) */
+  var NO_TAG={newsletter:'the newsletter spot', support_report:'the support report', leak_watch:'the leak watch'};
 
   function looks(){ return Array.prototype.slice.call(document.querySelectorAll('input[data-look]:checked')).map(function(i){return i.value;}); }
   function showLooks(){ var n=looks().length; chips.textContent='looks picked: '+(n? n+' (they ride along with your request)':'none yet, tick some above'); }
@@ -40,7 +43,8 @@
     if(!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(b.email)) return 'that email does not look right.';
     if(!b.service) return 'pick what you\'re after.';
     if(b.raw_addon&&!RAW_OK[b.service]) return 'raw 4K footage cuts come with a reel, a set pack, the release week bundle or a label month.';
-    if(b.tag_rate&&b.service==='newsletter') return 'the tag rate doesn\'t apply to the newsletter spot, untick it.';
+    if(b.tag_rate&&NO_TAG[b.service]) return 'the tag rate doesn\'t apply to '+NO_TAG[b.service]+', untick it.';
+    if(b.service==='leak_watch'&&!b.release_date) return 'the leak watch runs until release day, add the release date.';
     if(!b.links.length) return 'add at least one link to the music.';
     for(var i=0;i<b.links.length;i++){ if(!/^https?:\/\/[^\s]+\.[a-z]{2,}/i.test(b.links[i])) return 'every link has to start with https:// (links only, no files).'; }
     return '';
