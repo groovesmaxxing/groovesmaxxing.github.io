@@ -63,6 +63,8 @@ h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-sp
 .tier p{grid-column:1/-1;color:#c9c9c4;line-height:1.6;font-size:.95rem}
 .tier .m{grid-column:1/-1;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel);letter-spacing:.04em}
 .tier.add{border-style:dashed}
+.tier .more{grid-column:1/-1;justify-self:start;display:inline-block;padding:10px 0 4px;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel);text-decoration:none;letter-spacing:.04em}
+.tier .more:hover{color:var(--racing)}
 .steps{counter-reset:s;list-style:none;max-width:660px}
 .steps li{counter-increment:s;position:relative;padding:10px 0 10px 46px;color:#c9c9c4;line-height:1.6;border-bottom:1px solid var(--line)}
 .steps li::before{content:counter(s);position:absolute;left:0;top:9px;width:30px;height:30px;border-radius:50%;border:1px solid var(--racing);color:var(--racing);font-family:'Space Mono',monospace;font-size:.85rem;display:flex;align-items:center;justify-content:center}
@@ -144,14 +146,14 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <p><b>want 15% off your quote?</b> tag @groovesmaxxing or invite us as a collaborator on the post and you get the tag rate. tick it in the request form. it doesn't apply to the newsletter spot, that one already runs on our channel.</p>
 </div>
 <div class="tiers">
-<div class="tier"><h3>cover art</h3><p>cover art for your release, built from your record and the references you send. sized for the stores and your socials.</p><span class="m">one revision, ready within 7 days</span></div>
+<div class="tier"><h3>cover art</h3><p>cover art for your release, built from your record and the references you send. sized for the stores and your socials.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/cover-art" aria-label="more on cover art">more →</a></div>
 <div class="tier add"><h3>animated cover / spotify canvas</h3><p>add-on to cover art. your cover, moving, cut as a loop for your posts and as a spotify canvas.</p></div>
-<div class="tier"><h3>reel</h3><p>a 9:16 reel with a track card. cut from a real set, or built audio-reactive around your art when there's no footage. we find the best 30 seconds of your track.</p><span class="m">one revision, ready within 7 days</span></div>
-<div class="tier"><h3>motion carousel</h3><p>an animated cover and slides that move with your audio: cover, artists, label, release date.</p><span class="m">one revision, ready within 7 days</span></div>
-<div class="tier"><h3>dj support carousel</h3><p>other djs playing your record, one clip per slide. every clip checked to be your track, with the dj and the event named on the slide. we hunt the footage on official accounts, the djs', festivals' and promoters', and you can send links to clips you have. send only what you have the right to use.</p><span class="m">up to 10 djs. it has to be on film, and if we find fewer clips than you hoped, we tell you before you pay.</span></div>
-<div class="tier"><h3>set tracklist</h3><p>a timestamped list of every track in your dj set, ready to pin under the upload or drop in the description.</p><span class="m">long sets and sets heavy on IDs too</span></div>
+<div class="tier"><h3>reel</h3><p>a 9:16 reel with a track card. cut from a real set, or built audio-reactive around your art when there's no footage. we find the best 30 seconds of your track.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/reels" aria-label="more on reels">more →</a></div>
+<div class="tier"><h3>motion carousel</h3><p>an animated cover and slides that move with your audio: cover, artists, label, release date.</p><span class="m">one revision, ready within 7 days</span><a class="more" href="/studio/motion-carousels" aria-label="more on motion carousels">more →</a></div>
+<div class="tier"><h3>dj support carousel</h3><p>other djs playing your record, one clip per slide. every clip checked to be your track, with the dj and the event named on the slide. we hunt the footage on official accounts, the djs', festivals' and promoters', and you can send links to clips you have. send only what you have the right to use.</p><span class="m">up to 10 djs. it has to be on film, and if we find fewer clips than you hoped, we tell you before you pay.</span><a class="more" href="/studio/dj-support-carousel" aria-label="more on the dj support carousel">more →</a></div>
+<div class="tier"><h3>set tracklist</h3><p>a timestamped list of every track in your dj set, ready to pin under the upload or drop in the description.</p><span class="m">long sets and sets heavy on IDs too</span><a class="more" href="/studio/set-tracklists" aria-label="more on set tracklists">more →</a></div>
 <div class="tier"><h3>3-reel set pack</h3><p>three reels cut from one set, each one starting right before the drop. built from official footage, yours or your channel's.</p><span class="m">one revision, ready within 7 days</span></div>
-<div class="tier"><h3>release week bundle</h3><p>cover art, two reels and a motion carousel, built for your release week.</p><span class="m">delivered before release day</span></div>
+<div class="tier"><h3>release week bundle</h3><p>cover art, two reels and a motion carousel, built for your release week.</p><span class="m">delivered before release day</span><a class="more" href="/studio/release-week" aria-label="more on the release week bundle">more →</a></div>
 <div class="tier"><h3>label month</h3><p>6 reels, 4 motion carousels and 1 set tracklist every month, for labels with a steady run of releases.</p><span class="m">billed monthly</span></div>
 <div class="tier add"><h3>raw 4K footage cut</h3><p>add-on to a reel, a set pack, the release week bundle or a label month. we cut the moment clean from your 4K footage, no graphics, no track card, ready for you to use as you like.</p></div>
 <div class="tier add"><h3>newsletter spot</h3><p>a studio partner spot in the fresh grooves friday newsletter, marked studio partner so readers know. the only thing here that runs on our own channel, so the tag rate doesn't apply.</p></div>
@@ -228,7 +230,7 @@ button.send[disabled]{opacity:.5;cursor:wait}
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 <script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-more.js?v=3" defer></script>
-<script src="/gmx-studio.js?v=3" defer></script>
+<script src="/gmx-studio.js?v=4" defer></script>
 <script src="/gmx-refresh.js?v=1" defer></script>
 <script src="/gmx-nav.js?v=48" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>

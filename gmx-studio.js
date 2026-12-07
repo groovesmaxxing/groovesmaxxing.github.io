@@ -18,6 +18,12 @@
   function looks(){ return Array.prototype.slice.call(document.querySelectorAll('input[data-look]:checked')).map(function(i){return i.value;}); }
   function showLooks(){ var n=looks().length; chips.textContent='looks picked: '+(n? n+' (they ride along with your request)':'none yet, tick some above'); }
   document.querySelectorAll('input[data-look]').forEach(function(i){ i.addEventListener('change',showLooks); });
+  /* ?service=<key> from a studio service page preselects the menu, only when it is a real option (2026-12-06). */
+  (function(){
+    var want=''; try{ want=new URLSearchParams(window.location.search).get('service')||''; }catch(e){ return; }
+    var sel=form.elements.service; if(!want||!sel) return;
+    for(var i=0;i<sel.options.length;i++){ if(sel.options[i].value&&sel.options[i].value===want){ sel.value=want; break; } }
+  })();
 
   function say(kind,html){ msg.className='msg on '+kind; msg.innerHTML=html; msg.scrollIntoView({block:'nearest',behavior:'smooth'}); }
   function esc(s){ return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
