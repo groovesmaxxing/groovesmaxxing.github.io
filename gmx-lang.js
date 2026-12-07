@@ -52,6 +52,8 @@ function tr(s,ctx){
 
 /* ---- the page: originals are kept so english comes back exactly ---- */
 function skipped(el){return !el||!el.closest||!!el.closest(SKIP)}
+/* a textarea keeps what is typed in it, but its placeholder and label attributes are site words like any other */
+function field(el){return el.tagName==='TEXTAREA'&&!skipped(el.parentElement)}
 function text(n){
   var r=texts.get(n),v=n.data;
   if(r&&v===r[1])return;                      /* our own write */
@@ -71,7 +73,7 @@ function walk(root){
   var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return skipped(n.parentElement)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}}),n;
   while((n=w.nextNode()))text(n);
   var els=[root].concat([].slice.call(root.querySelectorAll('['+ATTRS.join('],[')+']')));
-  els.forEach(function(el){if(!skipped(el))ATTRS.forEach(function(a){if(el.hasAttribute(a))attr(el,a)})});
+  els.forEach(function(el){if(!skipped(el)||field(el))ATTRS.forEach(function(a){if(el.hasAttribute(a))attr(el,a)})});
 }
 function watch(){
   if(mo||!window.MutationObserver)return;
@@ -80,7 +82,7 @@ function watch(){
     list.forEach(function(r){
       if(r.type==='childList')r.addedNodes.forEach(function(n){walk(n);if(n.nodeType===1){if(n.matches&&n.matches(EN_BLOCKS)&&!n.hasAttribute('lang')){n.setAttribute('lang','en');n.setAttribute('data-gmx-en','')}markEn(n)}});
       else if(r.type==='characterData'){if(!skipped(r.target.parentElement))text(r.target)}
-      else if(!skipped(r.target))attr(r.target,r.attributeName);
+      else if(!skipped(r.target)||field(r.target))attr(r.target,r.attributeName);
     });
     mo.takeRecords();observe();
   });
