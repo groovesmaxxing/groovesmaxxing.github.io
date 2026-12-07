@@ -691,6 +691,16 @@ words:{
 'no events in the last 90 days':'sin eventos en los últimos 90 días','not enough closes to chart yet':'todavía no hay suficientes cierres para graficar',
 'chart range':'rango de la gráfica',
 'ticker tape':'cinta de cotizaciones','hide the ticker tape':'ocultar la cinta de cotizaciones',
+/* the fresh page (2026-12-06): /fresh, the link in bio, story stickers, dms and the youtube descriptions */
+'the good stuff,':'lo bueno,','every friday.':'cada viernes.',
+'we listen to everything that drops and keep the heaters: new house, tech house and indie dance. zero skips.':'escuchamos todo lo que sale y nos quedamos con los heaters: house, tech house e indie dance nuevos. cero skips.',
+'free, every friday. leave whenever':'gratis, cada viernes. te sales cuando quieras',
+"this week's issue":'el número de esta semana','every issue, free to read':'cada número, gratis para leer','read it':'léelo',
+'newest tracklists':'los tracklists más nuevos','the latest sets, tracklisted row by row.':'los sets más recientes, con tracklist fila por fila.',
+'the newest sets live on the tracklists page':'los sets más nuevos están en la página de tracklists',
+'out this friday':'sale este viernes','every release that cleared the week':'cada lanzamiento que pasó el filtro de la semana',
+'house, tech house, techno and indie dance, dated and labeled, in one place. or press play on the playlist.':'house, tech house, techno e indie dance, con fecha y disquera, en un solo lugar. o dale play a la playlist.',
+'keep digging':'sigue escarbando','more to dig':'más para escarbar','scan a track':'escanea un track','the music recognizer':'el reconocedor de música',
 },
 scoped:[
 /* the groove exchange (2026-11-11): short words that are prose fragments or other words elsewhere on the site. the pill

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-9U2R6zxufPi5L5RKggWsxq2tOoscZDt+cL0QOP3RM+w=' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="groovesMAXX">
+<meta name="theme-color" content="#0B0B0D">
+<title>the good stuff, every friday | groovesMAXXING</title>
+<meta name="description" content="we listen to everything that drops and keep the heaters: new house, tech house and indie dance. the friday email, the newest tracklists and this week's releases, in one place.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="the good stuff, every friday | groovesMAXXING">
+<meta property="og:url" content="https://groovesmaxxing.com/fresh">
+<meta property="og:description" content="we listen to everything that drops and keep the heaters: new house, tech house and indie dance. the friday email, the newest tracklists and this week's releases, in one place.">
+<meta property="og:image" content="https://groovesmaxxing.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/poppins-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrainsmono-600-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/gmx-fonts.css?v=2">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--night:#0B0B0D;--racing:#FF1C02;--deep:#CC1400;--day:#F2F2EF;--steel:#8A8A93;--line:#26262b;--card:#141417}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--night);color:var(--day);font-family:'Poppins',sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--racing);outline-offset:3px}
+img{display:block;max-width:100%}
+.top{padding-top:18px}
+.back{font-family:'Space Mono',monospace;font-size:.82rem;color:var(--steel);text-decoration:none;letter-spacing:.04em}
+.back:hover{color:var(--racing)}
+.eyebrow{display:block;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.06em;color:var(--racing)}
+
+/* the hero: the logo lockup, the promise, the email box as the one big action, this week's issue beside it */
+.fhero{position:relative;padding:14px 0 8px}
+.fhero::before{content:"";position:absolute;z-index:-1;pointer-events:none;inset:-80px 0 0;
+background-image:radial-gradient(circle,rgba(255,28,2,.34) 1.7px,transparent 2.3px);background-size:16px 16px;
+-webkit-mask-image:radial-gradient(ellipse 70% 60% at 85% 30%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 70% 60% at 85% 30%,#000 0%,transparent 70%)}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.lock{display:inline-flex;align-items:center;gap:12px;text-decoration:none}
+.lock svg{width:44px;height:44px;flex:none;overflow:visible;filter:drop-shadow(0 0 14px rgba(255,28,2,.4))}
+.lock .rings{transform-origin:50% 50%;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.wordmark{font-weight:900;font-size:1.3rem;line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.wordmark .gv{color:var(--day)}
+.wordmark .max{color:var(--racing);text-shadow:0 0 18px rgba(255,28,2,.45)}
+h1{font-weight:900;font-size:clamp(2.5rem,10.5vw,4.6rem);line-height:.98;letter-spacing:-.03em;margin:22px 0 14px}
+h1 .rd{color:var(--racing);text-shadow:0 0 28px rgba(255,28,2,.35)}
+.lede{color:#c9c9c4;font-size:1.04rem;line-height:1.6;max-width:520px}
+
+.join{position:relative;margin:22px 0 0;padding:20px 18px 16px;border-radius:16px;background:linear-gradient(160deg,#1a1a1e,#111114);border:2px solid var(--racing);box-shadow:0 0 0 4px rgba(255,28,2,.12),0 18px 50px -18px rgba(255,28,2,.55);max-width:540px}
+.join h2{font-weight:900;font-size:1.34rem;line-height:1.15;letter-spacing:-.01em;margin:6px 0 0}
+
+.note{font-family:'Space Mono',monospace;font-size:.76rem;color:var(--steel);line-height:1.7;margin:6px 0 0}
+.note a{color:#cfcfc9;border-bottom:1px solid #3a3a40;text-decoration:none}
+.note a:hover{color:var(--racing);border-bottom-color:var(--racing)}
+form.nl{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+form.nl label{position:absolute;left:-9999px}
+form.nl input[type=email]{flex:1 1 220px;min-width:0;min-height:54px;background:var(--night);border:2px solid #3a3a40;border-radius:999px;color:var(--day);font-family:'Space Mono',monospace;font-size:1rem;padding:12px 20px}
+form.nl input[type=email]:focus{border-color:var(--racing);outline:none}
+form.nl input[type=email]:focus-visible{outline:3px solid var(--racing);outline-offset:2px}
+form.nl button[type=submit]{flex:1 1 140px;min-height:54px;font-family:'Space Mono',monospace;font-weight:700;font-size:.86rem;letter-spacing:.12em;border:2px solid var(--racing);background:var(--racing);color:var(--night);padding:12px 24px;border-radius:999px;cursor:pointer;box-shadow:0 0 0 2px #FFFFFF;transition:background .2s,color .2s,transform .2s}
+form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep);color:var(--day);transform:translateY(-2px)}
+form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outline-offset:4px}
+
+/* this week's issue, read from feed.xml */
+.issue{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.issue:hover{border-color:var(--racing);transform:translateY(-3px)}
+.issue .ph{display:none;position:relative;aspect-ratio:1200/630;background:#0f0f12;overflow:hidden}
+.js .issue .ph{display:block}
+.issue .ph img{width:100%;height:100%;object-fit:contain}
+.issue .meta{display:block;padding:14px 16px 16px;border-top:1px solid var(--line)}
+.issue .k{display:block;font-family:'Space Mono',monospace;font-size:.76rem;letter-spacing:.06em;color:var(--racing)}
+.issue .t{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;color:#c9c9c4;font-size:.92rem;line-height:1.55;margin:8px 0 0}
+.issue .d{display:block;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--steel);margin:4px 0 0;min-height:1.3em}
+.issue .go{display:inline-block;font-family:'Space Mono',monospace;font-size:.78rem;color:var(--day);margin:10px 0 0;border-bottom:1px solid var(--racing)}
+
+/* sections */
+.sec{margin:56px 0 0}
+.sec h2.big{font-weight:900;font-size:clamp(1.8rem,5.4vw,2.6rem);line-height:1.08;letter-spacing:-.02em;margin:8px 0 0}
+.sub{color:#c9c9c4;font-size:.98rem;line-height:1.6;margin:8px 0 0;max-width:560px}
+
+/* the three newest tracklists: a swipe rail on a phone, three across on a desktop */
+.rail{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:22px;margin:18px -22px 0;padding:0 22px 8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail li{scroll-snap-align:start}
+.tlc{display:block;height:100%;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.tlc:hover{border-color:var(--racing);transform:translateY(-3px)}
+.tlc .ph{display:block;position:relative;aspect-ratio:16/9;background:#0f0f12;overflow:hidden}
+.tlc .ph img{width:100%;height:100%;object-fit:cover}
+.tlc .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,transparent 70%,rgba(11,11,13,.55))}
+.tlc .meta{display:block;padding:12px 14px 14px;border-top:1px solid var(--line)}
+.tlc .ar{display:block;font-weight:800;font-size:1.02rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
+.tlc .ev{display:block;color:#c9c9c4;font-size:.86rem;margin:2px 0 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
+.tlc .ct{display:flex;justify-content:space-between;gap:8px;font-family:'Space Mono',monospace;font-size:.72rem;color:var(--steel);margin:6px 0 0;min-height:1.3em}
+.tlc .ct b{color:var(--racing);font-weight:400}
+.skel .ph,.skel .ar,.skel .ev,.skel .ct{background:linear-gradient(90deg,#141417 0%,#1d1d22 50%,#141417 100%);background-size:200% 100%;animation:shim 1.4s linear infinite}
+.skel .ar,.skel .ev,.skel .ct{border-radius:4px;width:70%}.skel .ar{width:50%}.skel .ct{width:45%}
+@keyframes shim{to{background-position:-200% 0}}
+.fallback{display:block;padding:18px;border:1px dashed #3a3a40;border-radius:14px;font-family:'Space Mono',monospace;font-size:.82rem;color:#cfcfc9;text-decoration:none}
+.fallback:hover{border-color:var(--racing);color:var(--racing)}
+.js .fallback,.skel{display:none}
+.js .skel{display:block}
+.js .failed .fallback{display:block}.js .failed .skel{display:none}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 0}
+.pill{display:inline-flex;align-items:center;min-height:46px;padding:10px 20px;border:2px solid var(--racing);border-radius:999px;font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.06em;text-decoration:none;color:var(--day);background:rgba(11,11,13,.82);transition:background .2s,color .2s,transform .2s}
+.pill:hover{background:var(--racing);color:var(--night);transform:translateY(-2px)}
+.pill.solid{background:var(--racing);color:var(--night);box-shadow:0 0 0 2px #FFFFFF}
+.pill.solid:hover{background:var(--deep);border-color:var(--deep);color:var(--day)}
+
+/* out this friday: the crate cover and the two ways in */
+.drop{display:grid;margin:18px 0 0;border-radius:18px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.drop .cv{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;background:#1a1410}
+.drop .cv img{width:100%;height:100%;object-fit:cover}
+.drop .tx{padding:20px 18px 22px;background:radial-gradient(ellipse 80% 70% at 100% 0%,rgba(255,28,2,.16),transparent 70%)}
+.drop .tx p{color:#c9c9c4;font-size:.98rem;line-height:1.6;margin:8px 0 0}
+.drop h3{font-weight:900;font-size:1.5rem;line-height:1.15;letter-spacing:-.01em;margin:6px 0 0}
+
+/* more to dig */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0 0}
+.tile{display:flex;flex-direction:column;gap:6px;min-height:96px;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none;transition:border-color .2s,transform .2s}
+.tile:hover{border-color:var(--racing);transform:translateY(-3px)}
+.tile .e{font-size:1.3rem;line-height:1}
+.tile b{font-weight:600;font-size:.92rem;line-height:1.25}
+.tile .ln{font-family:'Space Mono',monospace;font-size:.7rem;line-height:1.45;color:var(--steel)}
+.tile .go{margin-top:auto;font-family:'Space Mono',monospace;font-size:.8rem;color:var(--racing)}
+.end{height:64px}
+
+@media (prefers-reduced-motion:reduce){.lock .rings,.skel .ph,.skel .ar,.skel .ev,.skel .ct{animation:none}.issue:hover,.tlc:hover,.tile:hover,.pill:hover{transform:none}}
+@media (min-width:760px){
+.top{padding-top:30px}
+.fhero{padding-top:34px}
+.hgrid{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;align-items:center}
+.join{padding:24px 24px 18px}
+.rail{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);grid-auto-columns:auto;overflow:visible;margin:18px 0 0;padding:0}
+.drop{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:stretch}
+.drop .cv{aspect-ratio:auto;min-height:340px}
+.drop .tx{padding:36px;display:flex;flex-direction:column;justify-content:center}
+.drop h3{font-size:2rem}
+.tile{min-height:120px;padding:18px}
+}
+</style>
+<link rel="canonical" href="https://groovesmaxxing.com/fresh">
+<link rel="stylesheet" href="/gmx-motion.css?v=3">
+<link rel="stylesheet" href="/gmx-sheet.css?v=4">
+<link rel="stylesheet" href="/gmx-nav.css?v=22">
+<link rel="stylesheet" href="/gmx-read.css?v=10">
+</head>
+<body>
+
+<div class="wrap top"><a class="back" href="/">&larr; groovesmaxxing</a></div>
+
+<header class="fhero">
+<div class="wrap hgrid">
+<div>
+<a class="lock" href="/" aria-label="groovesmaxxing home">
+<svg viewBox="0 0 240 240" aria-hidden="true"><defs><mask id="fr-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><rect width="240" height="240" fill="#fff"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#000" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#fr-cut)"><g class="rings" fill="none"><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="7"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="7"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="7"/></g></g><circle cx="120" cy="120" r="18" fill="#0B0B0D"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<span class="wordmark" translate="no"><span class="gv">grooves</span><span class="max">MAXXING</span></span>
+</a>
+<h1>the good stuff,<br><span class="rd">every friday.</span></h1>
+<p class="lede">we listen to everything that drops and keep the heaters: new house, tech house and indie dance. zero skips.</p>
+
+<section class="join" id="letter" aria-labelledby="letter-h">
+<span class="eyebrow">fresh grooves friday</span>
+<h2 class="vh" id="letter-h">get it in your inbox</h2>
+<p class="note">free, every friday. leave whenever 🧃</p>
+<form action="https://buttondown.com/api/emails/embed-subscribe/groovesmaxxed" method="post" class="nl embeddable-buttondown-form" id="fresh-form">
+<label for="fresh-email">email</label>
+<input type="email" name="email" id="fresh-email" placeholder="you@example.com" autocomplete="email" required>
+<input type="hidden" value="1" name="embed">
+<button type="submit">subscribe</button>
+</form>
+<p class="note">your email is only for this. <a href="/privacy">privacy</a>, <a href="/terms">terms</a></p>
+</section>
+</div>
+
+<div id="issue-card">
+<a class="issue" href="/newsletter">
+<span class="ph"><img id="issue-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" alt="" width="1200" height="630"></span>
+<span class="meta">
+<span class="k">this week's issue</span>
+<span class="d" id="issue-d" translate="no"></span>
+<span class="t" id="issue-t">every issue, free to read</span>
+<span class="go">read it →</span>
+</span>
+</a>
+</div>
+</div>
+</header>
+
+<div class="wrap">
+
+<section class="sec" id="tl" aria-labelledby="tl-h">
+<span class="eyebrow">what actually got played</span>
+<h2 class="big vh" id="tl-h">newest tracklists</h2>
+<p class="sub">the latest sets, tracklisted row by row.</p>
+<ul class="rail" id="newest">
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li><a class="fallback" href="/tracklists/">the newest sets live on the tracklists page →</a></li>
+</ul>
+<div class="pills"><a class="pill" href="/tracklists/">all tracklists →</a></div>
+</section>
+
+<section class="sec" id="friday" aria-labelledby="fri-h">
+<span class="eyebrow">the full drop</span>
+<h2 class="big vh" id="fri-h">out this friday</h2>
+<div class="drop">
+<a class="cv" href="/friday" aria-label="the full weekly drop"><img src="/media/covers/new-releases.jpg" alt="" width="640" height="640" loading="lazy"></a>
+<div class="tx">
+<span class="eyebrow">new house releases</span>
+<h3>every release that cleared the week</h3>
+<p>house, tech house, techno and indie dance, dated and labeled, in one place. or press play on the playlist.</p>
+<div class="pills">
+<a class="pill solid" href="/friday">the full weekly drop →</a>
+<a class="pill" href="https://open.spotify.com/playlist/2XHhZCbEuUQhKwBK1G2gji" target="_blank" rel="noopener">new house releases of the week →</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="more-h">
+<span class="eyebrow">keep digging</span>
+<h2 class="big vh" id="more-h">more to dig</h2>
+<nav class="tiles" aria-labelledby="more-h">
+<a class="tile" href="/upcoming"><span class="e" aria-hidden="true">🚧</span><b>dropping soon</b><span class="ln">dated as they said it</span><span class="go">→</span></a>
+<a class="tile" href="/scan"><span class="e" aria-hidden="true">🎧</span><b>scan a track</b><span class="ln">the music recognizer</span><span class="go">→</span></a>
+<a class="tile" href="/artists"><span class="e" aria-hidden="true">📈</span><b>the roster</b><span class="ln">who we follow</span><span class="go">→</span></a>
+</nav>
+</section>
+
+<div class="end"></div>
+
+</div>
+
+<script>
+(function(){
+  /* where the visitor came from, for the subscriber record only: one of six fixed values, nothing else is read or kept */
+  var OK=['ig','igstory','igdm','yt','tt','x'];
+  var form=document.getElementById('fresh-form');
+  try{
+    var s=new URLSearchParams(location.search).get('src');
+    if(form&&s&&OK.indexOf(s)>-1){var h=document.createElement('input');h.type='hidden';h.name='metadata__source';h.value=s;form.appendChild(h)}
+  }catch(e){}
+  if(!window.fetch)return;
+  function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n}
+  var DOT=' \u00b7 ';
+
+  /* the three newest tracklists: the first three rows of the tracklists hub itself, in its order. a youtube set shows
+     its video's thumbnail, the id read from the embed on its own page; anything else keeps the page's share card */
+  var TS=['maxresdefault','hq720','sddefault','hqdefault'];
+  function thumb(img,id){
+    /* same ladder as gmx-sets.js: a missing size answers with a 120x90 placeholder or an error, so step down */
+    var n=0;function step(){if(++n<TS.length)img.src='https://i.ytimg.com/vi/'+id+'/'+TS[n]+'.jpg'}
+    img.addEventListener('load',function(){if(img.naturalWidth<=120)step()});img.addEventListener('error',step);
+    img.src='https://i.ytimg.com/vi/'+id+'/'+TS[0]+'.jpg';
+  }
+  var ul=document.getElementById('newest'),sec=document.getElementById('tl');
+  fetch('/tracklists/').then(function(r){return r.ok?r.text():''}).then(function(t){
+    var doc=new DOMParser().parseFromString(t,'text/html'),rows=[];
+    [].slice.call(doc.querySelectorAll('tr[data-src]')).some(function(tr){
+      var a=tr.querySelector('a.hrow'),slug=a&&a.getAttribute('href');
+      if(!slug||!/^[a-z0-9-]+$/.test(slug))return false;
+      var ct=tr.querySelector('td.ct'),dt=ct&&ct.querySelector('.dt'),when=dt?dt.textContent.trim():'';
+      rows.push({slug:slug,src:tr.getAttribute('data-src'),artist:((a.querySelector('b')||{}).textContent||'').trim(),ev:((a.querySelector('i')||{}).textContent||'').trim(),
+        cnt:ct?ct.textContent.replace(when,'').trim():'',when:when});
+      return rows.length===3;
+    });
+    if(!rows.length)throw 0;
+    [].slice.call(ul.querySelectorAll('.skel')).forEach(function(n){n.parentNode.removeChild(n)});
+    var fb=ul.querySelector('.fallback');fb=fb&&fb.parentNode;
+    rows.forEach(function(x){
+      var u='/tracklists/'+x.slug,share='/og/tracklists/'+x.slug+'.jpg';
+      var li=el('li'),a=el('a','tlc'),ph=el('span','ph'),img=new Image(),meta=el('span','meta'),ct=el('span','ct');
+      var ar=el('span','ar',x.artist),evn=el('span','ev',x.ev);
+      a.href=u;a.setAttribute('aria-label',x.artist+(x.ev?', '+x.ev:''));
+      img.alt='';img.width=1280;img.height=720;img.decoding='async';
+      ar.setAttribute('translate','no');evn.setAttribute('translate','no');
+      ct.appendChild(el('span','',x.cnt));ct.appendChild(el('b','',x.when));
+      ph.appendChild(img);meta.appendChild(ar);meta.appendChild(evn);meta.appendChild(ct);a.appendChild(ph);a.appendChild(meta);li.appendChild(a);
+      ul.insertBefore(li,fb);
+      var card=function(){img.src=share};
+      if(x.src!=='youtube')return card();
+      /* the clean address is what the live site serves; a plain static server (the local preview) only knows the .html file */
+      fetch(u).then(function(r){return r.ok?r:fetch(u+'.html')}).then(function(r){return r.ok?r.text():''}).then(function(h){
+        var m=/youtube-nocookie\.com\/embed\/([A-Za-z0-9_-]{11})/.exec(h)||/i\.ytimg\.com\/vi\/([A-Za-z0-9_-]{11})\//.exec(h);
+        if(m)thumb(img,m[1]);else card();
+      }).catch(card);
+    });
+    if(fb)fb.parentNode.removeChild(fb);
+  }).catch(function(){sec.classList.add('failed')});
+
+  /* this week's issue: the newest item in feed.xml and its share card */
+  fetch('/feed.xml').then(function(r){return r.ok?r.text():''}).then(function(t){
+    var x=new DOMParser().parseFromString(t,'application/xml').querySelector('item');if(!x)return;
+    var link=(x.querySelector('link')||{}).textContent||'',slug=(/\/newsletter\/(fgf-\d+)$/.exec(link.trim())||[])[1];if(!slug)return;
+    var parts=((x.querySelector('title')||{}).textContent||'').split(DOT);
+    document.querySelector('#issue-card a').href='/newsletter/'+slug;
+    document.getElementById('issue-img').src='/og/issues/'+slug+'.jpg';
+    if(parts.length>1)document.getElementById('issue-d').textContent=parts[0]+', '+parts[1];
+    var dek=((x.querySelector('description')||{}).textContent||'').trim();
+    if(dek){var t=document.getElementById('issue-t');t.setAttribute('translate','no');t.textContent=dek}
+  }).catch(function(){});
+})();
+</script>
+<script src="/gmx-motion.js?v=4" defer></script>
+<script src="/gmx-more.js?v=3" defer></script>
+<script src="/gmx-nav.js?v=48" defer></script>
+<script src="/gmx-sheet.js?v=5" defer></script>
+</body>
+</html>
