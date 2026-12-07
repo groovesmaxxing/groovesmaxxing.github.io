@@ -1,17 +1,8 @@
 {
-"generated": "2026-12-06T17:59:19+00:00",
+"generated": "2026-12-07T23:00:02+00:00",
 "artist_count": 704,
-"artists_with_events": 114,
+"artists_with_events": 117,
 "events": [
-{
-"date": "2026-12-06",
-"event": "Rhye",
-"venue": "Majestic Theatre-MI",
-"city": "Detroit",
-"region": "MI",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PKON",
-"artist": "Rhye"
-},
 {
 "date": "2026-12-09",
 "event": "Rhye",
@@ -752,6 +743,15 @@
 },
 {
 "date": "2026-12-31",
+"event": "PUMP UP THE JAM - NYE 26/27",
+"venue": "Crown Live ",
+"city": "Wexford Town",
+"region": "WX",
+"url": "https://www.moshtix.com.au/v2/event/pump-up-the-jam-nye-26-27/203364",
+"artist": "Technotronic"
+},
+{
+"date": "2026-12-31",
 "event": "NYE w/ Tinlicker (DJ Set)",
 "venue": "O2 Victoria Warehouse Manchester",
 "city": "Manchester",
@@ -1055,6 +1055,15 @@
 "region": "PA",
 "url": "https://www.ticketmaster.com/infected-mushroom-philadelphia-pennsylvania-01-28-2027/event/0200655F1EBD8DC6",
 "artist": "Infected Mushroom"
+},
+{
+"date": "2027-01-29",
+"event": "Coca-Cola Presents: Bulgarian Cartrader & BaBa ZuLa",
+"venue": "Zorlu PSM %100 Studio",
+"city": "İstanbul",
+"region": "TR",
+"url": "https://www.biletix.com/performance/55GB4/001/TURKIYE/tr",
+"artist": "BABA"
 },
 {
 "date": "2027-01-29",
@@ -1850,20 +1859,20 @@
 },
 {
 "date": "2027-03-26",
-"event": "Abono VIP 3 días Tecate Pal Norte 2027",
+"event": "Abono Ascendente 2 Días, Viernes y Domingo Tecate Pal Norte 2027",
 "venue": "Parque Fundidora",
 "city": "Monterrey",
 "region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-vip-3-dias-tecate-pal-monterrey-26-03-2027/event/1400655798DD4EB0",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
 "artist": "Franc Moody"
 },
 {
 "date": "2027-03-26",
-"event": "Abono VIP 3 días Tecate Pal Norte 2027",
+"event": "Abono Ascendente 2 Días, Viernes y Domingo Tecate Pal Norte 2027",
 "venue": "Parque Fundidora",
 "city": "Monterrey",
 "region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-vip-3-dias-tecate-pal-monterrey-26-03-2027/event/1400655798DD4EB0",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
 "artist": "HUGEL"
 },
 {
@@ -1895,11 +1904,11 @@
 },
 {
 "date": "2027-03-26",
-"event": "Abono General Plus 3 días Tecate Pal Norte 2027",
+"event": "Abono Ascendente 2 Días, Viernes y Domingo Tecate Pal Norte 2027",
 "venue": "Parque Fundidora",
 "city": "Monterrey",
 "region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-general-plus-3-dias-tecate-monterrey-26-03-2027/event/140065579300425C",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-viernes-y-monterrey-26-03-2027/event/14006566CFA126D4",
 "artist": "Polo & Pan"
 },
 {
@@ -2021,6 +2030,24 @@
 },
 {
 "date": "2027-03-28",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
+"artist": "HUGEL"
+},
+{
+"date": "2027-03-28",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
+"artist": "Luch"
+},
+{
+"date": "2027-03-28",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
@@ -2036,6 +2063,15 @@
 "region": "FL",
 "url": "https://on.fgtix.com/trk/DDCK",
 "artist": "Michael Bibi"
+},
+{
+"date": "2027-03-28",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
+"artist": "SOFI TUKKER"
 },
 {
 "date": "2027-03-28",
@@ -2363,6 +2399,15 @@
 },
 {
 "date": "2027-05-22",
+"event": "11th Annual Freestyle Jersey Jam",
+"venue": "The Wellmont Theater",
+"city": "Montclair",
+"region": "NJ",
+"url": "https://www.ticketmaster.com/11th-annual-freestyle-jersey-jam-montclair-new-jersey-05-22-2027/event/020065843709D853",
+"artist": "ALISHA"
+},
+{
+"date": "2027-05-22",
 "event": "Midnight Generation - Rooted Tour 2027",
 "venue": "The Observatory North Park",
 "city": "San Diego",
@@ -2567,6 +2612,15 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/pete-tong-ibiza-classics-cannock-chase-rugeley-24-06-2027/event/37006532A165255F",
 "artist": "Pete Tong"
+},
+{
+"date": "2027-06-24",
+"event": "DJ Trixie Mattel's Super Disco North America",
+"venue": "History Toronto",
+"city": "Toronto",
+"region": "ON",
+"url": "https://www.ticketmaster.ca/dj-trixie-mattels-super-disco-north-toronto-ontario-06-24-2027/event/10006581AEBA708D",
+"artist": "VNSSA"
 },
 {
 "date": "2027-06-26",
