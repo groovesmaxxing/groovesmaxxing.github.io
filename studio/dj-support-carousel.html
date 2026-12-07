@@ -54,6 +54,10 @@ h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-sp
 .look .row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:6px}
 .look a{font-family:'Space Mono',monospace;font-size:.78rem;text-decoration:none;color:var(--steel);padding:8px 0}
 .look a:hover{color:var(--racing)}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:20px}
+.cv{margin:0}
+.cv video{display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:12px;background:#141417;border:1px solid var(--line);cursor:pointer}
+.cv figcaption{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.06em;color:var(--steel);padding:8px 2px 4px}
 .tiers{display:grid;gap:12px}
 .tier{border:1px solid var(--line);border-radius:14px;padding:18px 20px;display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:start}
 .tier h3{font-size:1.1rem;font-weight:700}
@@ -80,6 +84,7 @@ h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-sp
 .tier{grid-template-columns:1fr}
 .tier .p{padding-top:0}
 .looks{grid-template-columns:1fr}
+.slides{grid-template-columns:1fr 1fr;gap:10px}
 }
 </style>
 <link rel="canonical" href="https://groovesmaxxing.com/studio/dj-support-carousel">
@@ -116,12 +121,18 @@ h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-sp
 <li>we build it and you get one look before it's final.</li>
 <li>you get the files with no logo and post them on your account as your own. if you took the tag rate, tag @groovesmaxxing or invite us as a collaborator.</li>
 </ol>
-<h2>examples</h2>
-<p class="note">the closest looks on our page: records caught playing in real sets, one slide each.</p>
-<div class="looks" style="margin-top:18px">
-<div class="look"><span class="k">motion carousel</span><span class="t">16 tracks out friday, road-tested</span><span class="d">one slide per record, each one caught playing in a real set. a carousel in this style, made for you.</span><div class="row"><a href="https://www.instagram.com/p/Df5NdRREkhb/" target="_blank" rel="noopener">see it ↗</a></div></div>
-<div class="look"><span class="k">release week</span><span class="t">14 tracks out friday, road-tested</span><span class="d">release week energy. PAWSA's record caught on four dancefloors before it lands.</span><div class="row"><a href="https://www.instagram.com/p/DgGLZWPEh6H/" target="_blank" rel="noopener">see it ↗</a></div></div>
+<h2>sample carousel</h2>
+<p class="note"><b>a sample we made, not a paid job.</b> JØRD's Baby Do You Wanna Bump (AFFAIRS) in seven djs' sets, one slide each. every clip comes from the dj's, venue's or festival's own upload and was checked to be the record. no logo on it, the way you'd get yours. muted here, the real slides play with sound.</p>
+<div class="slides">
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/01-camelphat.jpg" data-src="/media/studio-support/01-camelphat.mp4" aria-label="sample slide 1, the title, CamelPhat at audio obscura amsterdam"></video><figcaption>01 the title, CamelPhat</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/02-maxstyler.jpg" data-src="/media/studio-support/02-maxstyler.mp4" aria-label="sample slide 2, Max Styler at coachella 2026"></video><figcaption>02 Max Styler, coachella</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/03-cid.jpg" data-src="/media/studio-support/03-cid.mp4" aria-label="sample slide 3, CID at club space miami"></video><figcaption>03 CID, club space</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/04-dansyn.jpg" data-src="/media/studio-support/04-dansyn.mp4" aria-label="sample slide 4, Dansyn at club space miami"></video><figcaption>04 Dansyn, club space</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/05-vintage-culture.jpg" data-src="/media/studio-support/05-vintage-culture.mp4" aria-label="sample slide 5, Vintage Culture at club space miami"></video><figcaption>05 Vintage Culture, club space</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/06-dedro.jpg" data-src="/media/studio-support/06-dedro.mp4" aria-label="sample slide 6, DEDRO at sound nightclub los angeles"></video><figcaption>06 DEDRO, sound nightclub</figcaption></figure>
+<figure class="cv"><video muted loop playsinline preload="none" width="544" height="680" poster="/media/studio-support/07-faul-and-wad.jpg" data-src="/media/studio-support/07-faul-and-wad.mp4" aria-label="sample slide 7, FAUL &amp; WAD at la clairière paris"></video><figcaption>07 FAUL &amp; WAD, paris</figcaption></figure>
 </div>
+<p class="note">tap a slide to pause it. the track card lands on the drop.</p>
 <h2>good to know</h2>
 <ul class="ticks">
 <li>we only take what fits the page: house, tech house, indie dance and the grooves in between.</li>
@@ -162,5 +173,6 @@ h2{font-family:'Space Mono',monospace;font-weight:400;font-size:.76rem;letter-sp
 <script src="/gmx-refresh.js?v=1" defer></script>
 <script src="/gmx-nav.js?v=49" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>
+<script src="/gmx-covers.js?v=1" defer></script>
 </body>
 </html>
