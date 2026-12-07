@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-9U2R6zxufPi5L5RKggWsxq2tOoscZDt+cL0QOP3RM+w=' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-KTS+oFNlDc0x+dFTwGeCwPHYXdOFKVwYjVroVt8Bq6o='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -176,6 +176,7 @@ form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outlin
 <label for="fresh-email">email</label>
 <input type="email" name="email" id="fresh-email" placeholder="you@example.com" autocomplete="email" required>
 <input type="hidden" value="1" name="embed">
+<input type="hidden" value="fresh" name="metadata__source">
 <button type="submit">subscribe</button>
 </form>
 <p class="note">your email is only for this. <a href="/privacy">privacy</a>, <a href="/terms">terms</a></p>
@@ -244,12 +245,12 @@ form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outlin
 
 <script>
 (function(){
-  /* where the visitor came from, for the subscriber record only: one of six fixed values, nothing else is read or kept */
+  /* where the visitor came from, for the subscriber record only: one of six fixed values, or 'fresh' when the link carries none, nothing else is read or kept */
   var OK=['ig','igstory','igdm','yt','tt','x'];
   var form=document.getElementById('fresh-form');
   try{
     var s=new URLSearchParams(location.search).get('src');
-    if(form&&s&&OK.indexOf(s)>-1){var h=document.createElement('input');h.type='hidden';h.name='metadata__source';h.value=s;form.appendChild(h)}
+    if(form&&s&&OK.indexOf(s)>-1){var h=form.querySelector('[name="metadata__source"]');if(h)h.value=s}
   }catch(e){}
   if(!window.fetch)return;
   function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n}
