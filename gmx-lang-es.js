@@ -811,7 +811,7 @@ words:{
 'our inbox is napping right now.':'nuestro inbox está echándose una siesta ahorita.','tap here to send it by email instead':'toca aquí para mandarlo por correo',
 'everything you typed is already in it.':'todo lo que escribiste ya va ahí.',
 /* the support block at the foot of /studio */
-'keep the grooves comin\'':'que sigan llegando los grooves',
+'keep the grooves comin\'':'que sigan los grooves',
 'like our work on here? every scan costs us a few cents in recognition credits and every tagged set costs a few hours, and the free stuff stays free. you can support us to keep the grooves comin\'.':'¿te gusta lo que hacemos aquí? cada escaneo nos cuesta unos centavos en créditos de reconocimiento y cada set etiquetado nos cuesta unas horas, y lo gratis se queda gratis. puedes apoyarnos para que los grooves sigan llegando.',
 'a juice never buys a say in the picks. the picks stay ours.':'un jugo nunca compra voto en los picks. los picks siguen siendo nuestros.',
 /* /studio/cover-art: the head, the sample gallery (each tile's name, its aria-label runs through a rule) and the questions */
