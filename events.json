@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-06T17:48:32Z",
+ "generated": "2026-12-07T00:06:49Z",
  "events": [
+  {
+   "at": "2026-12-07T00:06:49Z",
+   "what": "recognizer",
+   "from": "down",
+   "to": "up",
+   "detail": "500 ms"
+  },
+  {
+   "at": "2026-12-07T00:06:49Z",
+   "what": "site watch",
+   "from": "down",
+   "to": "wrong",
+   "detail": "recognizer up; failed workflows: recognizer uptime"
+  },
   {
    "at": "2026-12-06T17:48:32Z",
    "what": "workflow recognizer uptime",
