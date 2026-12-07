@@ -81,7 +81,7 @@
 
   .method{background:var(--card2);border:1px dashed var(--line);border-radius:12px;padding:18px 20px;margin-top:36px;font-size:13px;color:var(--steel)}
   .method b{color:var(--day)}
-  .method a{color:var(--racing);text-decoration:none}
+  .method a{color:var(--day);text-decoration:underline;text-decoration-color:var(--racing);text-underline-offset:3px}
   footer{margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--steel);font-size:12.5px;font-family:'Space Mono',monospace}
 
   /* the hub (site navigation build, 2026-10-10): the radar, on tour and denver venues on one page */
@@ -92,12 +92,13 @@
   section.hub{scroll-margin-top:72px}
   section.hub+section.hub{margin-top:30px}
   .lede{color:var(--steel);font-size:14px;margin-bottom:14px;max-width:640px}
-  .lede a,.fine a{color:var(--racing);text-decoration:none}
+  .lede a,.fine a{color:var(--racing);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
   .lede a:hover,.fine a:hover{text-decoration:underline}
   .stamp{font-family:'Space Mono',monospace;color:var(--steel);font-size:12px;margin-bottom:14px}
   .ttools{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 6px}
   #tq{flex:1;min-width:220px;background:#151518;border:1px solid #2c2c31;border-radius:999px;padding:12px 18px;color:var(--day);font-family:'Space Mono',monospace;font-size:16px}
   #tq:focus{outline:none;border-color:var(--racing)}
+  #tq:focus-visible{box-shadow:0 0 0 3px var(--racing)}
   .chip{background:none;border:1px solid var(--line);border-radius:999px;padding:10px 18px;color:var(--steel);font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.08em;cursor:pointer;min-height:44px}
   .chip:hover{border-color:var(--racing);color:var(--day)}
   .chip.on{background:var(--racing);border-color:var(--racing);color:#fff}
