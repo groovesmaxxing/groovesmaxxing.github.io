@@ -12,7 +12,8 @@ what it does to every page (the root pages, artists, labels, tracklists, newslet
   3. a content security policy meta. scripts run only from this origin, the youtube and soundcloud player
      apis (and deezer, on the scan page), plus this page's own inline scripts and inline handlers, each
      allowed by its sha256 hash. a script that gets injected into the page does not run. frames, images,
-     media, fonts, forms and connections are each limited to the hosts the site actually uses.
+     media, fonts, forms and connections are each limited to the hosts the site actually uses. media is this
+     origin only, except on a page carrying a marked <audio data-gmx-player>, which adds the PLAYER_MEDIA hosts.
 
 the hashes are per page and change whenever an inline script changes, so after editing a page run
     python3 .github/scripts/harden_pages.py
@@ -40,6 +41,14 @@ FORM_HOSTS = ['https://buttondown.com', 'https://buttondown.email']
 # the scan page only: the cover and store-link lookups, and deezer's jsonp (its api has no cors)
 SCAN_CONNECT = ['https://open.spotify.com', 'https://itunes.apple.com']
 SCAN_SCRIPT = ['https://api.deezer.com']
+# a page whose markup carries <audio data-gmx-player src="..."> (the substack set player on a tracklist page,
+# 2026-12-07) may load media from these hosts and no others: the stable post url, then the signed cdn file it
+# redirects to. a fixed list on purpose, never read from a page's src. a marked player whose src is on any other
+# host fails the run (and the site check), so a new host is added here first, by hand.
+PLAYER_MEDIA = ['https://lpgiobbi.substack.com', 'https://substackcdn.com']
+PLAYER_RE = re.compile(r'<audio\b(?=[^>]*\sdata-gmx-player[\s=>])[^>]*>', re.I)
+PLAYER_SRC_RE = re.compile(r'\ssrc\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
+player_errors = []
 
 SCRIPT_RE = re.compile(r'<script\b([^>]*)>(.*?)</script>', re.S | re.I)
 HANDLER_RE = re.compile(r'\son[a-z]+\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
@@ -66,6 +75,25 @@ def api_hosts():
 
 def sha(text):
     return "'sha256-" + base64.b64encode(hashlib.sha256(text.encode('utf-8')).digest()).decode() + "'"
+
+
+def player_ok(path, markup):
+    """True when the page's markup (outside its scripts) carries a marked player and every marked player's src
+    is on a PLAYER_MEDIA host. a marked player with no src, or a src anywhere else, is recorded in player_errors
+    (the run then exits 1) and the page keeps media-src 'self', so the off-list file is blocked, not allowed."""
+    tags = PLAYER_RE.findall(markup)
+    if not tags:
+        return False
+    ok = True
+    for tag in tags:
+        m = PLAYER_SRC_RE.search(tag)
+        src = html.unescape(m.group(1) if m.group(1) is not None else m.group(2)) if m else ''
+        host = re.match(r'^(https://[^/?#]+)(?:[/?#]|$)', src.strip())
+        if not host or host.group(1).lower() not in PLAYER_MEDIA:
+            player_errors.append('%s: <audio data-gmx-player> src %r is not on a PLAYER_MEDIA host (%s)'
+                                 % (path, src, ', '.join(PLAYER_MEDIA)))
+            ok = False
+    return ok
 
 
 def policy(path, s):
@@ -100,6 +128,7 @@ def policy(path, s):
         print('WARN %s: inline handler allowed by hash' % path)
         scripts += ["'unsafe-hashes'"] + sorted(handlers)
     connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan else [])
+    media = ["'self'"] + (PLAYER_MEDIA if player_ok(path, ''.join(markup)) else [])
     return '; '.join([
         "default-src 'self'",
         "base-uri 'self'",
@@ -108,7 +137,7 @@ def policy(path, s):
         "style-src 'self' 'unsafe-inline'",
         "font-src 'self'",
         "img-src 'self' data: blob: https:",
-        "media-src 'self'",   # no <audio>/<video> on the site, every player is a frame. add a host here first if that changes
+        'media-src ' + ' '.join(media),   # 2026-12-07, substack set player: 'self' alone unless the page carries a marked player (PLAYER_MEDIA)
         'connect-src ' + ' '.join(connect),
         'frame-src ' + ' '.join(FRAME_HOSTS),
         "worker-src 'self'",
@@ -170,6 +199,13 @@ def harden(path):
 pages = [p for p in sorted(glob.glob('**/*.html', recursive=True))
          if not p.startswith(('.git', 'node_modules', 'Claude outputs')) and not p.startswith('google')]
 changed = [p for p in pages if harden(p)]
+if player_errors:
+    # loud in both modes: the bot's write run and the site check both stop here
+    print('ERROR %d marked audio player(s) load from a host harden_pages.py does not allow:' % len(player_errors))
+    for err in player_errors:
+        print('  ' + err)
+    print('add the host to PLAYER_MEDIA in .github/scripts/harden_pages.py, or point the player at a listed host.')
+    sys.exit(1)
 if CHECK:
     if changed:
         print('%d page(s) carry stale security tags (fonts, referrer or the content security policy):' % len(changed))
