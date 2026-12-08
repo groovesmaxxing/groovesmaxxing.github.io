@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-KTS+oFNlDc0x+dFTwGeCwPHYXdOFKVwYjVroVt8Bq6o='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-Oaj1OWQugE3LKD57wVi8m1WMuWbTs7p+rG2kXUXQhCY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -256,8 +256,10 @@ form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outlin
   function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n}
   var DOT=' \u00b7 ';
 
-  /* the three newest tracklists: the first three rows of the tracklists hub itself, in its order. a youtube set shows
-     its video's thumbnail, the id read from the embed on its own page; anything else keeps the page's share card */
+  /* the three newest tracklists: the three we put up last, by each hub row's data-up (the time its page was first
+     published, written by tracklistpage.py), not the hub's own order, which goes by the day the set happened. a row
+     without data-up counts as oldest and keeps its hub place. a youtube set shows its video's thumbnail, the id read
+     from the embed on its own page; anything else keeps the page's share card */
   var TS=['maxresdefault','hq720','sddefault','hqdefault'];
   function thumb(img,id){
     /* same ladder as gmx-sets.js: a missing size answers with a 120x90 placeholder or an error, so step down */
@@ -268,8 +270,9 @@ form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outlin
   var ul=document.getElementById('newest'),sec=document.getElementById('tl');
   fetch('/tracklists/').then(function(r){return r.ok?r.text():''}).then(function(t){
     var doc=new DOMParser().parseFromString(t,'text/html'),rows=[];
-    [].slice.call(doc.querySelectorAll('tr[data-src]')).some(function(tr){
-      var a=tr.querySelector('a.hrow'),slug=a&&a.getAttribute('href');
+    [].slice.call(doc.querySelectorAll('tr[data-src]')).map(function(tr,i){return {tr:tr,i:i,up:+tr.getAttribute('data-up')||0}})
+    .sort(function(x,y){return y.up-x.up||x.i-y.i}).some(function(o){
+      var tr=o.tr,a=tr.querySelector('a.hrow'),slug=a&&a.getAttribute('href');
       if(!slug||!/^[a-z0-9-]+$/.test(slug))return false;
       var ct=tr.querySelector('td.ct'),dt=ct&&ct.querySelector('.dt'),when=dt?dt.textContent.trim():'';
       rows.push({slug:slug,src:tr.getAttribute('data-src'),artist:((a.querySelector('b')||{}).textContent||'').trim(),ev:((a.querySelector('i')||{}).textContent||'').trim(),
