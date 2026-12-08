@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-06T18:50:46Z",
- "pages": 1196,
+ "generated": "2026-12-07T23:59:41Z",
+ "pages": 1198,
  "links": {
-  "checkable": 17265,
+  "checkable": 17312,
   "by_kind": {
-   "other": 8123,
-   "spotify": 6239,
+   "other": 8156,
+   "spotify": 6253,
    "soundcloud": 1531,
    "youtube": 1372
   },
-  "checked_within_recheck": 6976,
+  "checked_within_recheck": 6294,
   "asked_this_run": 700,
-  "unknown": 6966,
+  "unknown": 7302,
   "budget": 700,
   "recheck_days": 10
  },
@@ -166,7 +166,7 @@
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 6,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-11T18:01:29Z"
   },
   {
@@ -220,7 +220,7 @@
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 6,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-11T18:01:29Z"
   },
   {
@@ -238,7 +238,7 @@
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 6,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
@@ -277,6 +277,23 @@
    "first_seen": "2026-11-02T20:29:27Z"
   },
   {
+   "url": "https://open.spotify.com/track/1EPJvABmhKAXlMn9FpPuGs",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Uh Oh! (feat. Benni Ola)",
+   "pages": [
+    "/tracklists/amour-propre-long-feng-burning-man-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 5,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
    "url": "https://open.spotify.com/track/23khOJxVCE4SEDYCf4mZb8",
    "kind": "spotify",
    "code": 200,
@@ -290,7 +307,7 @@
     "/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026"
    ],
    "page_count": 5,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-14T15:26:28Z"
   },
   {
@@ -307,7 +324,7 @@
     "/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026"
    ],
    "page_count": 5,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-11T18:01:29Z"
   },
   {
@@ -341,7 +358,7 @@
     "/tracklists/pedroz-the-terrace-club-space-miami"
    ],
    "page_count": 5,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
@@ -375,7 +392,7 @@
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 5,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
@@ -408,7 +425,7 @@
     "/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-11T18:01:29Z"
   },
   {
@@ -460,6 +477,22 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
+   "url": "https://open.spotify.com/track/1gWJZZoUzScXlKgXEKuxFr",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Percolate",
+   "pages": [
+    "/friday",
+    "/tracklists/patrick-topping-msu-zagreb-panic-room-croatia-2026",
+    "/tracklists/tobehonest-experts-only-the-gorge-2026",
+    "/tracklists/tobehonest-splash-house-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
    "url": "https://open.spotify.com/track/29vo9RUjxgZWXWGTpD8f4m",
    "kind": "spotify",
    "code": 200,
@@ -474,22 +507,6 @@
    "page_count": 4,
    "checked": "2026-11-14T16:42:49Z",
    "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/2X3MVthrKaaP8RbrEen8UJ",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Hands Up",
-   "pages": [
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026",
-    "/tracklists/volkoder-tomorrowland-weekend-2-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-15T15:18:47Z"
   },
   {
    "url": "https://open.spotify.com/track/2gyyB70dNaYPD5yKWCpOlV",
@@ -520,7 +537,7 @@
     "/tracklists/notre-dame-paranormal-la-clairiere-paris-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-11T18:01:29Z"
   },
   {
@@ -538,54 +555,6 @@
    "page_count": 4,
    "checked": "2026-11-14T16:42:49Z",
    "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/4QNEi4zAOm0FwfwJXLgp7s",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "My Life Is A Disco (In The Mix)",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/layton-giordani-electric-island-toronto-2026",
-    "/tracklists/natasha-wax-birthday-party-community-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/59Omhh3MqpuvUXvVoRdiBH",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Do You",
-   "pages": [
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026",
-    "/tracklists/volkoder-tomorrowland-weekend-2-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-21T15:34:18Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/5cefCIhgIJgsG3r3LcRmwB",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Freaky 1",
-   "pages": [
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-21T15:34:18Z"
   },
   {
    "url": "https://open.spotify.com/track/5mV3SAs5u4pBxVU7dyFoXp",
@@ -744,7 +713,7 @@
     "/tracklists/vintage-culture-warung-beach-club-closing-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
@@ -792,7 +761,7 @@
     "/tracklists/pedroz-the-terrace-club-space-miami"
    ],
    "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -808,7 +777,7 @@
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
@@ -853,7 +822,7 @@
     "/tracklists/josh-baker-awakenings-festival-hilvarenbeek-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-28T16:48:23Z"
   },
   {
@@ -932,21 +901,6 @@
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
-   "url": "https://open.spotify.com/track/1G5WT4MAGKWLdYsxSMbGPv",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Sexy People",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1JrHF4m9tdRi3Nuc3eYxqn",
    "kind": "spotify",
    "code": 200,
@@ -990,21 +944,6 @@
    "page_count": 3,
    "checked": "2026-11-13T18:00:21Z",
    "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1Re64v11j6NhuJG9LAEiGR",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Troublemakers",
-   "pages": [
-    "/tracklists/natasha-wax-birthday-party-community-2026",
-    "/tracklists/notre-dame-paranormal-la-clairiere-paris-2026",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-15T15:18:47Z"
   },
   {
    "url": "https://open.spotify.com/track/1SbDWaKSqQz3RjjINLUgI0",
@@ -1052,19 +991,19 @@
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
-   "url": "https://open.spotify.com/track/25DgjoTlKK8KjstM4cZ8L2",
+   "url": "https://open.spotify.com/track/2LvrJFOTo9rLYkfGhDcOQV",
    "kind": "spotify",
    "code": 200,
    "note": "page says: listen on spotify",
-   "title": "Movin' To The Sun",
+   "title": "Ride (feat. Karen Harding)",
    "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
+    "/tracklists/amour-propre-long-feng-burning-man-2026",
+    "/tracklists/gudfella-terms-conditions-hacienda-viborillas-queretaro-2026",
+    "/tracklists/yamagucci-friends-la-2026-strange-house"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-12-07T23:59:41Z"
   },
   {
    "url": "https://open.spotify.com/track/2PCu3SAbFOR3xf05PIvla4",
@@ -1097,21 +1036,6 @@
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
-   "url": "https://open.spotify.com/track/2W4mlR0U56xRM0wyhuyIej",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Move Baby",
-   "pages": [
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026",
-    "/tracklists/volkoder-tomorrowland-weekend-2-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-10-15T15:18:47Z"
-  },
-  {
    "url": "https://open.spotify.com/track/2YJUD7E1muMf10UkCjN3lc",
    "kind": "spotify",
    "code": 200,
@@ -1138,7 +1062,7 @@
     "/tracklists/prospa-b2b-josh-baker-you-me-parc-del-forum-barcelona-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1442,21 +1366,6 @@
    "first_seen": "2026-10-17T13:53:46Z"
   },
   {
-   "url": "https://open.spotify.com/track/4DrySMD0HTndt7wzDqfXJN",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Dynamite (feat. Sebastian)",
-   "pages": [
-    "/tracklists/gabss-park-art-pinhais-2025",
-    "/tracklists/gabss-the-terrace-club-space-miami-2026",
-    "/tracklists/spacewalk-hard-summer-afterparty-academy-la-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/4N8Qj5PbJfZg3hKthJtelW",
    "kind": "spotify",
    "code": 200,
@@ -1513,7 +1422,7 @@
     "/tracklists/layton-giordani-space-miami-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1560,36 +1469,6 @@
    "page_count": 3,
    "checked": "2026-11-27T19:37:55Z",
    "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/51ebEtVMk572G7rln7lims",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Stay Sexy",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/55IFdkZVVpOlIW5EGGmaSB",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Goddamn",
-   "pages": [
-    "/tracklists/gabss-the-terrace-club-space-miami-2026",
-    "/tracklists/solomun-alexandra-palace-london-2026",
-    "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
   },
   {
    "url": "https://open.spotify.com/track/57508shL0obX0KUOUL8CJk",
@@ -1648,7 +1527,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1667,21 +1546,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/5PL7k9QH7Kj7B4527dHvon",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "La Verdolaga",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
-  },
-  {
    "url": "https://open.spotify.com/track/5S7Y5HgQ2HPqiCVkKylT2r",
    "kind": "spotify",
    "code": 200,
@@ -1697,19 +1561,19 @@
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
-   "url": "https://open.spotify.com/track/5nPbKG04fhLkIAjcPFaZq7",
+   "url": "https://open.spotify.com/track/67D7QvA0sjUHRxbL618CnP",
    "kind": "spotify",
    "code": 200,
    "note": "page says: listen on spotify",
-   "title": "I Adore You (feat. Daecolm)",
+   "title": "Tripping The Funk",
    "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
+    "/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
+    "/tracklists/ayybo-crssd-festival-fall-san-diego-2026",
+    "/upcoming"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-07T16:36:19Z"
+   "checked": "2026-11-29T18:50:49Z",
+   "first_seen": "2026-12-07T23:59:41Z"
   },
   {
    "url": "https://open.spotify.com/track/6GHZSpAJYNY3uvH7gwYp0j",
@@ -1738,7 +1602,7 @@
     "/tracklists/dedro-live-sound-nightclub-los-angeles"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-14T15:26:28Z"
   },
   {
@@ -1783,7 +1647,7 @@
     "/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -1862,6 +1726,21 @@
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
+   "url": "https://open.spotify.com/track/7KLsZrIzZc4S3sy3dYiX1g",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Bassline",
+   "pages": [
+    "/friday",
+    "/tracklists/layton-giordani-electric-island-toronto-2026",
+    "/upcoming"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
    "url": "https://open.spotify.com/track/7MMBk3p5G0SyPiNiUDgjPD",
    "kind": "spotify",
    "code": 200,
@@ -1873,7 +1752,7 @@
     "/tracklists/prospa-b2b-josh-baker-you-me-parc-del-forum-barcelona-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1892,19 +1771,19 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/7e4zDInS6tA2jwzphvs2Ay",
+   "url": "https://open.spotify.com/track/7akMS4xGza1nzFDYPXclk9",
    "kind": "spotify",
    "code": 200,
    "note": "page says: listen on spotify",
-   "title": "Jamaican (Bam Bam)",
+   "title": "Freak",
    "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
+    "/friday",
+    "/tracklists/roddy-lima-arca-sao-paulo-2026",
+    "/upcoming"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
+   "checked": "2026-11-17T19:20:39Z",
+   "first_seen": "2026-12-07T23:59:41Z"
   },
   {
    "url": "https://open.spotify.com/track/7nN1Cc3hgEfv1StKH7FaKt",
@@ -2398,7 +2277,7 @@
     "/tracklists/pedroz-the-terrace-club-space-miami"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2533,8 +2412,23 @@
     "/tracklists/tobehonest-splash-house-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-11-06T17:39:48Z"
+  },
+  {
+   "url": "https://soundcloud.com/ugobanchi/ugo-banchi-dance-with-ibiza",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Dance With Ibiza by Ugo Banchi",
+   "pages": [
+    "/tracklists/franc-fala-sunset-afro-house-session-amsterdam-canals-2024",
+    "/tracklists/kevin-mckay-beyond-fire-london-2025",
+    "/tracklists/lp-giobbi-solomun-warm-up-los-angeles-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-07T23:59:41Z"
   },
   {
    "url": "https://soundcloud.com/viotmusic/cardio",
@@ -2563,7 +2457,7 @@
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-11T18:01:29Z",
+   "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
@@ -2847,20 +2741,6 @@
    "first_seen": "2026-12-06T18:50:46Z"
   },
   {
-   "url": "https://open.spotify.com/track/0jeMKIHXINpsn6b7Ym9A9h",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Act of God - CamelPhat Remix",
-   "pages": [
-    "/tracklists/layton-giordani-electric-island-toronto-2026",
-    "/tracklists/layton-giordani-space-miami-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0ko0sZ5hNieT3LRq2lOGl3",
    "kind": "spotify",
    "code": 200,
@@ -2929,34 +2809,6 @@
    "page_count": 2,
    "checked": "2026-11-21T17:45:35Z",
    "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0zKsNJbYwvNTpePcwra0Qq",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "PYHU (Put Your Hands Up)",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-tomorrowland-weekend-two-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/11FvxxICgpWZafrlkAfFo2",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Salsa Del 78",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/hugel-reframe-outdoors-los-angeles-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
   },
   {
    "url": "https://open.spotify.com/track/18o8InV501O1NhjQAstfOw",
@@ -3113,20 +2965,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/1JbwbMympf1OOsrMR5EDFK",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Freaky Housy - Original Mix",
-   "pages": [
-    "/tracklists/hugel-brooklyn-army-terminal-new-york-2026",
-    "/tracklists/pedroz-the-terrace-club-space-miami"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-11T18:01:29Z",
-   "first_seen": "2026-11-11T18:01:29Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1LxrKtCCee1Fie7dlEv0Iw",
    "kind": "spotify",
    "code": 200,
@@ -3167,6 +3005,160 @@
    "page_count": 2,
    "checked": "2026-11-21T17:45:35Z",
    "first_seen": "2026-12-05T18:55:34Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1QH3YI2AsxNFo5T8RUkXb7",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Moving Blind - Gorgon City Remix",
+   "pages": [
+    "/tracklists/dom-dolla-allianz-stadium-sydney-2025",
+    "/tracklists/dom-dolla-creamfields-steel-yard-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1SB3vBA3V37paKqQ4BfLVn",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Sweet Boy",
+   "pages": [
+    "/tracklists/camelphat-pacha-yacht-party-ibiza-2025",
+    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-29T18:50:49Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1TtkiapicAnn1NxK2aARnp",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Flex",
+   "pages": [
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-15T17:22:35Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "People 2 Dance",
+   "pages": [
+    "/tracklists/hot-since-82-ade-the-loft-amsterdam-2026",
+    "/tracklists/toman-flow-club-space-miami-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1bRrHfV2axCZPTP3RktAwC",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Between Us",
+   "pages": [
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-13T18:00:21Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1dODQqLzbfB6IHNirEhfv1",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Guacamole",
+   "pages": [
+    "/tracklists/toman-flow-club-space-miami-2026",
+    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1jaivxBi9KxgPRbpZy5X0I",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Powerless (feat. Maximillian)",
+   "pages": [
+    "/friday",
+    "/tracklists/gorgon-city-reframe-studios-outdoors-los-angeles-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-17T19:20:39Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1l4Zm4eLyXdLQxiTXRAx4z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Loco",
+   "pages": [
+    "/friday",
+    "/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-05T18:55:34Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Victory Lap",
+   "pages": [
+    "/tracklists/sammy-virji-asia-tour-zerotokyo-2025",
+    "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-25T20:08:22Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1m09K9yDGb3HaafQnMkuCG",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Colombiano",
+   "pages": [
+    "/tracklists/anotr-burning-man-mayan-warrior-2025",
+    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-18T19:00:26Z",
+   "first_seen": "2026-12-07T23:59:41Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1mWfO6Uc1yMiX1VENDNVRt",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Party All The Time - Tocadisco's Bombenalarm Remix",
+   "pages": [
+    "/tracklists/josh-baker-awakenings-festival-hilvarenbeek-2026",
+    "/tracklists/prospa-b2b-josh-baker-you-me-parc-del-forum-barcelona-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-23T22:12:25Z",
+   "first_seen": "2026-12-07T23:59:41Z"
   }
  ],
  "anchors_broken": [
@@ -3179,5 +3171,5 @@
    "href": "/calendar#e-seismic-2026"
   }
  ],
- "summary": "6 broken, 4 moved, 3218 read differently, 2 broken anchors, 6976 of 17265 links checked in the last 10 days"
+ "summary": "6 broken, 4 moved, 3129 read differently, 2 broken anchors, 6294 of 17312 links checked in the last 10 days"
 }
