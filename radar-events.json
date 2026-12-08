@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-07T23:00:02+00:00",
+"generated": "2026-12-08T21:27:49+00:00",
 "artist_count": 704,
-"artists_with_events": 117,
+"artists_with_events": 118,
 "events": [
 {
 "date": "2026-12-09",
@@ -1967,6 +1967,24 @@
 },
 {
 "date": "2027-03-27",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+"artist": "HUGEL"
+},
+{
+"date": "2027-03-27",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+"artist": "Luch"
+},
+{
+"date": "2027-03-27",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
@@ -2003,6 +2021,15 @@
 },
 {
 "date": "2027-03-27",
+"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+"artist": "SOFI TUKKER"
+},
+{
+"date": "2027-03-27",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
@@ -2030,24 +2057,6 @@
 },
 {
 "date": "2027-03-28",
-"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-"venue": "Parque Fundidora",
-"city": "Monterrey",
-"region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
-"artist": "HUGEL"
-},
-{
-"date": "2027-03-28",
-"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-"venue": "Parque Fundidora",
-"city": "Monterrey",
-"region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
-"artist": "Luch"
-},
-{
-"date": "2027-03-28",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
@@ -2063,15 +2072,6 @@
 "region": "FL",
 "url": "https://on.fgtix.com/trk/DDCK",
 "artist": "Michael Bibi"
-},
-{
-"date": "2027-03-28",
-"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-"venue": "Parque Fundidora",
-"city": "Monterrey",
-"region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-28-03-2027/event/14006566C436F8DE",
-"artist": "SOFI TUKKER"
 },
 {
 "date": "2027-03-28",
@@ -2153,6 +2153,24 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/franky-rizardo-flow-glasgow-glasgow-04-04-2027/event/3600657E93142ADE",
 "artist": "Franky Rizardo"
+},
+{
+"date": "2027-04-09",
+"event": "WhoMadeWho Sydney 2027 ",
+"venue": "The Roundhouse UNSW",
+"city": "Kensington",
+"region": "NSW",
+"url": "https://www.moshtix.com.au/v2/event/whomadewho-sydney-2027/203378",
+"artist": "WhoMadeWho"
+},
+{
+"date": "2027-04-10",
+"event": "WhoMadeWho (DNK) - Australia 2027",
+"venue": "Northcote Theatre",
+"city": "Northcote",
+"region": "VIC",
+"url": "https://www.moshtix.com.au/v2/event/whomadewho-dnk-australia-2027/203201",
+"artist": "WhoMadeWho"
 },
 {
 "date": "2027-04-17",
@@ -2279,6 +2297,24 @@
 "region": "MA",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7zqp",
 "artist": "Mau P"
+},
+{
+"date": "2027-05-07",
+"event": "Wade Bowen",
+"venue": "Grizzly Rose",
+"city": "Denver",
+"region": "CO",
+"url": "https://www.ticketweb.com/event/wade-bowen-grizzly-rose-tickets/15090483",
+"artist": "Wade"
+},
+{
+"date": "2027-05-08",
+"event": "Kíla - Live at The Abbey Tavern Howth",
+"venue": "Abbey Tavern",
+"city": "Dublin",
+"region": "IE",
+"url": "https://www.universe.com/events/kila-live-at-the-abbey-tavern-howth-tickets-NSW0D9?ref=ticketmaster",
+"artist": "KILA"
 },
 {
 "date": "2027-05-08",

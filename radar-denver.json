@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-07T23:00:02+00:00",
+"generated": "2026-12-08T21:27:49+00:00",
 "events": [
 {
 "date": "2026-12-11",
@@ -63,6 +63,13 @@
 "venue": "Red Rocks Amphitheatre",
 "city": "Morrison",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7F7a"
+},
+{
+"date": "2027-05-07",
+"artist": "Wade",
+"venue": "Grizzly Rose",
+"city": "Denver",
+"url": "https://www.ticketweb.com/event/wade-bowen-grizzly-rose-tickets/15090483"
 }
 ]
 }
