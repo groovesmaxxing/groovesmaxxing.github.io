@@ -887,10 +887,16 @@ function statusPill(s){
 function isUnreleased(c){return !!c&&(c.released===false||!!(c.status&&c.status!=='out now'))}
 /* the word a crate heart's sub carries for an unreleased track, unless its status already says unreleased or ID */
 function unrelWord(un,status){return un&&status!=='unreleased'&&status!=='ID'?'unreleased':''}
+/* the server's "spotify" slot carries the release link whatever store it is on (a free download on soundcloud, a
+   beatport-only single), so a link is named by where it points and only a real spotify link counts as spotify.
+   anything else moves to "other" and gets its own button (2026-12-09). */
+function storeWord(u){var m=/^https?:\/\/(?:[a-z0-9-]+\.)*(spotify|soundcloud|beatport|apple|deezer|bandcamp)\.com\//i.exec(String(u||''));var w=m?m[1].toLowerCase():'';return w==='apple'?'apple music':w||'listen'}
+function storeLinks(o){var l=cleanLinks(o);if(l.spotify&&storeWord(l.spotify)!=='spotify'){l.other=l.spotify;delete l.spotify}return l}
 function storeRow(c){
   if(isUnreleased(c))return '';
-  var l=cleanLinks(c.store_links), out='';
+  var l=storeLinks(c.store_links), out='';
   if(l.spotify)out+='<a class="btn" href="'+esc(l.spotify)+'" target="_blank" rel="noopener">spotify</a>';
+  if(l.other)out+='<a class="btn" href="'+esc(l.other)+'" target="_blank" rel="noopener">'+storeWord(l.other)+'</a>';
   if(l.apple)out+='<a class="btn" href="'+esc(l.apple)+'" target="_blank" rel="noopener">apple music</a>';
   if(l.beatport_search)out+='<a class="btn" href="'+esc(l.beatport_search)+'" target="_blank" rel="noopener">beatport</a>';
   return out;
@@ -1146,7 +1152,7 @@ function enrich(cur){
   var nm=nameOf(c); if(!nm||!(nm.title||nm.artist))return;
   var artist=nm.artist||'', title=nm.title||'', q=foldT(artist+' '+title), key=q||foldT(title);
   var cardEl=card, art=cardEl.querySelector('.art'), store=cardEl.querySelector('#storerow'), hearEl=cardEl.querySelector('#hear'), h2El=cardEl.querySelector('h2');
-  var l=c.store_links||{};
+  var l=storeLinks(c.store_links);
   /* every late answer works on the card this call started on, never on whatever card shows now: the nodes are taken
      here, and a callback whose node left the page (a new card replaced it) does nothing. otherwise a released card's
      slow store answer lands on the unreleased card that followed it and links its title to the old song. */
