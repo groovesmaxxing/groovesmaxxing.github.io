@@ -10,7 +10,7 @@
 <title>lab sandbox, groovesMAXXING</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/gmx-fonts.css?v=2">
-<link rel="stylesheet" href="/lab/sandbox.css?v=2">
+<link rel="stylesheet" href="/lab/sandbox.css?v=3">
 </head>
 <body>
 <div class="sbx" id="sbx">
@@ -46,11 +46,14 @@
 <label class="sw"><input type="checkbox" id="sel-only"><span id="sel-only-t">only this size</span></label>
 <div id="sel-hero">
 <label class="sl"><span>size <output id="sel-o-scale">100%</output></span><input type="range" id="sel-scale" min="50" max="200" step="5"></label>
-<label class="sl"><span>nudge left and right <output id="sel-o-nx">0px</output></span><input type="range" id="sel-nx" min="-80" max="80" step="4"></label>
-<label class="sl"><span>nudge up and down <output id="sel-o-ny">0px</output></span><input type="range" id="sel-ny" min="-80" max="80" step="4"></label>
-<button type="button" class="mini" id="sel-nreset">reset size and nudge</button>
+<p class="hint pos" id="sel-pos" role="status">position: x 0px, y 0px</p>
+<p class="hint">drag it anywhere in the hero. it snaps to the edges, the centre line and the other items (hold alt to stop snapping). arrow keys move it 4px, shift 20px.</p>
+<label class="sl"><span>nudge left and right <output id="sel-o-nx">0px</output></span><input type="range" id="sel-nx" min="-800" max="800" step="4"></label>
+<label class="sl"><span>nudge up and down <output id="sel-o-ny">0px</output></span><input type="range" id="sel-ny" min="-400" max="400" step="4"></label>
+<div class="selrow two"><button type="button" id="sel-preset">reset position</button><button type="button" id="sel-nreset">reset size</button></div>
 </div>
 <div id="sel-sec">
+<p class="hint">sections only change order: moving a whole section sideways would break the page grid.</p>
 <label class="sl"><span>space above <output id="sel-o-sp">current</output></span><input type="range" id="sel-sp" min="0" max="160" step="4"></label>
 <button type="button" class="mini" id="sel-spreset">space back to current</button>
 </div>
@@ -134,6 +137,6 @@
 </main>
 
 </div>
-<script src="/lab/sandbox.js?v=2" defer></script>
+<script src="/lab/sandbox.js?v=3" defer></script>
 </body>
 </html>

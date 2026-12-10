@@ -108,6 +108,8 @@ button{cursor:pointer;background:none;border:0}
 .selrow button:disabled{opacity:.3;cursor:default}
 .selrow button[aria-pressed="true"]{border-color:var(--racing);color:var(--racing)}
 .rl .lb{cursor:pointer}
+.selrow.two{grid-template-columns:1fr 1fr}
+.hint.pos{font-family:'Space Mono',monospace;color:var(--day);margin:4px 0 6px}
 .rl li.picked{box-shadow:inset 3px 0 0 var(--racing)}
 
 /* desktop: the panel sits on the left */
