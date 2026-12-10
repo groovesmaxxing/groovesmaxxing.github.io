@@ -102,12 +102,13 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--racing);outline-off
 .hero .hero-fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
 .hero .hero-fx.on{opacity:1}
 .hero > :not(.hero-fx){position:relative;z-index:1}
-/* style b5 with logo 10a2 (2026-10-31): fine strands inside the wordmark, white rimmed red and red rimmed white, each word
-   glowing its own colour; the hero circles and pills ring white with a red rim, the logo's edge carried into the page */
+/* style b5 with logo 10a2 (2026-10-31): white rimmed red and red rimmed white, each word glowing its own colour; the hero
+   circles and pills ring white with a red rim, the logo's edge carried into the page. the strands that cut through the
+   letters were retired 2026-12-10: the letters are solid now */
 .hero .wordmark{white-space:nowrap}
 .hero .wordmark .gv,.hero .wordmark .max{display:inline-block;color:transparent;-webkit-background-clip:text;background-clip:text}
-.hero .wordmark .gv{background-image:repeating-linear-gradient(to bottom,transparent 0 .04em,rgba(11,11,13,.92) .04em .055em),linear-gradient(#FFFFFF,#FFFFFF);filter:drop-shadow(.016em 0 0 #FF1C02) drop-shadow(-.016em 0 0 #FF1C02) drop-shadow(0 .016em 0 #FF1C02) drop-shadow(0 -.016em 0 #FF1C02) drop-shadow(0 0 .06em rgba(255,255,255,.5))}
-.hero .wordmark .max{background-image:repeating-linear-gradient(to bottom,transparent 0 .04em,rgba(11,11,13,.92) .04em .055em),linear-gradient(#FF1C02,#FF1C02);filter:drop-shadow(.016em 0 0 #FFFFFF) drop-shadow(-.016em 0 0 #FFFFFF) drop-shadow(0 .016em 0 #FFFFFF) drop-shadow(0 -.016em 0 #FFFFFF) drop-shadow(0 0 .06em rgba(255,28,2,.6))}
+.hero .wordmark .gv{background-image:linear-gradient(#FFFFFF,#FFFFFF);filter:drop-shadow(.016em 0 0 #FF1C02) drop-shadow(-.016em 0 0 #FF1C02) drop-shadow(0 .016em 0 #FF1C02) drop-shadow(0 -.016em 0 #FF1C02) drop-shadow(0 0 .06em rgba(255,255,255,.5))}
+.hero .wordmark .max{background-image:linear-gradient(#FF1C02,#FF1C02);filter:drop-shadow(.016em 0 0 #FFFFFF) drop-shadow(-.016em 0 0 #FFFFFF) drop-shadow(0 .016em 0 #FFFFFF) drop-shadow(0 -.016em 0 #FFFFFF) drop-shadow(0 0 .06em rgba(255,28,2,.6))}
 .hero .icon-btn,.hero .pill:not(.solid){border-color:#FFFFFF;box-shadow:0 0 0 2px #FF1C02}
 .hero .pill.solid{box-shadow:0 0 0 2px #FFFFFF}
 .hero .pill:not(.solid){background:rgba(11,11,13,.82)}
