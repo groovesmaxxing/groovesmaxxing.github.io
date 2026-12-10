@@ -1,17 +1,8 @@
 {
-"generated": "2026-12-08T21:27:49+00:00",
+"generated": "2026-12-10T00:12:09+00:00",
 "artist_count": 704,
-"artists_with_events": 118,
+"artists_with_events": 119,
 "events": [
-{
-"date": "2026-12-09",
-"event": "Rhye",
-"venue": "Union Transfer",
-"city": "Philadelphia",
-"region": "PA",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7POPF",
-"artist": "Rhye"
-},
 {
 "date": "2026-12-10",
 "event": "Fcukers *Upgraded venue - relocated to The Tivoli*",
@@ -275,11 +266,11 @@
 },
 {
 "date": "2026-12-18",
-"event": "Twin Diplomacy",
+"event": "Twin Diplomacy | 4AM License",
 "venue": "CODA",
 "city": "Toronto",
 "region": "ON",
-"url": "https://www.ticketweb.ca/event/twin-diplomacy-coda-tickets/14193774",
+"url": "https://www.ticketweb.ca/event/twin-diplomacy-4am-license-coda-tickets/14193774",
 "artist": "Twin Diplomacy"
 },
 {
@@ -517,6 +508,15 @@
 "artist": "Gorgon City"
 },
 {
+"date": "2026-12-29",
+"event": "Tiesto",
+"venue": "LIV Nightclub Miami",
+"city": "Miami Beach",
+"region": "FL",
+"url": "https://www.ticketweb.com/event/tiesto-liv-nightclub-miami-tickets/15102273",
+"artist": "Tiësto"
+},
+{
 "date": "2026-12-30",
 "event": "Mindchatter (DJ Set)",
 "venue": "Outset",
@@ -536,7 +536,7 @@
 },
 {
 "date": "2026-12-30",
-"event": "Odd Mob | The Official Afterparty",
+"event": "Odd Mob | The Official Afterparty | 4AM LICENSE",
 "venue": "CODA",
 "city": "Toronto",
 "region": "ON",
@@ -821,6 +821,15 @@
 "region": "NJ",
 "url": "https://www.ticketweb.com/event/dod-ocean-casino-resort-tickets/15078863?REFERRAL_ID=tmfeed",
 "artist": "D.O.D"
+},
+{
+"date": "2027-01-02",
+"event": "Meduza - Ages 18+",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyqk",
+"artist": "MEDUZA"
 },
 {
 "date": "2027-01-02",
@@ -1607,6 +1616,15 @@
 },
 {
 "date": "2027-02-27",
+"event": "SIDEPIECE",
+"venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
+"city": "Atlantic City",
+"region": "NJ",
+"url": "https://www.ticketweb.com/event/sidepiece-ocean-casino-resort-tickets/15102223?REFERRAL_ID=tmfeed",
+"artist": "SIDEPIECE"
+},
+{
+"date": "2027-02-27",
 "event": "San Antonio Stock Show & Rodeo Finals Followed By Wade Bowen",
 "venue": "Frost Bank Center",
 "city": "San Antonio",
@@ -1759,6 +1777,15 @@
 "artist": "Horse Meat Disco"
 },
 {
+"date": "2027-03-13",
+"event": "J. Worra",
+"venue": "Newspeak",
+"city": "Montreal",
+"region": "QC",
+"url": "https://www.universe.com/events/j-worra-tickets-W1Y920?ref=ticketmaster",
+"artist": "J. Worra"
+},
+{
 "date": "2027-03-17",
 "event": "JONATHAN",
 "venue": "VEGA - Musikkens Hus, Store VEGA",
@@ -1793,6 +1820,15 @@
 "region": "GB",
 "url": "https://www.universe.com/events/julian-fijma-tickets-5LV230?ref=ticketmaster",
 "artist": "Julian Fijma"
+},
+{
+"date": "2027-03-19",
+"event": "Matroda - Ages 18+",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyqM",
+"artist": "Matroda"
 },
 {
 "date": "2027-03-20",
@@ -2107,6 +2143,15 @@
 "city": "Fayetteville",
 "region": "AR",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIZk",
+"artist": "Elderbrook"
+},
+{
+"date": "2027-04-01",
+"event": "Elderbrook",
+"venue": "The Truman - Kansas City",
+"city": "Kansas City",
+"region": "MO",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzj4",
 "artist": "Elderbrook"
 },
 {
@@ -2477,6 +2522,15 @@
 "region": "NL",
 "url": "https://www.ticketmaster.com.mx/midnight-generation-monterrey-27-05-2027/event/14006564BCD99119",
 "artist": "Midnight Generation"
+},
+{
+"date": "2027-05-29",
+"event": "Adriatique",
+"venue": "Navy Pier",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.tixr.com/groups/navypiereventcenter/events/adriatique-217671",
+"artist": "Adriatique"
 },
 {
 "date": "2027-05-29",
