@@ -22,10 +22,20 @@ var ICON={
   more:'<circle cx="5.5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="18.5" cy="12" r="1.4" fill="currentColor"/>',
   search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/>'
 };
-/* the homepage logo: three red grooves, the red centre, the white waveform, on a night disc ringed in red.
+/* the homepage logo (logo 2026-12-04, the fgf cover mark, the same artwork as the index.html hero): three red grooves
+   with night keylines, the night centre, the wave cut through the grooves, its glow, its keyline and the white wave,
+   on a night disc ringed in red. the cut is a night stroke (the disc behind it is night), so it swells with the wave.
    gmx-nav.css swells the waveform and sends the grooves out in a slow ripple. */
 var WAVE='6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120';
-var MARK='<svg viewBox="0 0 240 240" aria-hidden="true"><g class="gx-r gx-r3" fill="none"><circle cx="120" cy="120" r="109" stroke="#0B0B0D" stroke-width="5"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="9"/></g><g class="gx-r gx-r2" fill="none"><circle cx="120" cy="120" r="69" stroke="#0B0B0D" stroke-width="5"/><circle cx="120" cy="120" r="64" stroke="#FF1E24" stroke-width="9"/></g><polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#0B0B0D" stroke-width="21" stroke-linecap="round" stroke-linejoin="round"/><polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#FFFFFF" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var MARK='<svg viewBox="0 0 240 240" aria-hidden="true"><defs><filter id="gx-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter></defs>'+
+  '<g class="gx-r gx-r3" fill="none"><circle cx="120" cy="120" r="107.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="5"/></g>'+
+  '<g class="gx-r gx-r2" fill="none"><circle cx="120" cy="120" r="79.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="5"/></g>'+
+  '<g class="gx-r" fill="none"><circle cx="120" cy="120" r="51.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="5"/></g>'+
+  '<circle cx="120" cy="120" r="18" fill="#0B0B0D"/>'+
+  '<polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#0B0B0D" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/>'+
+  '<polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#gx-glow)"/>'+
+  '<polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#0B0B0D" stroke-opacity=".8" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/>'+
+  '<polyline class="gx-wv" points="'+WAVE+'" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 var TABS=[['/','home'],['/tracklists/','tracklists'],['/scan','scan'],['/artists','artists'],['/more','more']];
 var path=location.pathname.replace(/\.html$/,'').replace(/\/index$/,'/');
 function under(p){return path===p||path.indexOf(p+'/')===0;}
