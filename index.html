@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-15OY7efIyEBDepQIM3ivt+LWQ7sIUb3qC5lss2koYJI=' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-7HEPzfFetq/BCYR+iR4gEvGGNLYYkW0aPGkRdMkolzg=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-15OY7efIyEBDepQIM3ivt+LWQ7sIUb3qC5lss2koYJI=' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -40,8 +40,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--racing);outline-off
 section{padding:88px 0}
 h2{font-weight:900;font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;margin-bottom:14px}
 .eyebrow{color:var(--racing);display:block;margin-bottom:14px}
-.day-section{background:var(--paper);color:var(--night)}
-.day-section .eyebrow{color:var(--deep)}
 
 /* hero */
 .hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:60px 24px}
@@ -68,46 +66,10 @@ h2{font-weight:900;font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;margin-b
 /* deal */
 .manifesto{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:600;max-width:760px}
 .manifesto em{font-style:normal;color:var(--racing)}
-.about-foot{margin-top:26px;color:var(--steel);max-width:640px}
 
-/* story */
-.story p{max-width:720px;margin-bottom:20px;font-size:1.02rem}
-.story p:last-child{margin-bottom:0}
-.story strong{font-weight:600;color:var(--deep)}
 
-/* lanes */
-.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:36px}
-.lane{border-radius:18px;padding:30px 26px;display:flex;flex-direction:column;gap:10px;min-height:230px}
-.lane h3{font-weight:900;font-size:1.6rem}
-.lane p{font-size:.95rem}
-.lane .who{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.06em;margin-top:auto;line-height:1.8}
-.lane-vibes{background:var(--paper);color:var(--night)}
-.lane-vibes h3{color:var(--deep)}
-.lane-bumpy{background:#151518;border:1px solid #26262b}
-.lane-bumpy h3{color:var(--racing)}
-.lane-nonspoty{background:var(--racing);color:var(--night)}
-.lane-nonspoty .who{color:#4d0800}
 
-/* listen */
-.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:36px}
-.player{position:relative;isolation:isolate;border-radius:20px;padding:22px;border:1px solid rgba(255,255,255,.07);overflow:hidden;transition:border-color .2s,transform .2s}
-.player::before{content:"";position:absolute;inset:-14%;z-index:-2;background-image:var(--cover);background-size:cover;background-position:center;filter:blur(22px) saturate(1.35) brightness(var(--lift,1));opacity:.75}
-.player::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(165deg,rgba(11,11,13,.20) 0%,rgba(11,11,13,.44) 55%,rgba(11,11,13,.62) 100%)}
-.player:hover{border-color:rgba(255,28,2,.45);transform:translateY(-2px)}
-.player h3{font-weight:900;margin-bottom:10px;font-size:1.05rem;text-shadow:0 2px 14px rgba(0,0,0,.65)}
-.player iframe{border-radius:14px;border:0;width:100%;box-shadow:0 14px 40px rgba(0,0,0,.45)}
-.player .note{font-family:'Space Mono',monospace;font-size:.75rem;color:#b0b0b8;margin-top:8px;text-shadow:0 1px 10px rgba(0,0,0,.6)}
-@media (prefers-reduced-motion:reduce){.player{transition:none}.player:hover{transform:none}}
-.mix-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:34px}
-.mix-row .mono{color:var(--steel);letter-spacing:.08em}
 
-/* series */
-.series{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:36px}
-.serie{border-left:4px solid var(--deep);padding:6px 0 6px 22px}
-.serie h3{font-weight:900;font-size:1.25rem;margin-bottom:6px}
-.serie p{font-size:.95rem;color:#3a3a37}
-.serie a.more{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-decoration:none;border-bottom:2px solid var(--racing);padding-bottom:2px;display:inline-block;margin-top:8px}
-.serie a.more:hover{color:var(--deep)}
 #tonight{padding-top:0}
 #tonight .drops,#nextup .drops{list-style:none;padding:0;margin:14px 0 0;max-width:760px}
 #tonight .drops li,#nextup .drops li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 0;border-top:1px solid #26262b;font-size:.95rem}
@@ -121,15 +83,6 @@ h2{font-weight:900;font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;margin-b
 /* next up (ui build 3): the same rows as the denver band, filled from upcoming.json and the crate on this phone */
 #nextup{padding-top:0}
 
-/* folded home sections (site review build, 2026-10-11): the long reads sit under the newsletter, closed until tapped */
-.fold{border-top:1px solid #26262b}
-.fold>summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:1040px;margin:0 auto;padding:26px 24px;font-weight:900;font-size:clamp(1.25rem,3vw,1.7rem);line-height:1.2}
-.fold>summary::-webkit-details-marker{display:none}
-.fold>summary .mono{color:var(--steel);font-weight:400;flex:none}
-.fold>summary::after{content:"+";color:var(--racing);font-weight:400;font-size:1.7rem;line-height:1;flex:none;margin-left:6px}
-.fold[open]>summary::after{content:"\2212"}
-.fold>summary:hover{color:var(--racing)}
-.fold>section{padding-top:24px}
 
 
 /* footer */
@@ -178,7 +131,6 @@ section h2{position:relative}
 background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 5 240 60'%3E%3Cpolyline points='6,35.0 30,35.0 48,67.4 68,8.0 88,56.6 108,18.8 120,40.4 132,18.8 152,56.6 172,8.0 192,67.4 210,35.0 234,35.0' fill='none' stroke='%23FF1C02' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,62.0 68,12.5 88,53.0 108,21.5 120,39.5 132,21.5 152,53.0 172,12.5 192,62.0 210,35.0 234,35.0' fill='none' stroke='%23FF5E4B' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,56.6 68,17.0 88,49.4 108,24.2 120,38.6 132,24.2 152,49.4 172,17.0 192,56.6 210,35.0 234,35.0' fill='none' stroke='%23FF7969' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,51.2 68,21.5 88,45.8 108,26.9 120,37.7 132,26.9 152,45.8 172,21.5 192,51.2 210,35.0 234,35.0' fill='none' stroke='%23FF8E80' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,45.8 68,26.0 88,42.2 108,29.6 120,36.8 132,29.6 152,42.2 172,26.0 192,45.8 210,35.0 234,35.0' fill='none' stroke='%23FF9F94' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,40.4 68,30.5 88,38.6 108,32.3 120,35.9 132,32.3 152,38.6 172,30.5 192,40.4 210,35.0 234,35.0' fill='none' stroke='%23FFAFA5' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,35.0 68,35.0 88,35.0 108,35.0 120,35.0 132,35.0 152,35.0 172,35.0 192,35.0 210,35.0 234,35.0' fill='none' stroke='%23FFBDB5' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,29.6 68,39.5 88,31.4 108,37.7 120,34.1 132,37.7 152,31.4 172,39.5 192,29.6 210,35.0 234,35.0' fill='none' stroke='%23FFC9C3' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,24.2 68,44.0 88,27.8 108,40.4 120,33.2 132,40.4 152,27.8 172,44.0 192,24.2 210,35.0 234,35.0' fill='none' stroke='%23FFD5D1' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,18.8 68,48.5 88,24.2 108,43.1 120,32.3 132,43.1 152,24.2 172,48.5 192,18.8 210,35.0 234,35.0' fill='none' stroke='%23FFE1DD' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,13.4 68,53.0 88,20.6 108,45.8 120,31.4 132,45.8 152,20.6 172,53.0 192,13.4 210,35.0 234,35.0' fill='none' stroke='%23FFEBE9' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,8.0 68,57.5 88,17.0 108,48.5 120,30.5 132,48.5 152,17.0 172,57.5 192,8.0 210,35.0 234,35.0' fill='none' stroke='%23FFF5F4' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,2.6 68,62.0 88,13.4 108,51.2 120,29.6 132,51.2 152,13.4 172,62.0 192,2.6 210,35.0 234,35.0' fill='none' stroke='%23FFFFFF' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left center/96px 24px;
 transition:width 1s cubic-bezier(.2,.7,.2,1) .25s}
 .gmx-motion section h2.in::after{width:96px}
-.gmx-motion .day-section h2::after{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 5 240 60'%3E%3Cpolyline points='6,35.0 30,35.0 48,67.4 68,8.0 88,56.6 108,18.8 120,40.4 132,18.8 152,56.6 172,8.0 192,67.4 210,35.0 234,35.0' fill='none' stroke='%23FF1C02' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,62.0 68,12.5 88,53.0 108,21.5 120,39.5 132,21.5 152,53.0 172,12.5 192,62.0 210,35.0 234,35.0' fill='none' stroke='%23B91705' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,56.6 68,17.0 88,49.4 108,24.2 120,38.6 132,24.2 152,49.4 172,17.0 192,56.6 210,35.0 234,35.0' fill='none' stroke='%239B1506' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,51.2 68,21.5 88,45.8 108,26.9 120,37.7 132,26.9 152,45.8 172,21.5 192,51.2 210,35.0 234,35.0' fill='none' stroke='%23851408' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,45.8 68,26.0 88,42.2 108,29.6 120,36.8 132,29.6 152,42.2 172,26.0 192,45.8 210,35.0 234,35.0' fill='none' stroke='%23721208' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,40.4 68,30.5 88,38.6 108,32.3 120,35.9 132,32.3 152,38.6 172,30.5 192,40.4 210,35.0 234,35.0' fill='none' stroke='%23611109' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,35.0 68,35.0 88,35.0 108,35.0 120,35.0 132,35.0 152,35.0 172,35.0 192,35.0 210,35.0 234,35.0' fill='none' stroke='%2352100A' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,29.6 68,39.5 88,31.4 108,37.7 120,34.1 132,37.7 152,31.4 172,39.5 192,29.6 210,35.0 234,35.0' fill='none' stroke='%23450F0A' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,24.2 68,44.0 88,27.8 108,40.4 120,33.2 132,40.4 152,27.8 172,44.0 192,24.2 210,35.0 234,35.0' fill='none' stroke='%23380E0B' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,18.8 68,48.5 88,24.2 108,43.1 120,32.3 132,43.1 152,24.2 172,48.5 192,18.8 210,35.0 234,35.0' fill='none' stroke='%232C0D0C' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,13.4 68,53.0 88,20.6 108,45.8 120,31.4 132,45.8 152,20.6 172,53.0 192,13.4 210,35.0 234,35.0' fill='none' stroke='%23200C0C' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,8.0 68,57.5 88,17.0 108,48.5 120,30.5 132,48.5 152,17.0 172,57.5 192,8.0 210,35.0 234,35.0' fill='none' stroke='%23150C0D' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,2.6 68,62.0 88,13.4 108,51.2 120,29.6 132,51.2 152,13.4 172,62.0 192,2.6 210,35.0 234,35.0' fill='none' stroke='%230B0B0D' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 
 /* drifting halftone texture on every section */
 section{position:relative;isolation:isolate;overflow-x:clip}
@@ -187,7 +139,6 @@ background-image:radial-gradient(circle,rgba(255,28,2,.16) 1.6px,transparent 2.2
 -webkit-mask-image:radial-gradient(ellipse 60% 55% at 85% 20%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 60% 55% at 85% 20%,#000 0%,transparent 70%);
 animation:gmx-drift 14s linear infinite;will-change:transform}
 section:nth-of-type(even)::before{-webkit-mask-image:radial-gradient(ellipse 60% 55% at 12% 80%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 60% 55% at 12% 80%,#000 0%,transparent 70%);animation-direction:reverse}
-.day-section::before{background-image:radial-gradient(circle,rgba(204,20,0,.13) 1.6px,transparent 2.2px)}
 @keyframes gmx-drift{to{transform:translate(24px,24px)}}
 
 /* pills: a light sweep on hover */
@@ -206,9 +157,6 @@ section:nth-of-type(even)::before{-webkit-mask-image:radial-gradient(ellipse 60%
 @keyframes gmx-pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
 
 
-/* lane emoji wiggle, footer mark pulses on the beat */
-.lane:hover h3{animation:gmx-wiggle .5s ease}
-@keyframes gmx-wiggle{25%{transform:rotate(-3deg)}75%{transform:rotate(3deg)}}
 footer svg{animation:gmx-beat 6s ease-in-out infinite}
 @keyframes gmx-beat{50%{transform:scale(1.05)}}
 
@@ -254,8 +202,8 @@ html body:has(>header.hero)>#nextup,html body:has(>header.hero)>#tonight{order:9
 .rail li{scroll-snap-align:start;min-width:0}
 .tlc{display:block;height:100%;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .2s,transform .2s}
 .tlc:hover{border-color:var(--racing);transform:translateY(-3px)}
-.tlc .ph{display:block;position:relative;aspect-ratio:16/9;background:#0f0f12;overflow:hidden}
-.tlc .ph img{width:100%;height:100%;object-fit:cover;display:block}
+.tlc .ph{display:block;position:relative;aspect-ratio:2.4/1;background:#0b0b0d;overflow:hidden}
+.tlc .ph img{width:100%;height:100%;object-fit:cover;object-position:0 88%;transform:scale(1.45);transform-origin:0 85%;display:block}
 .tlc .meta{display:block;padding:12px 14px 14px;border-top:1px solid var(--line)}
 .tlc .ar{display:block;font-weight:800;font-size:1.02rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
 .tlc .ev{display:block;color:#c9c9c4;font-size:.86rem;margin:2px 0 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
@@ -557,159 +505,13 @@ grid-template-areas:"tl tl" "ids news" "posts posts" "letter letter" "friday fri
 <a href="/artists">artists</a>
 <a href="/labels">labels</a>
 <a href="/moods">pick a mood</a>
-<a href="#listen">playlists</a>
+<a href="/playlists">playlists</a>
 <a href="/dj-support">gaining dj support</a>
 <a href="/picks">picks scoreboard</a>
 <a href="/support-map">support map</a>
 <a href="/studio">studio</a>
-<a href="#story">our story</a>
+<a href="/about">about us</a>
 </nav>
-</div>
-</section>
-
-<details class="fold" id="fold-story">
-<summary><span>why this exists</span><span class="mono">the story</span></summary>
-<section class="day-section story" id="story">
-<div class="wrap">
-<span class="mono eyebrow">the story</span>
-<h2>why this exists</h2>
-<p>groovesmaxxing started the way every good obsession does: one person sending way too many songs to the group chat. the playlists got long. the follows got longer. eventually "you have to hear this" needed a bigger room than a text thread. so here we are.</p>
-<p>the rules are simple. <strong>fun first.</strong> this page exists because sharing music you love is one of life's genuinely great feelings, and for no other reason. <strong>zero budget.</strong> everything here runs on free tools and stubbornness. <strong>no pay-to-play.</strong> no ads, no sponsors, nobody sliding into the inbox to buy a slot. if a track is here, it's because it slaps. <strong>lowercase forever.</strong> corporate never.</p>
-<p>what that adds up to: new releases filtered down every friday so you don't have to dig, live sets that actually earn their runtime, artist deep-dives on the people who define the sound, and the contraband: edits, bootlegs and unreleased heat that never touches a streaming service. consider this your friend with permanent aux privileges.</p>
-</div>
-</section>
-</details>
-<details class="fold" id="fold-lanes">
-<summary><span>three lanes, one groove</span><span class="mono">the sound</span></summary>
-<section id="lanes">
-<div class="wrap">
-<span class="mono eyebrow">the sound</span>
-<h2>three lanes, one groove</h2>
-<div class="lanes">
-<div class="lane lane-vibes">
-<h3>vibes ☀️</h3>
-<p>sunny, funky, disco-leaning house. the daytime groove. french touch energy, rooftop approved.</p>
-<p class="who"><a href="/artists/jord">JØRD</a> · <a href="/artists/brunello">Brunello</a> · <a href="/artists/omri">OMRI.</a> · <a href="/artists/bonafique">Bonafique</a> · <a href="/artists/mita-gami">Mita Gami</a> · <a href="/artists/buja-br">BUJA (BR)</a> · <a href="/artists/toman">Toman</a></p>
-</div>
-<div class="lane lane-bumpy">
-<h3>bumpy 🚧</h3>
-<p>bass-driven club heaters and melodic night-shift grooves. hard hats required past midnight.</p>
-<p class="who"><a href="/artists/max-styler">Max Styler</a> · <a href="/artists/ayybo">AYYBO</a> · <a href="/artists/notre-dame">Notre Dame</a> · <a href="/artists/adam-ten">Adam Ten</a> · <a href="/artists/dansyn">Dansyn</a></p>
-</div>
-<div class="lane lane-nonspoty">
-<h3>contraband grooves 💎</h3>
-<p>edits, bootlegs &amp; unreleased heat that never made it to streaming. the stuff you send your group chat.</p>
-<p class="who">soundcloud-only · free downloads · unreleased ids</p>
-</div>
-</div>
-</div>
-</section>
-</details>
-<details class="fold" id="fold-listen">
-<summary><span>the playlists</span><span class="mono">press play</span></summary>
-<section id="listen">
-<div class="wrap">
-<span class="mono eyebrow">press play</span>
-<h2>the playlists</h2>
-<p class="note" style="margin:4px 0 20px">crate rule: grooves added weekly. the lane playlists run slow to fast ↓</p>
-<div class="players">
-<div class="player" style="--cover:url('media/covers/good-vibe-juice.jpg')">
-<h3>good vibe juice 🧃</h3>
-<iframe src="https://open.spotify.com/embed/playlist/0cJazkJ5pLBDxCJ8HRe4vx?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="good vibe juice playlist on Spotify"></iframe>
-<p class="note">576 tracks of sunshine</p>
-<p class="note">118 to 130 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/bumpy.jpg')">
-<h3>bumpy 🚧</h3>
-<iframe src="https://open.spotify.com/embed/playlist/4DfpAcNe8ezmDJYIsF2TEE?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="bumpy playlist on Spotify"></iframe>
-<p class="note">727 tracks for the night shift</p>
-<p class="note">122 to 132 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/waaavy.jpg')">
-<h3>waaavy 🌊</h3>
-<iframe src="https://open.spotify.com/embed/playlist/351sXMbk8NYd1nK3lVnSK2?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="waaavy playlist on Spotify"></iframe>
-<p class="note">613 tracks, the long swim</p>
-<p class="note">95 to 125 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/wen-playa.jpg')">
-<h3>wen playa 🌴</h3>
-<iframe src="https://open.spotify.com/embed/playlist/71z0Gztn3USCi5tTPAZqVf?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="wen playa playlist on Spotify"></iframe>
-<p class="note">306 tracks for golden hour</p>
-<p class="note">120 to 128 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/smooth-sailin.jpg')">
-<h3>smooth sailin' ⛵️</h3>
-<iframe src="https://open.spotify.com/embed/playlist/5vfWJaRrPuqQOtjT5Ad3wf?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="smooth sailin' playlist on Spotify"></iframe>
-<p class="note">32 tracks, the slow end</p>
-<p class="note">80 to 100 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/mid-vibe-cruisin.jpg')">
-<h3>mid-vibe cruisin' 🛥️</h3>
-<iframe src="https://open.spotify.com/embed/playlist/60FZRZunW7CrgXZ5R7hTvQ?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="mid-vibe cruisin' playlist on Spotify"></iframe>
-<p class="note">145 tracks on cruise control</p>
-<p class="note">100 to 125 bpm, slow to fast</p>
-</div>
-<div class="player" style="--cover:url('media/covers/new-releases.jpg');--lift:2.4">
-<h3>new house releases</h3>
-<iframe src="https://open.spotify.com/embed/playlist/2XHhZCbEuUQhKwBK1G2gji?theme=0" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" title="new house releases playlist on Spotify"></iframe>
-<p class="note">what just dropped, while it's still warm</p>
-</div>
-<div class="player" style="--cover:url('media/covers/contraband-grooves.jpg');--lift:2.4">
-<h3>contraband grooves 💎</h3>
-<iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fgroovesmaxxing%2Fsets%2Fcontratbandgrooves&color=%23ff1c02&auto_play=false&show_teaser=false" height="352" loading="lazy" title="contraband grooves playlist on SoundCloud"></iframe>
-<p class="note">100+ edits you can't stream anywhere else</p>
-</div>
-<div class="player" style="--cover:url('media/covers/dj-sets.jpg');--lift:2.4">
-<h3>dj sets 🎛️</h3>
-<iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fgroovesmaxxing%2Fsets%2Fdj-sets&color=%23ff1c02&auto_play=false&show_teaser=false" height="352" loading="lazy" title="dj sets playlist on SoundCloud"></iframe>
-<p class="note">5 mixes, front to back</p>
-</div>
-<div class="player" style="--cover:url('media/covers/radio-sets.jpg');--lift:2.4">
-<h3>radio sets 📻</h3>
-<iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fgroovesmaxxing%2Fsets%2Fradio-sets&color=%23ff1c02&auto_play=false&show_teaser=false" height="352" loading="lazy" title="radio sets playlist on SoundCloud"></iframe>
-<p class="note">4 hours off the airwaves</p>
-</div>
-</div>
-<div class="mix-row">
-<a class="pill" href="https://soundcloud.com/discover/sets/new-for-you::groovesmaxxing" target="_blank" rel="noopener">daily drops ↻</a>
-<a class="pill" href="https://soundcloud.com/discover/sets/weekly::groovesmaxxing" target="_blank" rel="noopener">weekly wave ↻</a>
-<span class="mono">auto-refreshing soundcloud mixes off our taste. new picks every week</span>
-</div>
-</div>
-</section>
-</details>
-<details class="fold" id="fold-series">
-<summary><span>the series</span><span class="mono">on the calendar</span></summary>
-<section class="day-section" id="series">
-<div class="wrap">
-<span class="mono eyebrow">on the calendar</span>
-<h2>the series</h2>
-<div class="series">
-<div class="serie">
-<h3>fresh grooves friday</h3>
-<p>the week's best new releases, every friday. no filler. if it's in, it goes.</p>
-<a class="more" href="/newsletter" data-pv-t="fresh grooves friday" data-pv-d="every issue, readable in full on the site. the picks that cleared zero skips, a track of the week, and the week as it actually was." data-pv-m="its own page ↗ · every issue, in full">read the letter →</a>
-</div>
-<div class="serie">
-<h3>contraband of the week</h3>
-<p>one edit or unreleased gem you can't stream anywhere, surfaced weekly. link straight to the source.</p>
-</div>
-<div class="serie">
-<h3>events radar</h3>
-<p>the map of where the grooves are. big festivals across the us, underground rooms city by city, denver deepest. past dates drop off on their own.</p>
-<a class="more" href="/events" data-pv-t="events radar" data-pv-d="the festivals worth traveling for, then the clubs and undergrounds: denver deepest, plus nyc, la, chicago, miami and sf." data-pv-m="its own page ↗ · past dates drop off on their own">open the radar →</a>
-</div>
-</div>
-</div>
-</section>
-</details>
-
-<section id="about">
-<div class="wrap">
-<span class="mono eyebrow">about grooves<span class="caps">MAXXING</span></span>
-<h2>we listen to everything.<br>you get the good stuff.</h2>
-<p class="manifesto">house, techno &amp; indie dance, curated like a friend texting you bangers. <em>new releases</em> every friday, <em>live sets</em> worth your hour, and <em>hidden gems</em> you can't stream anywhere else.</p>
-<p class="about-foot">786 artists followed. 1,000+ tracks curated. no ads, no sponsors, no corporate playlist politics. just taste, maxxed.</p>
 </div>
 </section>
 
@@ -750,15 +552,6 @@ grid-template-areas:"tl tl" "ids news" "posts posts" "letter letter" "friday fri
 </div>
 </footer>
 
-<script>
-(function(){
-function byHash(h){if(!h||h.charAt(0)!=='#'||h.length<2)return null;var id=h.slice(1);try{id=decodeURIComponent(id)}catch(e){}return document.getElementById(id)}
-function openFor(hash){var t=byHash(hash);if(!t)return;var d=t.closest('details.fold');if(d&&!d.open)d.open=true;}
-document.addEventListener('click',function(e){var a=e.target.closest('a[href^="#"]');if(a)openFor(a.getAttribute('href'));});
-function onHash(){openFor(location.hash);var t=byHash(location.hash);if(t)setTimeout(function(){t.scrollIntoView({block:'start'});},0);}
-window.addEventListener('hashchange',onHash);if(location.hash)onHash();
-})();
-</script>
 <script>
 (function(){
 /* on in denver: the next four dates from the nightly ticketmaster sweep, denver and the two rooms outside it.
