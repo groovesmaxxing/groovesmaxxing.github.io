@@ -51,7 +51,7 @@ PLAYER_SRC_RE = re.compile(r'\ssrc\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
 player_errors = []
 # the posts archive (posts/<slug>/, 2026-12-09): its video slides stream from our own object storage. only the pages
 # under posts/ get this host, every other page keeps media-src as it was. the lab/ test pages (2026-12-10, the hero
-# video test) get it the same way
+# video test) get it the same way, and so does the home page (index.html, 2026-12-10: the set loop behind the hero)
 POSTS_MEDIA = ['https://media.groovesmaxxing.com']
 # the lab pages (lab/, 2026-12-10): noindex tools for the owner that nothing links to. lab/sandbox.html puts the home and
 # scan pages into a srcdoc frame, and a srcdoc document runs under its parent's policy, so a lab page's policy also
@@ -164,7 +164,7 @@ def policy(path, s):
         scripts += ["'unsafe-hashes'"] + sorted(handlers)
     connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan or lab else []) + (LAB_STYLE if lab else [])
     media = ["'self'"] + (PLAYER_MEDIA if player_ok(path, ''.join(markup)) else [])
-    if path.replace(chr(92), '/').startswith(('posts/', 'lab/')):
+    if path.replace(chr(92), '/').startswith(('posts/', 'lab/')) or path.replace(chr(92), '/') == 'index.html':
         media += POSTS_MEDIA
     return '; '.join([
         "default-src 'self'",

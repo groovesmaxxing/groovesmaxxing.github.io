@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-15OY7efIyEBDepQIM3ivt+LWQ7sIUb3qC5lss2koYJI=' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-2Gvumytfy/iqWozuQMMt3cyxABsYxGRUzisrQnzNMwM=' 'sha256-IUU2S4oojv7HOS5F0XEiixSsEwk3gxKc6gNn1pDIPa8=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' https://media.groovesmaxxing.com; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -334,18 +334,133 @@ grid-template-areas:"tl tl" "ids news" "posts posts" "letter letter" "friday fri
 <link rel="stylesheet" href="/gmx-nav.css?v=22">
 <script src="/gmx-spooky.js?v=6" defer></script><!-- halloween skin, ended 2026-11-01 04:30 utc and does nothing now; kept for next october. deferred 2026-11-09 so it never holds the first paint; take defer off next october if the skin flashes in late -->
 <script>document.documentElement.classList.add('hjs')</script>
+<style>
+/* ===== home v3 (2026-12-10): compact hero, mark beside the wordmark, set loop behind, spinning record ===== */
+html body .hero.v3{min-height:0;padding:92px 24px 58px;justify-content:flex-start}
+.hero.v3 .hero-id{display:flex;align-items:center;justify-content:center;gap:24px}
+.hero.v3 .mark{width:150px;height:150px;margin:0;flex:none;overflow:visible}
+.hero.v3 .hero-words{display:flex;flex-direction:column;align-items:center;min-width:0}
+html body .hero.v3 .wordmark{position:relative;z-index:0;font-size:50px;line-height:1.02;letter-spacing:-.02em;margin:0}
+html body .hero.v3 .tagline{margin:9px 0 0;font-size:12px;line-height:1.3;white-space:nowrap;letter-spacing:.02em}
+html body .hero.v3 .icon-row{margin-top:26px;gap:10px}
+html body .hero.v3 .icon-row .icon-btn{--ib:44px;width:44px;height:44px}
+.hero.v3 .icon-row .icon-btn svg{width:20px;height:20px}
+html body .hero.v3 .hero-go{margin-top:18px;gap:10px}
+html body .hero.v3 .hero-go .pill{min-height:38px;padding:7px 18px;font-size:.8rem}
+/* the record turns, the wave stays level: spinmark.py speed, 0.35 rev/s */
+.hero.v3 .rings{animation:none}
+.hero.v3 .mark .sheen{transform-box:view-box;transform-origin:120px 120px;animation:gmx-record 2.857s linear infinite;will-change:transform}
+@keyframes gmx-record{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.hero.v3 .mark .sheen{animation:none;transform:rotate(-40deg)}}
+@media (max-width:640px){
+html body:has(>header.hero)>header.hero.v3{padding:76px 16px 34px}
+.hero.v3 .hero-id{gap:10px}
+.hero.v3 .mark{width:64px;height:64px}
+html body .hero.v3 .wordmark{font-size:clamp(24px,calc((100vw - 32px - 74px) / 9.2),50px)}
+html body .hero.v3 .tagline{font-size:10.5px;letter-spacing:0;margin-top:6px}
+html body .hero.v3 .icon-row{margin-top:20px;gap:8px}
+html body .hero.v3 .hero-go .pill{min-height:44px;padding:9px 18px}
+}
+/* the set loop */
+.hero > .hero-media{position:absolute;inset:0;z-index:0;pointer-events:none;background:#0B0B0D center/cover no-repeat;opacity:0;transition:opacity .6s ease}
+.hero.poster-on > .hero-media{opacity:1}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.hero-media .hero-cv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.hero.poster-on .hero-media .hero-cv,.hero.vid-on .hero-media .hero-cv,.hero.vid-raw .hero-media video{opacity:1}
+/* the video element itself stays a 2 px dot (the canvas shows its frames), so it is never the largest paint */
+.hero-media video:not(.raw){inset:auto;left:0;top:0;width:2px;height:2px}
+.hero.vid-raw .hero-media video{inset:0;width:100%;height:100%}
+.hero-media .hero-tint{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(11,11,13,var(--hero-tint,.5)) 0%,rgba(11,11,13,var(--hero-tint,.5)) 66%,#0B0B0D 100%)}
+.hero.poster-on .hero-fx,.hero.vid-on .hero-fx{visibility:hidden}
+.hero.v3.poster-on .hero-id::before{content:"";position:absolute;inset:-60px -110px;z-index:-1;background:radial-gradient(closest-side,rgba(11,11,13,.7) 0%,rgba(11,11,13,.62) 55%,rgba(11,11,13,0) 100%)}
+.hero.v3.poster-on .wordmark::before{content:"";position:absolute;inset:-.04em -.14em;z-index:-1;border-radius:.3em;background:rgba(11,11,13,.94);box-shadow:0 0 16px 10px rgba(11,11,13,.94)}
+.hero.v3.poster-on .tagline{text-shadow:0 1px 8px rgba(11,11,13,.95),0 0 3px rgba(11,11,13,.9)}
+.hero.v3.poster-on .icon-btn:not(:hover){background:#0B0B0D}
+html body .hero.v3.poster-on .pill:not(.solid){background:rgba(11,11,13,.9)}
+/* ===== font: the display family (Poppins) in place of the mono labels, the home page only.
+   every rule that names 'Space Mono' (page styles, gmx-nav.css, gmx-read.css, the injected tab bar) now gets Poppins 600;
+   bold mono gets Poppins 900. true code stays mono through 'GMX Code': the set times on the tracklist cards ===== */
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-600-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/poppins-600-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-900-latin.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Space Mono';font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/poppins-900-latin-ext.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'GMX Code';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/jetbrainsmono-600-latin.woff2) format('woff2')}
+html body .tlc .ct{font-family:'GMX Code',monospace;letter-spacing:0}
+/* the display face runs wider than the mono at the same tracking: pull the label tracking in, keep it slightly open */
+html body :is(.mono,.pill,.fine,.home .more,.more-strip .links a,#tonight .drops .d,#nextup .drops .d,#tonight a.more,#nextup a.more,#friday .upcoming .drops a,#friday .upcoming a.more,.newsl .s,.posts .d,.ids .n,.ids-stat,.gmx-hnav a,.gmx-tabs a,.gmx-skip,.gmx-chip,.gmx-quick-chip,.gmx-quick-rl,.gmx-quick-grp,.gmx-quick-count,.gmx-quick-all){letter-spacing:.03em !important}
+html body .mono{font-size:.8rem}
+html body .gmx-hnav a{font-size:.8rem}
+</style>
 <link rel="stylesheet" href="/gmx-read.css?v=10">
 </head>
 <body>
 
-<header class="hero">
+<header class="hero v3">
+<div class="hero-media" aria-hidden="true"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback></video><canvas class="hero-cv"></canvas><div class="hero-tint"></div></div>
+<script>
+(function () {
+  /* home hero: the set loop behind the logo. nothing here is in the first paint: the poster loads after the page
+     load, the video after load + idle. the poster and the frames are drawn into a canvas, which is never a largest-paint candidate */
+  var base = 'https://media.groovesmaxxing.com/hero';
+  var hero = document.querySelector('header.hero'), box = hero && hero.querySelector('.hero-media');
+  if (!box) return;
+  var vid = box.querySelector('video'), cv = box.querySelector('canvas');
+  var g = cv && cv.getContext ? cv.getContext('2d', { alpha: false }) : null;
+  var shape = matchMedia('(max-width: 767px)').matches ? 'tall' : 'wide';
+  var c = navigator.connection, still = matchMedia('(prefers-reduced-motion: reduce)').matches || (c && c.saveData);
+  var inView = true, started = false, drawing = false;
+  function poster() {
+    var img = new Image();
+    img.decoding = 'async';
+    if ('fetchPriority' in img) img.fetchPriority = 'low';
+    img.addEventListener('load', function () {
+      if (g) { if (!drawing) { cv.width = img.naturalWidth; cv.height = img.naturalHeight; g.drawImage(img, 0, 0); } }
+      else box.style.backgroundImage = 'url("' + img.src + '")';
+      hero.classList.add('poster-on');
+    });
+    img.src = base + '/hero-v3-' + shape + '.webp';
+  }
+  function sync() {
+    if (!started) return;
+    if (inView && !document.hidden) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+    else vid.pause();
+  }
+  function paint() {
+    if (cv.width !== vid.videoWidth || cv.height !== vid.videoHeight) { cv.width = vid.videoWidth; cv.height = vid.videoHeight; }
+    g.drawImage(vid, 0, 0, cv.width, cv.height);
+    hero.classList.add('vid-on');
+  }
+  function frame() { paint(); vid.requestVideoFrameCallback(frame); }
+  function tick() { if (!vid.paused) paint(); requestAnimationFrame(tick); }
+  function start() {
+    started = true;
+    vid.muted = true;
+    vid.addEventListener('playing', function () {
+      if (drawing) return;
+      drawing = true;
+      if (!g) { hero.classList.add('vid-on', 'vid-raw'); return; }
+      if (vid.requestVideoFrameCallback) vid.requestVideoFrameCallback(frame); else requestAnimationFrame(tick);
+    });
+    vid.src = base + '/hero-v3-' + shape + '.mp4';
+    sync();
+  }
+  function loaded() {
+    poster();
+    if (still) return;
+    if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[es.length - 1].isIntersecting; sync(); }).observe(hero);
+    document.addEventListener('visibilitychange', sync);
+    if ('requestIdleCallback' in window) requestIdleCallback(start, { timeout: 2500 }); else setTimeout(start, 400);
+  }
+  if (document.readyState === 'complete') loaded(); else addEventListener('load', loaded, { once: true });
+})();
+</script>
+<div class="hero-id">
 <svg class="mark" viewBox="0 0 240 240" role="img" aria-label="groovesmaxxing logo: a white waveform over red vinyl grooves">
-<defs><filter id="gmx-mk-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter><mask id="gmx-mk-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><rect width="240" height="240" fill="#fff"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#000" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#gmx-mk-cut)"><g class="rings" fill="none"><circle cx="120" cy="120" r="107.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="79.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="51.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="5"/></g></g><circle cx="120" cy="120" r="18" fill="#0B0B0D"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#gmx-mk-glow)"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#0B0B0D" stroke-opacity=".8" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<defs><filter id="gmx-mk-sheen" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="7"/></filter><mask id="gmx-mk-grooves" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><g fill="none" stroke="#fff" stroke-width="5"><circle cx="120" cy="120" r="104"/><circle cx="120" cy="120" r="76"/><circle cx="120" cy="120" r="48"/></g></mask><filter id="gmx-mk-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter><mask id="gmx-mk-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><rect width="240" height="240" fill="#fff"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#000" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#gmx-mk-cut)"><g class="rings" fill="none"><circle cx="120" cy="120" r="107.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="79.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="51.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="5"/></g><g mask="url(#gmx-mk-grooves)"><g class="sheen" filter="url(#gmx-mk-sheen)"><path d="M120 120L236.0 120.0A116 116 0 0 1 224.3 170.9Z" fill="#fff" fill-opacity=".72"/><path d="M120 120L4.0 120.0A116 116 0 0 1 15.7 69.1Z" fill="#fff" fill-opacity=".42"/></g></g></g><circle cx="120" cy="120" r="18" fill="#0B0B0D"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#gmx-mk-glow)"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#0B0B0D" stroke-opacity=".8" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="hero-words">
 <h1 class="wordmark"><span class="gv">grooves</span><span class="max">MAXXING</span></h1>
 <p class="tagline">your friend with permanent aux privileges 📈</p>
-<div class="hero-go">
-<a class="pill solid" href="/scan"><span class="e" aria-hidden="true">🎧</span>what's that track?</a>
-<a class="pill" href="/search" data-gmx-quick><span class="e" aria-hidden="true">🔎</span>find a tracklist</a>
+</div>
 </div>
 <nav class="icon-row" aria-label="follow groovesmaxxing">
 <a class="icon-btn" href="https://www.instagram.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="instagram" title="instagram">
@@ -367,6 +482,10 @@ grid-template-areas:"tl tl" "ids news" "posts posts" "letter letter" "friday fri
 <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fillme" d="M17.72 3h3.31l-7.23 8.26L22.3 21h-6.63l-5.2-6.8L4.52 21H1.2l7.73-8.84L1.7 3h6.8l4.7 6.21zm-1.16 16.03h1.83L7.6 4.88H5.63z"/></svg>
 </a>
 </nav>
+<div class="hero-go">
+<a class="pill solid" href="/scan"><span class="e" aria-hidden="true">🎧</span>what's that track?</a>
+<a class="pill" href="/search" data-gmx-quick><span class="e" aria-hidden="true">🔎</span>find a tracklist</a>
+</div>
 </header>
 
 <main class="home">
@@ -872,7 +991,7 @@ void main(){
   const cap = small ? 30 : 60;
   function draw(t){
     const b = RM ? 0.3 : beatAt(t);
-    if (prog2 && geo) {
+    if (prog2 && geo && !hero.classList.contains('poster-on')) {
       P[0] += (PT[0] - P[0]) * 0.04; P[1] += (PT[1] - P[1]) * 0.04;
       if (!PT[0]) { P = [W * (0.5 + 0.45 * Math.cos(t * 0.07)), H * (0.5 + 0.4 * Math.sin(t * 0.05))]; }
       gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
