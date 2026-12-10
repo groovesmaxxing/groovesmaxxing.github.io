@@ -17,7 +17,7 @@ import datetime, glob, json, os, re
 slugs = sorted(os.path.splitext(os.path.basename(f))[0] for f in glob.glob("artists/*.html")
                if 'http-equiv="refresh"' not in open(f, encoding="utf-8").read())
 count = len(slugs)
-SPOTS = [("index.html", r"(?<!\d)(\d{3,4})( artists\b)")]
+SPOTS = [("index.html", r"(?<!\d)(\d{3,4})( artists\b)"), ("about.html", r"(?<!\d)(\d{3,4})( artists\b)")]
 changed = 0
 for path, pat in SPOTS:
     s = open(path, encoding="utf-8").read()
@@ -30,17 +30,13 @@ for path, pat in SPOTS:
     else:
         print("%s: %d spot(s) already say %d" % (path, n, count))
 
-# the label wall: the children of the four .wall divs between id="labels" and the wall note on index.html
-home = open("index.html", encoding="utf-8").read()
-a, b = home.find('id="labels"'), home.find('class="wall-note"')
-walls = re.findall(r'<div class="wall\b[^"]*"[^>]*>(.*?)</div>', home[a:b], re.S) if 0 <= a < b else []
-labels = sum(len(re.findall(r"<(?:a|span)\b", w)) for w in walls)
-LABEL_SPOTS = [("index.html", r"(the skip test\. )(\d+)( of them, ranked by)"),
-               ("labels.html", r"(the wall on the home page names )(\d+)( labels\.)"),
-               ("labels.html", r"(which is the full list, )(\d+)( names in four groups\.)"),
-               ("artists.html", r'(the )(\d+)( labels have <a href="/labels">their own index</a>\.)')]
+# the label count (home v2, 2026-12-09): the label wall left the home page, so the count is the label profiles,
+# labels/*.html that are not redirects, and the one sentence left that states it (artists.html) is kept in step
+labels = sum(1 for f in glob.glob("labels/*.html") if 'http-equiv="refresh"' not in open(f, encoding="utf-8").read())
+walls = [None] * 4   # kept so the guard below reads the same
+LABEL_SPOTS = [("artists.html", r'(the )(\d+)( labels have <a href="/labels">their own index</a>\.)')]
 if len(walls) != 4 or not labels:
-    print("label wall: found %d wall(s) and %d name(s) on index.html, left every label count alone" % (len(walls), labels))
+    print("labels: no label profiles found, left every label count alone")
 else:
     for path in sorted({p for p, _ in LABEL_SPOTS}):
         s = open(path, encoding="utf-8").read()

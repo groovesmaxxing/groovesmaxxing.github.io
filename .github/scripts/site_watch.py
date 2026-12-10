@@ -26,7 +26,9 @@ SIX_HOURS = 6 * 3600
 OUT = os.environ.get("SITEWATCH_OUT", "status-out")
 PROBES = [
     # path, must_contain (all), must_parse_json
-    ("/", ["lane-nonspoty", "contratbandgrooves", "groovesMAXXING"], False),
+    ("/", ["groovesMAXXING"], False),
+    ("/about", ["lane-nonspoty", "groovesMAXXING"], False),        # the lanes moved here from the home page (home v2)
+    ("/playlists", ["contratbandgrooves"], False),                  # the playlist embeds, same move
     ("/scan", ["/gmx-scan.js?v=", 'id="tap"'], False),   # the config fetch moved into gmx-scan.js on 2026-10-28
     ("/gmx-config.json", ["api_base"], True),
     ("/sets", ["set-facade"], False),

@@ -4,7 +4,8 @@ push and pull request, so a broken tag cannot go live. stdlib only. read only.
 
 FAIL blocks the push. WARN prints and passes. the checks:
   tags       every page parses with balanced tags (void tags and the ones browsers close themselves excepted)
-  protected  index.html keeps the two load-bearing legacy strings
+  protected  the two load-bearing legacy strings: lane-nonspoty on about.html, contratbandgrooves on playlists.html
+             (both moved off index.html with their sections, home v2 2026-12-09)
   links      every local href and src points at a file that exists (the site has no server side)
   anchors    every same-page #anchor has its id; cross-page anchors warn when the id is not in the file
   embeds     every iframe is lazy loaded and titled
@@ -217,9 +218,10 @@ def check_page(f, text):
                 fail(f, "sameAs is not a profile: %s" % u)
     if not redirect and "<style" in text and "@media" not in text and "gmx-" not in text:
         warn(f, "inline style but no @media block, measure it at 390px")
-    if f == "index.html":
+    if f == "about.html":
         if text.count("lane-nonspoty") < 3:
             fail(f, "protected string lane-nonspoty appears %d times, 3 expected" % text.count("lane-nonspoty"))
+    if f == "playlists.html":
         if "contratbandgrooves" not in text:
             fail(f, "protected string contratbandgrooves is missing")
     return redirect
