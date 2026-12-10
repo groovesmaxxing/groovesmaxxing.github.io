@@ -145,6 +145,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://groovesmaxxing.com/news</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://groovesmaxxing.com/sets</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
