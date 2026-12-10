@@ -421,7 +421,7 @@ function getG(f){
   if(!gcss[f])gcss[f]=fetch(gurl(F)).then(function(r){if(!r.ok)throw new Error(r.status);return r.text()}).catch(function(e){delete gcss[f];throw e});
   return gcss[f];
 }
-function getFontsCss(){if(!fontsText)fontsText=fetch('/gmx-fonts.css?v=2').then(function(r){return r.text()});return fontsText}
+function getFontsCss(){if(!fontsText)fontsText=fetch('/gmx-fonts.css?v=3').then(function(r){return r.text()});return fontsText}
 var FACE_RE=/@font-face\s*\{[^}]*\}/g;
 function faces(text,fam){return (text.match(FACE_RE)||[]).filter(function(b){return new RegExp("font-family:\\s*['\"]"+fam+"['\"]").test(b)})}
 function rename(blocks,to){return blocks.map(function(b){return b.replace(/font-family:\s*['"][^'"]+['"]/,"font-family: '"+to+"'")}).join('\n')}

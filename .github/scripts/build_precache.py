@@ -24,7 +24,7 @@ urls += ['/gmx-artist.js?v=3', '/gmx-artist.css?v=5']   # the artist profile tab
 urls += ['/moods', '/moods-index.json', '/gmx-moods.js?v=6']   # the mood picker (2026-11-04), its catalog is written on the laptop by moodindex.py
 urls += ['/' + f.replace(os.sep, '/') for f in sorted(glob.glob('media/covers/moods/*.jpg'))]   # the mood cards' art
 # the font css only: the 5 latin files the site draws are in the sw.js SHELL, other subsets are saved when a page first uses one
-urls += ['/gmx-fonts.css?v=2']
+urls += ['/gmx-fonts.css?v=3']
 # what the precached pages load that was missing (web review 2026-11-09): the events radar's tour list, the
 # october overlay on the home page, the spanish words for a visitor who picked es
 urls += ['/radar-events.json', '/gmx-spooky.js?v=6', '/gmx-lang-es.js?v=24']
