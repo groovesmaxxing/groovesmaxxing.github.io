@@ -52,6 +52,14 @@ player_errors = []
 # the posts archive (posts/<slug>/, 2026-12-09): its video slides stream from our own object storage. only the pages
 # under posts/ get this host, every other page keeps media-src as it was
 POSTS_MEDIA = ['https://media.groovesmaxxing.com']
+# the lab pages (lab/, 2026-12-10): noindex tools for the owner that nothing links to. lab/sandbox.html puts the home and
+# scan pages into a srcdoc frame, and a srcdoc document runs under its parent's policy, so a lab page's policy also
+# allows the inline scripts of LAB_PREVIEW (by their sha256 hashes, read from those files on every run), the scan
+# page's hosts, and google fonts for the sandbox's font picker (the css is fetched, the font files load from gstatic).
+# only paths under lab/ get these; every other page keeps the policy it had.
+LAB_PREVIEW = ['index.html', 'scan.html']
+LAB_STYLE = ['https://fonts.googleapis.com']
+LAB_FONT = ['https://fonts.gstatic.com']
 
 SCRIPT_RE = re.compile(r'<script\b([^>]*)>(.*?)</script>', re.S | re.I)
 HANDLER_RE = re.compile(r'\son[a-z]+\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
@@ -99,6 +107,26 @@ def player_ok(path, markup):
     return ok
 
 
+def lab_hashes():
+    """the inline script hashes of the pages a lab page previews, read after the same font and thumbnail rewrites
+    harden() applies, so they match what the site serves"""
+    out = set()
+    for p in LAB_PREVIEW:
+        try:
+            t = thumbs(fonts(open(p, encoding='utf-8').read()))
+        except OSError:
+            continue
+        for m in SCRIPT_RE.finditer(t):
+            attrs, body = m.group(1), m.group(2)
+            if re.search(r'\bsrc\s*=', attrs, re.I):
+                continue
+            ty = re.search(r'\btype\s*=\s*["\']?([^"\'\s>]+)', attrs, re.I)
+            if ty and ty.group(1).lower() not in ('text/javascript', 'application/javascript', 'module'):
+                continue
+            out.add(sha(body))
+    return out
+
+
 def policy(path, s):
     inline, markup = set(), []
     pos = 0
@@ -119,7 +147,10 @@ def policy(path, s):
         handlers.add(sha(html.unescape(m.group(1) if m.group(1) is not None else m.group(2))))
 
     scan = path == 'scan.html'
-    scripts = ["'self'"] + SCRIPT_HOSTS + (SCAN_SCRIPT if scan else [])
+    lab = path.replace(chr(92), '/').startswith('lab/')
+    if lab:
+        inline |= lab_hashes()
+    scripts = ["'self'"] + SCRIPT_HOSTS + (SCAN_SCRIPT if scan or lab else [])
     if inline or handlers:
         # 'unsafe-inline' is read only by browsers too old to understand hashes; every other browser
         # ignores it the moment a hash is present and allows exactly the scripts listed
@@ -130,7 +161,7 @@ def policy(path, s):
         # one (the no inline handlers rule), so this only fires on a page that slipped past it
         print('WARN %s: inline handler allowed by hash' % path)
         scripts += ["'unsafe-hashes'"] + sorted(handlers)
-    connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan else [])
+    connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan or lab else []) + (LAB_STYLE if lab else [])
     media = ["'self'"] + (PLAYER_MEDIA if player_ok(path, ''.join(markup)) else [])
     if path.replace(chr(92), '/').startswith('posts/'):
         media += POSTS_MEDIA
@@ -139,8 +170,8 @@ def policy(path, s):
         "base-uri 'self'",
         "object-src 'none'",
         'script-src ' + ' '.join(scripts),
-        "style-src 'self' 'unsafe-inline'",
-        "font-src 'self'",
+        ' '.join(["style-src 'self' 'unsafe-inline'"] + (LAB_STYLE if lab else [])),
+        ' '.join(["font-src 'self'"] + (LAB_FONT if lab else [])),
         "img-src 'self' data: blob: https:",
         'media-src ' + ' '.join(media),   # 2026-12-07, substack set player: 'self' alone unless the page carries a marked player (PLAYER_MEDIA)
         'connect-src ' + ' '.join(connect),

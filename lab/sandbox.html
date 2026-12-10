@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://api.deezer.com 'unsafe-inline' 'sha256-15OY7efIyEBDepQIM3ivt+LWQ7sIUb3qC5lss2koYJI=' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://open.spotify.com https://itunes.apple.com https://fonts.googleapis.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B0B0D">
+<title>lab sandbox, groovesMAXXING</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/gmx-fonts.css?v=2">
+<link rel="stylesheet" href="/lab/sandbox.css?v=1">
+</head>
+<body>
+<div class="sbx" id="sbx">
+
+<aside class="panel" id="panel" aria-label="sandbox controls">
+<div class="bar">
+<button class="grip" id="grip" type="button" aria-expanded="true" aria-controls="pbody"><span class="gl" aria-hidden="true"></span><span class="gt">sandbox</span><span class="gs" id="gstate">hide controls</span></button>
+<div class="seg" role="group" aria-label="page">
+<button type="button" data-page="home">home</button>
+<button type="button" data-page="scan">scan</button>
+</div>
+<div class="seg" role="group" aria-label="screen size">
+<button type="button" data-vp="phone">phone</button>
+<button type="button" data-vp="tablet">tablet</button>
+<button type="button" data-vp="desktop">desktop</button>
+</div>
+</div>
+
+<div class="pbody" id="pbody">
+
+<p class="intro">the real page, live. move blocks, try fonts and colours, then hit <b>copy my settings</b> and paste them back. nothing here touches the site.</p>
+
+<section class="grp" id="g-sections">
+<h2>sections</h2>
+<p class="hint" id="sec-hint">drag the handle, or use the arrows. hide takes a block out of the preview.</p>
+<div id="lists"></div>
+</section>
+
+<section class="grp" id="g-hero" data-only="home">
+<h2>hero</h2>
+<p class="hint">the order of the items in the top block.</p>
+<div id="herolists"></div>
+<div class="row tog">
+<label class="sw"><input type="checkbox" id="c-stripes"><span>wordmark stripes</span></label>
+<label class="sw"><input type="checkbox" id="c-halftone"><span>hero halftone art</span></label>
+</div>
+<label class="sl"><span>wordmark size <output id="o-wm">x1.00</output></span><input type="range" id="c-wm" min="0.6" max="1.6" step="0.02"></label>
+</section>
+
+<section class="grp" id="g-type">
+<h2>type</h2>
+<label class="dd"><span>heading font</span><select id="c-hfont"></select></label>
+<label class="sw" data-only="home"><input type="checkbox" id="c-wmfollow"><span>wordmark takes the heading font</span></label>
+<label class="dd"><span>body font</span><select id="c-bfont"></select></label>
+<label class="dd"><span>label font (the small mono lines)</span><select id="c-mfont"></select></label>
+<label class="sl"><span>heading size <output id="o-hs">x1.00</output></span><input type="range" id="c-hs" min="0.7" max="1.5" step="0.02"></label>
+<label class="sl"><span>body size <output id="o-bs">x1.00</output></span><input type="range" id="c-bs" min="0.8" max="1.3" step="0.02"></label>
+<p class="hint" id="fontmsg" role="status"></p>
+</section>
+
+<section class="grp" id="g-colour">
+<h2>accent colour</h2>
+<div class="sws" id="swatches" role="group" aria-label="accent presets"></div>
+<label class="pick"><span>any colour</span><input type="color" id="c-accent"></label>
+</section>
+
+<section class="grp" id="g-layout">
+<h2>layout</h2>
+<div class="seg wide" role="group" aria-label="section spacing" id="c-spacing">
+<button type="button" data-sp="compact">compact</button>
+<button type="button" data-sp="normal">normal</button>
+<button type="button" data-sp="roomy">roomy</button>
+</div>
+<label class="sl"><span>card corners <output id="o-rad">current</output></span><input type="range" id="c-rad" min="0" max="32" step="1"></label>
+<button type="button" class="mini" id="c-radreset">corners back to current</button>
+</section>
+
+<section class="grp" id="g-notes">
+<h2>preview notes</h2>
+<ul class="notes" id="notes"><li>loading the page</li></ul>
+</section>
+
+<section class="grp" id="g-out" hidden>
+<h2>your settings</h2>
+<p class="hint" id="copymsg" role="status"></p>
+<textarea id="out" rows="12" readonly aria-label="your settings, ready to copy"></textarea>
+</section>
+
+</div>
+
+<div class="acts">
+<button type="button" id="b-undo">undo</button>
+<button type="button" id="b-reset">reset</button>
+<button type="button" class="go" id="b-copy">copy my settings</button>
+</div>
+</aside>
+
+<main class="stage" id="stage">
+<div class="frame" id="frame"><iframe id="pv" title="preview of the page" loading="lazy"></iframe></div>
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+</main>
+
+</div>
+<script src="/lab/sandbox.js?v=1" defer></script>
+</body>
+</html>
