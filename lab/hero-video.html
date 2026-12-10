@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com 'unsafe-inline' 'sha256-15OY7efIyEBDepQIM3ivt+LWQ7sIUb3qC5lss2koYJI=' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-ctAbYeje8CewpAuGKxml1FZqJo5NxmjTQhh0fEaqEXM=' 'sha256-fCh8QJBLqoN9mcBrnd7kaJ9brfnT366b1vt2Qdsc9yg=' 'sha256-lGSYhBXKQZdNYQiqyDSlMa8K08bj6YFbhKuQPm3j3i8='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self' https://media.groovesmaxxing.com; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0D">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="groovesMAXX">
+<title>groovesMAXXING · house, techno &amp; indie dance, curated</title>
+<meta name="description" content="house, techno & indie dance curated by your friend with permanent aux privileges. new releases, live sets, hidden gems, 786 artists deep.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="groovesMAXXING · house, techno &amp; indie dance, curated">
+<meta property="og:description" content="house, techno & indie dance curated by your friend with permanent aux privileges. new releases, live sets, hidden gems, 786 artists deep.">
+<meta property="og:image" content="https://groovesmaxxing.com/og-image.png">
+<meta property="og:url" content="https://groovesmaxxing.com/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/poppins-400-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrainsmono-600-latin.woff2" crossorigin>
+<link rel="stylesheet" href="/gmx-fonts.css?v=2">
+<style>
+:root{
+--night:#0B0B0D; --racing:#FF1C02; --deep:#CC1400; --day:#F2F2EF; --steel:#8A8A93; --paper:#F7F2EA;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--night);color:var(--day);font-family:'Poppins',sans-serif;line-height:1.65}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--racing);outline-offset:3px}
+.mono{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.14em;text-transform:lowercase}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h2{font-weight:900;font-size:clamp(1.9rem,4.5vw,2.8rem);line-height:1.1;margin-bottom:14px}
+.eyebrow{color:var(--racing);display:block;margin-bottom:14px}
+
+/* hero */
+.hero{min-height:92vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;padding:60px 24px}
+.mark{width:min(46vw,240px);height:auto;margin-bottom:34px}
+.rings{transform-origin:50% 50%;animation:spin 24s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion: reduce){.rings{animation:none}}
+.wordmark{font-weight:900;font-size:clamp(2.6rem,8vw,5.4rem);line-height:1;letter-spacing:-.02em}
+.wordmark .max{color:var(--racing)}
+.tagline{font-family:'Space Mono',monospace;color:var(--steel);margin-top:18px;font-size:clamp(.85rem,2.4vw,1.05rem)}
+.pill{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.1em;text-decoration:none;border:2px solid var(--racing);padding:12px 22px;border-radius:999px;transition:background .2s,color .2s}
+.pill:hover{background:var(--racing);color:var(--night)}
+.pill.solid{background:var(--racing);color:var(--night)}
+.pill.solid:hover{background:var(--deep);border-color:var(--deep);color:var(--day)}
+.icon-row{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:40px}
+.icon-btn{width:54px;height:54px;border:2px solid var(--racing);border-radius:50%;display:flex;align-items:center;justify-content:center;transition:background .2s}
+.icon-btn svg{width:24px;height:24px;stroke:var(--day);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .2s}
+.icon-btn:hover{background:var(--racing)}
+.icon-btn:hover svg{stroke:var(--night)}
+.icon-btn .fillme{fill:var(--day);stroke:none;transition:fill .2s}
+.icon-btn:hover .fillme{fill:var(--night)}
+@media (max-width:640px){section{padding:64px 0}.hero{min-height:86vh}}
+
+/* deal */
+.manifesto{font-size:clamp(1.15rem,2.6vw,1.5rem);font-weight:600;max-width:760px}
+.manifesto em{font-style:normal;color:var(--racing)}
+
+
+
+
+#tonight{padding-top:0}
+#tonight .drops,#nextup .drops{list-style:none;padding:0;margin:14px 0 0;max-width:760px}
+#tonight .drops li,#nextup .drops li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 0;border-top:1px solid #26262b;font-size:.95rem}
+#tonight .drops li:last-child,#nextup .drops li:last-child{border-bottom:1px solid #26262b}
+#tonight .drops .d,#nextup .drops .d{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;color:var(--racing);flex:0 0 96px}
+#tonight .drops .t,#nextup .drops .t{flex:1 1 220px}
+#tonight .drops .t b,#nextup .drops .t b{font-weight:600}
+#tonight .drops .w,#nextup .drops .w{color:var(--steel);font-size:.88rem}
+#tonight .drops a.go,#nextup .drops a.go{color:var(--racing);text-decoration:none;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;white-space:nowrap}
+#tonight a.more,#nextup a.more{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-decoration:none;border-bottom:2px solid var(--racing);padding-bottom:2px;display:inline-block}
+/* next up (ui build 3): the same rows as the denver band, filled from upcoming.json and the crate on this phone */
+#nextup{padding-top:0}
+
+
+
+/* footer */
+footer{padding:70px 0 50px;text-align:center}
+.fine{color:var(--steel);font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.08em}
+#letter form{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;max-width:520px}
+#letter label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#letter input[type=email]{flex:1;min-width:220px;background:#151518;border:1px solid #2c2c31;border-radius:999px;padding:12px 18px;color:var(--day);font-family:'Space Mono',monospace;font-size:.85rem}
+#letter input[type=email]:focus{outline:none;border-color:var(--racing)}
+#letter button[type=submit]{background:var(--racing);color:#fff;border:0;border-radius:999px;padding:12px 26px;font-family:'Poppins',sans-serif;font-weight:600;font-size:.9rem;cursor:pointer;transition:background .18s}
+#letter button[type=submit]:hover{background:var(--deep)}
+#letter .fine-print{font-size:.78rem;margin-top:14px}#letter .fine-print a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--racing);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ===== gmx motion layer ===== */
+.hero .hero-fx{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:0;transition:opacity 1.2s ease}
+.hero .hero-fx.on{opacity:1}
+.hero > :not(.hero-fx){position:relative;z-index:1}
+/* style b5 with logo 10a2 (2026-10-31): fine strands inside the wordmark, white rimmed red and red rimmed white, each word
+   glowing its own colour; the hero circles and pills ring white with a red rim, the logo's edge carried into the page */
+.hero .wordmark{white-space:nowrap}
+.hero .wordmark .gv,.hero .wordmark .max{display:inline-block;color:transparent;-webkit-background-clip:text;background-clip:text}
+.hero .wordmark .gv{background-image:repeating-linear-gradient(to bottom,transparent 0 .04em,rgba(11,11,13,.92) .04em .055em),linear-gradient(#FFFFFF,#FFFFFF);filter:drop-shadow(.016em 0 0 #FF1C02) drop-shadow(-.016em 0 0 #FF1C02) drop-shadow(0 .016em 0 #FF1C02) drop-shadow(0 -.016em 0 #FF1C02) drop-shadow(0 0 .06em rgba(255,255,255,.5))}
+.hero .wordmark .max{background-image:repeating-linear-gradient(to bottom,transparent 0 .04em,rgba(11,11,13,.92) .04em .055em),linear-gradient(#FF1C02,#FF1C02);filter:drop-shadow(.016em 0 0 #FFFFFF) drop-shadow(-.016em 0 0 #FFFFFF) drop-shadow(0 .016em 0 #FFFFFF) drop-shadow(0 -.016em 0 #FFFFFF) drop-shadow(0 0 .06em rgba(255,28,2,.6))}
+.hero .icon-btn,.hero .pill:not(.solid){border-color:#FFFFFF;box-shadow:0 0 0 2px #FF1C02}
+.hero .pill.solid{box-shadow:0 0 0 2px #FFFFFF}
+.hero .pill:not(.solid){background:rgba(11,11,13,.82)}
+.hero .icon-btn{background:rgba(11,11,13,.85)}
+.hero .icon-btn:hover{background:var(--racing)}
+/* social circles in their own colours (his pick S1): the glyph takes the brand colour, the circle fills with it on hover */
+.hero .icon-btn[aria-label^="spotify"]{--b:#1DB954}.hero .icon-btn[aria-label="instagram"]{--b:#E1306C}.hero .icon-btn[aria-label="soundcloud"]{--b:#FF5500}.hero .icon-btn[aria-label="bandcamp"]{--b:#1DA0C3}.hero .icon-btn[aria-label="youtube"]{--b:#FF0000}.hero .icon-btn[aria-label="tiktok"]{--b:#25F4EE}.hero .icon-btn[aria-label="x"]{--b:#FFFFFF}
+.hero .icon-btn[aria-label] svg{stroke:var(--b,var(--day))}.hero .icon-btn[aria-label] .fillme{fill:var(--b,var(--day))}
+.hero .icon-btn[aria-label="tiktok"] svg{filter:drop-shadow(1.2px 1.2px 0 #FE2C55)}
+.hero .icon-btn[aria-label]:hover{background:var(--b,var(--racing))}.hero .icon-btn[aria-label]:hover svg{stroke:var(--night);filter:none}.hero .icon-btn[aria-label]:hover .fillme{fill:var(--night)}
+#gmx-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:1000;background:var(--racing);transform-origin:0 50%;transform:scaleX(0);box-shadow:0 0 12px rgba(255,28,2,.7);pointer-events:none}
+
+/* scroll reveal, only when the script is running */
+.gmx-motion .rv{opacity:0;transform:translateY(30px);transition:opacity .75s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*70ms)}
+.gmx-motion .rv.in{opacity:1;transform:none}
+.gmx-motion .rv.in.tilt{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(var(--ty,0px));transition:transform .25s ease-out,opacity .75s ease}
+
+/* zigzag underline that draws itself under every section heading */
+section h2{position:relative}
+.gmx-motion section h2::after{content:"";display:block;height:24px;margin-top:10px;width:0;
+background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 5 240 60'%3E%3Cpolyline points='6,35.0 30,35.0 48,67.4 68,8.0 88,56.6 108,18.8 120,40.4 132,18.8 152,56.6 172,8.0 192,67.4 210,35.0 234,35.0' fill='none' stroke='%23FF1C02' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,62.0 68,12.5 88,53.0 108,21.5 120,39.5 132,21.5 152,53.0 172,12.5 192,62.0 210,35.0 234,35.0' fill='none' stroke='%23FF5E4B' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,56.6 68,17.0 88,49.4 108,24.2 120,38.6 132,24.2 152,49.4 172,17.0 192,56.6 210,35.0 234,35.0' fill='none' stroke='%23FF7969' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,51.2 68,21.5 88,45.8 108,26.9 120,37.7 132,26.9 152,45.8 172,21.5 192,51.2 210,35.0 234,35.0' fill='none' stroke='%23FF8E80' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,45.8 68,26.0 88,42.2 108,29.6 120,36.8 132,29.6 152,42.2 172,26.0 192,45.8 210,35.0 234,35.0' fill='none' stroke='%23FF9F94' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,40.4 68,30.5 88,38.6 108,32.3 120,35.9 132,32.3 152,38.6 172,30.5 192,40.4 210,35.0 234,35.0' fill='none' stroke='%23FFAFA5' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,35.0 68,35.0 88,35.0 108,35.0 120,35.0 132,35.0 152,35.0 172,35.0 192,35.0 210,35.0 234,35.0' fill='none' stroke='%23FFBDB5' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,29.6 68,39.5 88,31.4 108,37.7 120,34.1 132,37.7 152,31.4 172,39.5 192,29.6 210,35.0 234,35.0' fill='none' stroke='%23FFC9C3' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,24.2 68,44.0 88,27.8 108,40.4 120,33.2 132,40.4 152,27.8 172,44.0 192,24.2 210,35.0 234,35.0' fill='none' stroke='%23FFD5D1' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,18.8 68,48.5 88,24.2 108,43.1 120,32.3 132,43.1 152,24.2 172,48.5 192,18.8 210,35.0 234,35.0' fill='none' stroke='%23FFE1DD' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,13.4 68,53.0 88,20.6 108,45.8 120,31.4 132,45.8 152,20.6 172,53.0 192,13.4 210,35.0 234,35.0' fill='none' stroke='%23FFEBE9' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,8.0 68,57.5 88,17.0 108,48.5 120,30.5 132,48.5 152,17.0 172,57.5 192,8.0 210,35.0 234,35.0' fill='none' stroke='%23FFF5F4' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpolyline points='6,35.0 30,35.0 48,2.6 68,62.0 88,13.4 108,51.2 120,29.6 132,51.2 152,13.4 172,62.0 192,2.6 210,35.0 234,35.0' fill='none' stroke='%23FFFFFF' stroke-width='4.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat left center/96px 24px;
+transition:width 1s cubic-bezier(.2,.7,.2,1) .25s}
+.gmx-motion section h2.in::after{width:96px}
+
+/* drifting halftone texture on every section */
+section{position:relative;isolation:isolate;overflow-x:clip}
+section::before{content:"";position:absolute;inset:-24px 0 0 -24px;z-index:-1;pointer-events:none;
+background-image:radial-gradient(circle,rgba(255,28,2,.16) 1.6px,transparent 2.2px);background-size:24px 24px;
+-webkit-mask-image:radial-gradient(ellipse 60% 55% at 85% 20%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 60% 55% at 85% 20%,#000 0%,transparent 70%);
+animation:gmx-drift 14s linear infinite;will-change:transform}
+section:nth-of-type(even)::before{-webkit-mask-image:radial-gradient(ellipse 60% 55% at 12% 80%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse 60% 55% at 12% 80%,#000 0%,transparent 70%);animation-direction:reverse}
+@keyframes gmx-drift{to{transform:translate(24px,24px)}}
+
+/* pills: a light sweep on hover */
+.pill{position:relative;overflow:hidden;transition:background .2s,color .2s,transform .2s}
+.pill::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);pointer-events:none}
+.pill:hover{transform:translateY(-2px)}
+.pill:hover::after{animation:gmx-sweep .7s ease}
+@keyframes gmx-sweep{to{left:130%}}
+
+/* icon buttons pop in, then bounce and ring on hover */
+.icon-btn{transition:background .2s,transform .2s cubic-bezier(.3,1.6,.5,1)}
+.icon-btn:hover{transform:translateY(-4px) scale(1.06);animation:gmx-ring 1s ease-out}
+@keyframes gmx-ring{from{box-shadow:0 0 0 0 rgba(255,28,2,.55)}to{box-shadow:0 0 0 16px rgba(255,28,2,0)}}
+.gmx-motion .hero .icon-btn{animation:gmx-pop .6s cubic-bezier(.3,1.6,.5,1) both;animation-delay:calc(.5s + var(--i,0)*60ms)}
+.gmx-motion .hero .icon-btn:hover{animation:gmx-ring 1s ease-out}
+@keyframes gmx-pop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+
+
+footer svg{animation:gmx-beat 6s ease-in-out infinite}
+@keyframes gmx-beat{50%{transform:scale(1.05)}}
+
+@media (prefers-reduced-motion: reduce){
+  #gmx-progress,section::before{display:none}
+  .gmx-motion .rv{opacity:1;transform:none;transition:none}
+  .gmx-motion section h2::after{width:96px;transition:none}
+  .pill:hover::after,.icon-btn:hover,.wall a.hot,footer svg,.lane:hover h3,.gmx-motion .hero .icon-btn{animation:none}
+}
+@media (hover:none){ .gmx-motion .rv.in.tilt{transform:none} }
+/* homepage motion: the profile-page corner (mark + halftone ripples) on every section, tap ripples */
+.gmx-cfx{position:absolute;left:0;top:0;width:100%;z-index:-1;pointer-events:none;opacity:0;transition:opacity .7s ease}
+.gmx-cfx.on{opacity:1}
+.gmx-cmark{position:absolute;z-index:-1;pointer-events:none;display:none;opacity:0;transition:opacity .7s ease;filter:drop-shadow(0 0 24px rgba(255,28,2,.35))}
+.gmx-cmark.on{opacity:1}
+.gmx-cmark svg{width:100%;height:100%;overflow:visible}
+.gmx-cmark .rg{transform-origin:50% 50%;animation:gmx-cspin 24s linear infinite}
+@keyframes gmx-cspin{to{transform:rotate(360deg)}}
+.gmx-corners section::before{display:none}
+.gmx-tap{position:absolute;left:0;top:0;z-index:-1;pointer-events:none}
+/* ===== home v2 (2026-12-09): tool first. compact hero, then tracklists, open ids, our posts, the newsletter, news, friday ===== */
+:root{--card:#141417;--line:#26262b}
+.hero{min-height:0;padding:40px 22px 34px}
+.hero .mark{width:min(34vw,150px);margin-bottom:16px;overflow:visible}
+.hero .wordmark{font-size:clamp(2.5rem,9.4vw,5.4rem)}
+.hero .tagline{margin-top:12px}
+.hero-go{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:24px}
+.hero-go .pill{display:inline-flex;align-items:center;justify-content:center;min-height:50px;font-size:.88rem;padding:13px 24px}
+.hero-go .pill .e{margin-right:8px;font-size:1.1em;line-height:1}
+.hero .icon-row{margin-top:22px;gap:10px}
+.hero .icon-row .icon-btn{--ib:48px;width:48px;height:48px}
+html body:has(>header.hero)>#nextup,html body:has(>header.hero)>#tonight{order:9}
+.home>section{padding:44px 0}
+.home h2{font-size:clamp(1.7rem,4vw,2.4rem)}
+.home .note{color:#c9c9c4;max-width:620px}
+.home .more{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-decoration:none;border-bottom:2px solid var(--racing);display:inline-flex;align-items:center;min-height:44px}
+.home .more:hover{color:var(--racing)}
+.home .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.home .acts .pill{display:inline-flex;align-items:center;min-height:46px}
+/* newest tracklists: the fresh.html rail. a swipe rail on a phone, three across from 700px */
+.rail{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:80%;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:24px;margin:16px -24px 0;padding:0 24px 8px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail li{scroll-snap-align:start;min-width:0}
+.tlc{display:block;height:100%;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);transition:border-color .2s,transform .2s}
+.tlc:hover{border-color:var(--racing);transform:translateY(-3px)}
+.tlc .ph{display:block;position:relative;aspect-ratio:2.4/1;background:#0b0b0d;overflow:hidden}
+.tlc .ph img{width:100%;height:100%;object-fit:cover;object-position:0 88%;transform:scale(1.45);transform-origin:0 85%;display:block}
+.tlc .meta{display:block;padding:12px 14px 14px;border-top:1px solid var(--line)}
+.tlc .ar{display:block;font-weight:800;font-size:1.02rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
+.tlc .ev{display:block;color:#c9c9c4;font-size:.86rem;margin:2px 0 0;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-height:1.3em}
+.tlc .ct{display:flex;justify-content:space-between;gap:8px;font-family:'Space Mono',monospace;font-size:.72rem;color:var(--steel);margin:6px 0 0;min-height:1.3em}
+.tlc .ct b{color:var(--racing);font-weight:400}
+.skel{display:none}.hjs .skel{display:block}
+.skel .ph,.skel .ar,.skel .ev,.skel .ct{background:linear-gradient(90deg,#141417 0%,#1d1d22 50%,#141417 100%);background-size:200% 100%;animation:hshim 1.4s linear infinite}
+.skel .ar,.skel .ev,.skel .ct{border-radius:4px;width:70%}.skel .ar{width:50%}.skel .ct{width:45%}
+@keyframes hshim{to{background-position:-200% 0}}
+.fallback{display:block;padding:18px;border:1px dashed #3a3a40;border-radius:14px;font-family:'Space Mono',monospace;font-size:.82rem;color:#cfcfc9;text-decoration:none}
+.hjs .fallback{display:none}.hjs .failed .fallback{display:block}.hjs .failed .skel{display:none}
+@media (min-width:700px){.rail{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-columns:auto;overflow:visible;margin:16px 0 0;padding:0}}
+/* open ids */
+.ids{list-style:none;margin:16px 0 0;border-top:1px solid var(--line)}
+.ids li{border-bottom:1px solid var(--line)}
+.ids a{display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:56px;padding:10px 0;text-decoration:none}
+.ids a:hover b{color:var(--racing)}
+.ids .w{min-width:0;display:flex;flex-direction:column}
+.ids b{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ids .wh{color:var(--steel);font-size:.85rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ids .n{flex:none;font-family:'Space Mono',monospace;font-size:.74rem;color:var(--racing);border:1px solid rgba(255,28,2,.45);border-radius:999px;padding:3px 10px}
+.ids-stat{font-family:'Space Mono',monospace;font-size:.78rem;color:var(--steel);margin-top:12px}
+.ids-stat b{color:var(--day);font-weight:700}
+/* our posts */
+.posts{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.posts a{display:block;text-decoration:none;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);height:100%;transition:border-color .2s,transform .2s}
+.posts a:hover{border-color:var(--racing);transform:translateY(-3px)}
+.posts .cv{display:block;aspect-ratio:4/5;background:#0f0f12;overflow:hidden}
+.posts .cv img{width:100%;height:100%;object-fit:cover;display:block}
+.posts .m{display:block;padding:10px 12px 12px}
+.posts .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-weight:700;font-size:.92rem;line-height:1.3}
+.posts .d{display:block;font-family:'Space Mono',monospace;font-size:.7rem;color:var(--steel);margin-top:6px}
+@media (min-width:700px){.posts{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* the newsletter, up top */
+#letter .note{margin-top:4px}
+/* in the news */
+.newsl{list-style:none;margin:16px 0 0;border-top:1px solid var(--line)}
+.newsl li{border-bottom:1px solid var(--line)}
+.newsl a{display:block;min-height:56px;padding:12px 0;text-decoration:none}
+.newsl a:hover b{color:var(--racing)}
+.newsl b{display:block;font-weight:700;line-height:1.35}
+.newsl .s{display:block;font-family:'Space Mono',monospace;font-size:.72rem;color:var(--steel);margin-top:4px;letter-spacing:.04em}
+/* friday, compact */
+#friday .fgf-cta .pill{display:inline-flex;align-items:center;min-height:46px}
+/* the more strip: every page the old home page used to carry */
+.more-strip{padding:34px 0 40px;border-top:1px solid var(--line)}
+.more-strip .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.more-strip .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #2c2c31;border-radius:999px;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;text-decoration:none;color:#cfcfc9;transition:border-color .15s,color .15s}
+.more-strip .links a:hover{border-color:var(--racing);color:var(--racing)}
+.more-strip::before{display:none}
+/* desktop: a real grid, same html */
+@media (min-width:1024px){
+.hero{padding:48px 24px 40px}
+.home{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;max-width:1140px;margin:0 auto;
+grid-template-areas:"tl tl" "ids news" "posts posts" "letter letter" "friday friday"}
+.home .wrap{max-width:none}
+.home>section{padding:52px 0}
+#tl{grid-area:tl}#ids{grid-area:ids}#news{grid-area:news}#posts{grid-area:posts}#letter{grid-area:letter}#friday{grid-area:friday}
+#letter .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:40px;align-items:start}
+#letter .wrap>.eyebrow,#letter .wrap>h2,#letter .wrap>.note{grid-column:1}
+#letter .wrap>form{grid-column:2;grid-row:1/span 3;margin-top:8px;max-width:none}
+#letter .wrap>.fine-print{grid-column:2}
+.more-strip .wrap{max-width:1140px}
+}
+@media (prefers-reduced-motion:reduce){.skel .ph,.skel .ar,.skel .ev,.skel .ct{animation:none}.tlc:hover,.posts a:hover{transform:none}}
+</style>
+<link rel="canonical" href="https://groovesmaxxing.com/">
+<link rel="alternate" type="application/rss+xml" title="fresh grooves friday" href="/feed.xml">
+<link rel="stylesheet" href="/gmx-player.css?v=3">
+  <!-- gmx-seo start -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://groovesmaxxing.com/#website",
+      "url": "https://groovesmaxxing.com/",
+      "name": "groovesmaxxing",
+      "alternateName": "groovesMAXXING",
+      "description": "house, techno and indie dance curated by your friend with permanent aux privileges.",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://groovesmaxxing.com/#org"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://groovesmaxxing.com/#org",
+      "name": "groovesmaxxing",
+      "alternateName": "groovesMAXXING",
+      "url": "https://groovesmaxxing.com/",
+      "logo": "https://groovesmaxxing.com/apple-touch-icon.png",
+      "description": "house, techno and indie dance curation: new-release picks every friday, dj set tracklists with timestamps, unreleased ids and a festival calendar, based in denver.",
+      "knowsAbout": [
+        "house music",
+        "tech house",
+        "techno",
+        "indie dance",
+        "dj sets",
+        "dj set tracklists",
+        "unreleased tracks",
+        "new music releases",
+        "music festivals"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Denver",
+        "addressRegion": "CO",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://open.spotify.com/user/1266604545",
+        "https://www.instagram.com/groovesmaxxing",
+        "https://soundcloud.com/groovesmaxxing",
+        "https://bandcamp.com/groovesmaxxing",
+        "https://www.youtube.com/@groovesmaxxing",
+        "https://www.tiktok.com/@groovesmaxxing",
+        "https://x.com/groovesmaxxing"
+      ]
+    }
+  ]
+}
+  </script>
+  <!-- gmx-seo end -->
+<link rel="stylesheet" href="/gmx-sheet.css?v=4">
+<link rel="stylesheet" href="/gmx-nav.css?v=22">
+<script src="/gmx-spooky.js?v=6" defer></script><!-- halloween skin, ended 2026-11-01 04:30 utc and does nothing now; kept for next october. deferred 2026-11-09 so it never holds the first paint; take defer off next october if the skin flashes in late -->
+<script>document.documentElement.classList.add('hjs')</script>
+<style>
+/* hero video lab (2026-12-10): muted set cuts behind the hero. the media box, the tint and the poster only; the rest of the page is index.html */
+.hero > .hero-media{position:absolute;inset:0;z-index:0;pointer-events:none;background:#0B0B0D center/cover no-repeat;opacity:0;transition:opacity .6s ease}
+.hero.poster-on > .hero-media{opacity:1}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s ease}
+.hero.vid-on .hero-media video{opacity:1}
+.hero-media .hero-tint{position:absolute;inset:0;background:radial-gradient(ellipse 48% 40% at 50% 47%,rgba(11,11,13,var(--hero-core,.6)) 0%,rgba(11,11,13,var(--hero-core,.6)) 40%,rgba(11,11,13,0) 100%),linear-gradient(to bottom,rgba(11,11,13,var(--hero-tint,.55)) 0%,rgba(11,11,13,var(--hero-tint,.55)) 62%,#0B0B0D 100%)}
+.hero.poster-on .hero-fx,.hero.vid-on .hero-fx{visibility:hidden}
+.hero.poster-on .wordmark::before{content:"";position:absolute;inset:-.06em -.18em;z-index:-1;border-radius:.3em;background:rgba(11,11,13,.95);box-shadow:0 0 24px 16px rgba(11,11,13,.95)}
+.hero.poster-on .icon-btn:not(:hover){background:#0B0B0D}
+.hero.poster-on .tagline{text-shadow:0 1px 10px rgba(11,11,13,.95),0 0 3px rgba(11,11,13,.9)}
+</style>
+<link rel="stylesheet" href="/gmx-read.css?v=10">
+</head>
+<body>
+
+<header class="hero">
+<div class="hero-media" aria-hidden="true"><video muted loop playsinline preload="none" disablepictureinpicture disableremoteplayback></video><div class="hero-tint"></div></div>
+<script>
+(function () {
+  /* hero video lab: poster now, the loop after load + idle. ?cut=5 picks the 5 s cuts, ?tint=NN the tint percent, ?base= the folder (tests) */
+  var BASE = 'https://media.groovesmaxxing.com/hero';
+  var hero = document.querySelector('header.hero'), box = hero && hero.querySelector('.hero-media');
+  if (!box) return;
+  var vid = box.querySelector('video'), q = new URLSearchParams(location.search), b = q.get('base');
+  var base = (b && /^(https:\/\/|\/(?!\/))[^"'()\\\s]*$/.test(b) ? b : BASE).replace(/\/+$/, '');
+  var cut = q.get('cut') === '5' ? 'cut5' : 'cut3';
+  var t = parseInt(q.get('tint'), 10);
+  if (t >= 0 && t <= 100) hero.style.setProperty('--hero-tint', String(t / 100));
+  var shape = matchMedia('(max-width: 767px)').matches ? 'tall' : 'wide';
+  var img = new Image();
+  img.addEventListener('load', function () { box.style.backgroundImage = 'url("' + img.src + '")'; hero.classList.add('poster-on'); });
+  img.src = base + '/hero-' + shape + '.webp';
+  var c = navigator.connection;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || (c && c.saveData)) return;
+  vid.muted = true;
+  var inView = true, started = false;
+  function sync() {
+    if (!started) return;
+    if (inView && !document.hidden) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+    else vid.pause();
+  }
+  function start() {
+    started = true;
+    vid.addEventListener('playing', function () { hero.classList.add('vid-on'); });
+    vid.src = base + '/hero-' + cut + '-' + shape + '.mp4';
+    sync();
+  }
+  if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { inView = es[es.length - 1].isIntersecting; sync(); }).observe(hero);
+  document.addEventListener('visibilitychange', sync);
+  function idle() { if ('requestIdleCallback' in window) requestIdleCallback(start, { timeout: 2500 }); else setTimeout(start, 400); }
+  if (document.readyState === 'complete') idle(); else addEventListener('load', idle, { once: true });
+})();
+</script>
+<svg class="mark" viewBox="0 0 240 240" role="img" aria-label="groovesmaxxing logo: a white waveform over red vinyl grooves">
+<defs><filter id="gmx-mk-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter><mask id="gmx-mk-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><rect width="240" height="240" fill="#fff"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#000" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#gmx-mk-cut)"><g class="rings" fill="none"><circle cx="120" cy="120" r="107.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="79.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="51.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="5"/></g></g><circle cx="120" cy="120" r="18" fill="#0B0B0D"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#gmx-mk-glow)"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#0B0B0D" stroke-opacity=".8" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<h1 class="wordmark"><span class="gv">grooves</span><span class="max">MAXXING</span></h1>
+<p class="tagline">your friend with permanent aux privileges 📈</p>
+<div class="hero-go">
+<a class="pill solid" href="/scan"><span class="e" aria-hidden="true">🎧</span>what's that track?</a>
+<a class="pill" href="/search" data-gmx-quick><span class="e" aria-hidden="true">🔎</span>find a tracklist</a>
+</div>
+<nav class="icon-row" aria-label="follow groovesmaxxing">
+<a class="icon-btn" href="https://www.instagram.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="instagram" title="instagram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="fillme" cx="17.2" cy="6.8" r="1.2"/></svg>
+</a>
+<a class="icon-btn" href="https://www.youtube.com/@groovesmaxxing" target="_blank" rel="noopener" aria-label="youtube" title="youtube">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="fillme" d="M10.5 9.3v5.4l4.5-2.7z"/></svg>
+</a>
+<a class="icon-btn" href="https://www.tiktok.com/@groovesmaxxing" target="_blank" rel="noopener" aria-label="tiktok" title="tiktok">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fillme" d="M16.6 5.82A4.28 4.28 0 0 1 15.58 3H12.5v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .76-5.06V9.63a5.9 5.9 0 0 0-.76-.05 5.79 5.79 0 1 0 5.79 5.79V8.98a7.3 7.3 0 0 0 4.28 1.37V7.16a4.3 4.3 0 0 1-3.38-1.34z"/></svg>
+</a>
+<a class="icon-btn" href="https://soundcloud.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="soundcloud" title="soundcloud">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v3M5.6 12v5M8.2 10.5v6.5M10.8 9v8"/><path class="fillme" d="M13.4 17h4.6a3.3 3.3 0 0 0 .5-6.57A5 5 0 0 0 13.4 8.4Z"/></svg>
+</a>
+<a class="icon-btn" href="https://open.spotify.com/user/1266604545" target="_blank" rel="noopener" aria-label="spotify profile" title="spotify">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6.8 9.4c3.4-1 7-.6 10 .9M7.3 12.5c2.8-.8 5.7-.5 8.2.8M7.8 15.4c2.2-.6 4.4-.3 6.3.7"/></svg>
+</a>
+<a class="icon-btn" href="https://x.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="x" title="x">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fillme" d="M17.72 3h3.31l-7.23 8.26L22.3 21h-6.63l-5.2-6.8L4.52 21H1.2l7.73-8.84L1.7 3h6.8l4.7 6.21zm-1.16 16.03h1.83L7.6 4.88H5.63z"/></svg>
+</a>
+</nav>
+</header>
+
+<main class="home">
+
+<section id="tl" aria-labelledby="tl-h">
+<div class="wrap">
+<span class="mono eyebrow">what actually got played</span>
+<h2 id="tl-h">newest tracklists</h2>
+<p class="note">dj sets taken apart track by track, timestamped, every source shown.</p>
+<ul class="rail" id="newest">
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li class="skel" aria-hidden="true"><span class="tlc"><span class="ph"></span><span class="meta"><span class="ar"></span><span class="ev"></span><span class="ct"></span></span></span></li>
+<li><a class="fallback" href="/tracklists/">the newest sets live on the tracklists page →</a></li>
+</ul>
+<p class="acts"><a class="pill" href="/tracklists/">all tracklists →</a></p>
+</div>
+</section>
+
+<section id="ids" aria-labelledby="ids-h">
+<div class="wrap">
+<span class="mono eyebrow">help us name them</span>
+<h2 id="ids-h">open ids</h2>
+<p class="note">the tracks in our tracklists nobody has named yet. know one? tell us and it goes up with your name on it.</p>
+<ul class="ids" id="ids-list" hidden></ul>
+<p class="ids-stat" id="ids-stat" hidden></p>
+<p class="acts"><a class="pill solid" href="/open-ids">every open id →</a><a class="pill" href="/scan">scan a clip</a></p>
+</div>
+</section>
+
+<section id="posts" aria-labelledby="posts-h" hidden>
+<div class="wrap">
+<span class="mono eyebrow">fresh off the feed</span>
+<h2 id="posts-h">our posts</h2>
+<ul class="posts" id="posts-list"></ul>
+<p class="acts"><a class="more" href="https://www.instagram.com/groovesmaxxing" target="_blank" rel="noopener">follow along on instagram ↗</a></p>
+</div>
+</section>
+
+<section id="letter">
+<div class="wrap">
+<span class="mono eyebrow">fresh grooves friday, delivered</span>
+<h2>the newsletter</h2>
+<p class="note">every friday: the releases that survived the week, an artist worth knowing, where they're playing next. free, leave whenever 🧃</p>
+<p class="note">already out: <a href="/newsletter">read past issues →</a>, in full, no signup needed.</p>
+<form action="https://buttondown.com/api/emails/embed-subscribe/groovesmaxxed" method="post" class="embeddable-buttondown-form">
+<label for="bd-email">email</label>
+<input type="email" name="email" id="bd-email" placeholder="you@example.com" required>
+<input type="hidden" value="1" name="embed">
+<input type="hidden" value="home" name="metadata__source">
+<button type="submit">subscribe</button>
+</form>
+<p class="note fine-print">your email is only for this. <a href="/privacy">privacy</a> · <a href="/terms">terms</a></p>
+</div>
+</section>
+
+<section id="news" aria-labelledby="news-h" hidden>
+<div class="wrap">
+<span class="mono eyebrow">passed on</span>
+<h2 id="news-h">in the news</h2>
+<ol class="newsl" id="news-list"></ol>
+<p class="acts"><a class="more" href="/news">all the news →</a></p>
+</div>
+</section>
+
+<style>
+#friday{border-top:1px solid rgba(255,28,2,.22)}
+#friday h2 b{color:var(--racing);font-weight:900}
+#friday .fgf-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+#friday .upcoming{margin-top:28px;max-width:760px}
+#friday .upcoming .drops{list-style:none;padding:0;margin:0 0 14px}
+#friday .upcoming .drops li{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline;padding:10px 0;border-top:1px solid #26262b;font-size:.95rem}
+#friday .upcoming .drops li:last-child{border-bottom:1px solid #26262b}
+#friday .upcoming .drops .d{color:var(--racing);flex:0 0 96px}
+#friday .upcoming .drops .t{flex:1 1 220px}
+#friday .upcoming .drops .t b{font-weight:600}
+#friday .upcoming .drops a{color:var(--racing);text-decoration:none;font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.06em;white-space:nowrap}
+#friday .upcoming a.more{font-family:'Space Mono',monospace;font-size:.78rem;letter-spacing:.1em;text-decoration:none;border-bottom:2px solid var(--racing);padding-bottom:2px;display:inline-block}
+#friday .upcoming a.more{margin:0 22px 10px 0}
+</style>
+<section id="friday">
+<div class="wrap">
+<span class="mono eyebrow">every friday</span>
+<h2>fresh grooves <b>friday</b></h2>
+<p class="manifesto">the week's best house, techno and indie dance, in your inbox every friday morning.</p>
+<!-- upcoming:start -->
+<div class="upcoming" id="upcoming">
+<span class="mono eyebrow">dropping soon 👀</span>
+<ul class="drops">
+<li><span class="mono d">fri 11 dec</span><span class="t"><b>Firty Darry</b> · Away · Redolent</span> <a href="https://open.spotify.com/track/7iso36M2OWdJVc13XIbG5f" target="_blank" rel="noopener">listen →</a></li>
+<li><span class="mono d">fri 11 dec</span><span class="t"><b>MORTEN, G-Pol</b> · We Don't Need (Extended Mix) · SPINNIN' RECORDS</span> <a href="https://www.beatport.com/release/we-dont-need-extended-mix/7757792" target="_blank" rel="noopener">pre-order →</a></li>
+<li><span class="mono d">fri 11 dec</span><span class="t"><b>WILL K</b> · Nicole Kidman (Extended Mix) · Sweat It Out</span> <a href="https://www.beatport.com/release/nicole-kidman-extended-mix/7777988" target="_blank" rel="noopener">pre-order →</a></li>
+<li><span class="mono d">may</span><span class="t"><b>CASSIMM</b> · El Gitano · LTF Records</span></li>
+</ul>
+<a class="more" href="/upcoming">everything dropping soon →</a><a class="more" href="/upcoming#released">just released →</a>
+</div>
+<!-- upcoming:end -->
+<div class="fgf-cta">
+<a class="pill solid" href="#letter">get it in your inbox →</a>
+<a class="pill" href="/newsletter">read this week's →</a>
+<a class="pill" href="/friday">the full weekly drop →</a>
+<a class="pill" href="https://open.spotify.com/playlist/2XHhZCbEuUQhKwBK1G2gji" target="_blank" rel="noopener">new house releases of the week →</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<section id="nextup" hidden>
+<div class="wrap">
+<span class="mono eyebrow">from your crate</span>
+<h2>next up</h2>
+<ul class="drops" id="nextup-list"></ul>
+<p class="mono" style="margin-top:14px"><a class="more" href="/upcoming?mine=1" data-count>every drop from my crate →</a></p>
+</div>
+</section>
+
+<section id="tonight" hidden>
+<div class="wrap">
+<span class="mono eyebrow">on in denver</span>
+<h2>the next nights out</h2>
+<ul class="drops" id="tonight-list"></ul>
+<p class="mono" style="margin-top:14px"><a class="more" href="/events#tours">every date on the radar →</a></p>
+</div>
+</section>
+
+<section class="more-strip" aria-labelledby="more-h">
+<div class="wrap">
+<span class="mono eyebrow" id="more-h">more on the site</span>
+<nav class="links" aria-label="more on the site">
+<a href="/sets">sets</a>
+<a href="/interviews">interviews and podcasts</a>
+<a href="/radio">radio</a>
+<a href="/calendar">festival calendar</a>
+<a href="/events">events radar</a>
+<a href="#upcoming">dropping soon</a>
+<a href="/artists">artists</a>
+<a href="/labels">labels</a>
+<a href="/moods">pick a mood</a>
+<a href="/playlists">playlists</a>
+<a href="/dj-support">gaining dj support</a>
+<a href="/picks">picks scoreboard</a>
+<a href="/support-map">support map</a>
+<a href="/studio">studio</a>
+<a href="/about">about us</a>
+</nav>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<svg width="54" height="54" viewBox="0 0 240 240" aria-hidden="true">
+<g fill="none" stroke="#FF1C02" stroke-width="10"><circle cx="120" cy="120" r="100"/><circle cx="120" cy="120" r="62"/></g>
+<circle cx="120" cy="120" r="24" fill="#FF1C02"/>
+</svg>
+<nav class="icon-row" aria-label="social links" style="margin:26px 0 30px">
+<a class="icon-btn" href="https://www.instagram.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="instagram" title="instagram">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle class="fillme" cx="17.2" cy="6.8" r="1.2"/></svg>
+</a>
+<a class="icon-btn" href="https://open.spotify.com/user/1266604545" target="_blank" rel="noopener" aria-label="spotify profile" title="spotify">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6.8 9.4c3.4-1 7-.6 10 .9M7.3 12.5c2.8-.8 5.7-.5 8.2.8M7.8 15.4c2.2-.6 4.4-.3 6.3.7"/></svg>
+</a>
+<a class="icon-btn" href="https://soundcloud.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="soundcloud" title="soundcloud">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14v3M5.6 12v5M8.2 10.5v6.5M10.8 9v8"/><path class="fillme" d="M13.4 17h4.6a3.3 3.3 0 0 0 .5-6.57A5 5 0 0 0 13.4 8.4Z"/></svg>
+</a>
+<a class="icon-btn" href="https://bandcamp.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="bandcamp" title="bandcamp">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.8 17 9 7h12.2l-6.2 10z"/></svg>
+</a>
+<a class="icon-btn" href="https://www.youtube.com/@groovesmaxxing" target="_blank" rel="noopener" aria-label="youtube" title="youtube">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path class="fillme" d="M10.5 9.3v5.4l4.5-2.7z"/></svg>
+</a>
+<a class="icon-btn" href="https://www.tiktok.com/@groovesmaxxing" target="_blank" rel="noopener" aria-label="tiktok" title="tiktok">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fillme" d="M16.6 5.82A4.28 4.28 0 0 1 15.58 3H12.5v12.4a2.59 2.59 0 0 1-2.59 2.5 2.59 2.59 0 1 1 .76-5.06V9.63a5.9 5.9 0 0 0-.76-.05 5.79 5.79 0 1 0 5.79 5.79V8.98a7.3 7.3 0 0 0 4.28 1.37V7.16a4.3 4.3 0 0 1-3.38-1.34z"/></svg>
+</a>
+<a class="icon-btn" href="https://x.com/groovesmaxxing" target="_blank" rel="noopener" aria-label="x" title="x">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path class="fillme" d="M17.72 3h3.31l-7.23 8.26L22.3 21h-6.63l-5.2-6.8L4.52 21H1.2l7.73-8.84L1.7 3h6.8l4.7 6.21zm-1.16 16.03h1.83L7.6 4.88H5.63z"/></svg>
+</a>
+<a class="icon-btn" href="mailto:groovesmaxxing@gmail.com" aria-label="email groovesmaxxing" title="say hi">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="m4.5 7.5 7.5 5.5 7.5-5.5"/></svg>
+</a>
+</nav>
+<p class="fine">© 2026 groovesmaxxing · vibes + grooves maxxing 📈 · made with love, zero budget</p>
+<p class="fine">like our work on here? <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice 🧃</a></p>
+</div>
+</footer>
+
+<script>
+(function(){
+/* on in denver: the next four dates from the nightly ticketmaster sweep, denver and the two rooms outside it.
+   a row only shows when the event is named after the artist, so a name collision on ticketmaster never lands here. */
+var sec=document.getElementById('tonight'),list=document.getElementById('tonight-list');if(!sec||!list||!window.fetch)return;
+function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML.replace(/"/g,'&quot;')}
+var M=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+/* radar-denver.json is the small file the sweep writes next to the full radar: already filtered to denver
+   and to events named after the artist. the full radar is the fallback for a build that predates it. */
+fetch('/radar-denver.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).catch(function(){return fetch('/radar-events.json').then(function(r){return r.json()}).then(function(j){
+  return {events:(j.events||[]).filter(function(e){var c=(e.city||'').toLowerCase(),n=(e.event||'').toLowerCase(),a=(e.artist||'').toLowerCase();return (c==='denver'||c==='morrison'||c==='englewood')&&a&&(n.indexOf(a)===0||(a.length>=5&&new RegExp('(^|[^a-z])'+a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z]|$)').test(n)))})}})}).then(function(j){
+  var t=new Date(),today=t.getFullYear()+'-'+('0'+(t.getMonth()+1)).slice(-2)+'-'+('0'+t.getDate()).slice(-2);
+  var rows=(j.events||[]).filter(function(e){return e.date>=today}).sort(function(a,b){return a.date<b.date?-1:1}).slice(0,4);
+  if(!rows.length)return;
+  list.innerHTML=rows.map(function(e){var p=e.date.split('-');return '<li><span class="d">'+M[(+p[1]||1)-1]+' '+(+p[2])+'</span><span class="t"><b>'+esc(e.artist)+'</b> <span class="w">· '+esc([e.venue,e.city].filter(Boolean).join(', '))+'</span></span>'+(/^https?:\/\//i.test(e.url||'')?'<a class="go" href="'+esc(e.url)+'" target="_blank" rel="noopener">tickets ↗</a>':'')+'</li>'}).join('');
+  sec.hidden=false;
+}).catch(function(){});
+})();
+</script>
+<script src="/gmx-player.js?v=1" defer></script>
+<script src="/gmx-crate.js?v=1" defer></script>
+<script src="/gmx-account.js?v=23" defer></script>
+<script src="/gmx-sheet.js?v=5" defer></script>
+<script src="/gmx-nextup.js?v=1" defer></script>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
+<script src="/gmx-refresh.js?v=1" defer></script>
+<script src="/gmx-home.js?v=1" defer></script>
+<script>
+(() => {
+  const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  root.classList.add('gmx-motion');
+  const BPM = 122;
+  const beatAt = t => 0.5 + 0.5 * Math.sin(t * Math.PI * 2 / 6);   // a slow 6 s swell, a wave not a thump
+
+  /* ---------- scroll progress ---------- */
+  const bar = document.createElement('div'); bar.id = 'gmx-progress'; document.body.prepend(bar);
+  let pend = false;
+  const prog = () => { pend = false; const h = root.scrollHeight - innerHeight; bar.style.transform = `scaleX(${h > 0 ? scrollY / h : 0})`; };
+  addEventListener('scroll', () => { if (!pend) { pend = true; requestAnimationFrame(prog); } }, {passive: true});
+  prog();
+
+  /* ---------- reveal on scroll ---------- */
+  const ITEMS = '.lane, .cluster, .player, .pod, .serie, .wall-group, .drops li, .icon-row .icon-btn';
+  const all = new Set([...document.querySelectorAll('main section .wrap > *, section .wrap > *, ' + ITEMS)]);
+  const targets = [...all].filter(el => !el.closest('.hero') && ![...all].some(o => o !== el && el.contains(o)));
+  const groups = new Map();
+  targets.forEach(el => { const p = el.parentElement; const n = groups.get(p) || 0; el.style.setProperty('--i', Math.min(n, 8)); groups.set(p, n + 1); el.classList.add('rv'); });
+  document.querySelectorAll('.hero .icon-btn').forEach((el, i) => el.style.setProperty('--i', i));
+  document.querySelectorAll('.wall a.hot').forEach((el, i) => el.style.setProperty('--i', i));
+  const heads = [...document.querySelectorAll('section h2')];
+  if (RM || !('IntersectionObserver' in window)) {
+    targets.forEach(el => el.classList.add('in')); heads.forEach(h => h.classList.add('in'));
+  } else {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting && (e.intersectionRatio >= 0.08 || e.boundingClientRect.height > innerHeight * 0.8)) { e.target.classList.add('in'); io.unobserve(e.target); }
+    }), {rootMargin: '0px 0px -8% 0px', threshold: [0, 0.08]});
+    targets.forEach(el => io.observe(el)); heads.forEach(h => io.observe(h));
+  }
+
+
+  /* ---------- cards tilt toward the pointer ---------- */
+  if (!RM && matchMedia('(hover:hover)').matches) {
+    document.querySelectorAll('.lane, .cluster, .pod, .serie').forEach(el => {
+      el.classList.add('tilt');
+      el.addEventListener('pointermove', e => {
+        const r = el.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        el.style.setProperty('--ry', (x * 7).toFixed(2) + 'deg'); el.style.setProperty('--rx', (-y * 7).toFixed(2) + 'deg'); el.style.setProperty('--ty', '-4px');
+      });
+      el.addEventListener('pointerleave', () => { el.style.setProperty('--rx', '0deg'); el.style.setProperty('--ry', '0deg'); el.style.setProperty('--ty', '0px'); });
+    });
+  }
+
+  /* ---------- tap ripples ---------- */
+  const secs = [...document.querySelectorAll('body > section, main > section')];
+  if (!RM) {
+    const SKIP = 'a,button,iframe,input,select,textarea,label,summary,video,audio,[role="button"],.player,.set-slide';
+    secs.forEach(s => s.addEventListener('click', e => {
+      if (e.target.closest(SKIP) || (getSelection && String(getSelection()).length)) return;
+      const sr = s.getBoundingClientRect(), R = 300, d2 = Math.min(devicePixelRatio || 1, 2);
+      const cx = e.clientX - sr.left, cy = e.clientY - sr.top;
+      const x0 = Math.max(0, cx - R), y0 = Math.max(0, cy - R), w = Math.min(sr.width, cx + R) - x0, h = Math.min(sr.height, cy + R) - y0;
+      if (w <= 0 || h <= 0) return;
+      if (s._tap) s._tap.remove();
+      const c = document.createElement('canvas'); c.className = 'gmx-tap'; c.setAttribute('aria-hidden', 'true');
+      c.width = Math.round(w * d2); c.height = Math.round(h * d2); c.style.cssText = `left:${x0}px;top:${y0}px;width:${w}px;height:${h}px`;
+      s.appendChild(c); s._tap = c;
+      const g = c.getContext('2d'); g.scale(d2, d2);
+      const col = s.classList.contains('day-section') ? '204,20,0' : '255,28,2', cell = 20, t0 = performance.now();
+      const frame = now => {
+        const age = (now - t0) / 1000; if (age > 1.8 || s._tap !== c) { if (s._tap === c) { c.remove(); s._tap = null; } return; }
+        g.clearRect(0, 0, w, h);
+        const ring = age * 260, fade = Math.exp(-age * 1.7);
+        for (let y = (cell - (y0 % cell)) % cell; y < h; y += cell) for (let x = (cell - (x0 % cell)) % cell; x < w; x += cell) {
+          const dist = Math.hypot(x + x0 - cx, y + y0 - cy);
+          const v = (Math.exp(-Math.pow((dist - ring) / 34, 2)) + 0.45 * Math.exp(-Math.pow((dist - ring * 0.55) / 26, 2))) * fade;
+          if (v < 0.04) continue;
+          g.fillStyle = `rgba(${col},${Math.min(0.85, v).toFixed(3)})`; g.beginPath(); g.arc(x, y, 1.5 + 5 * Math.min(1, v), 0, 6.2832); g.fill();
+        }
+        requestAnimationFrame(frame);
+      };
+      requestAnimationFrame(frame);
+    }));
+  }
+
+  /* ---------- section corners: the profile-page mark and ripple field, one canvas that follows you down ---------- */
+  (() => {
+    if (RM || !secs.length) return;
+    const cv = document.createElement('canvas'); cv.className = 'gmx-cfx'; cv.setAttribute('aria-hidden', 'true');
+    const gl = cv.getContext('webgl', {antialias: false, alpha: true, premultipliedAlpha: false});
+    if (!gl) return;
+    const FS = `
+precision highp float;
+uniform vec2 uRes; uniform vec2 uC; uniform float uT; uniform float uBeat; uniform vec2 uBox; uniform vec2 uHalf; uniform float uCell; uniform float uR; uniform float uK; uniform float uMaxR; uniform float uDay;
+const vec3 RED = vec3(1.0,0.110,0.008); const vec3 DEEP = vec3(0.8,0.078,0.0); const vec3 DAY = vec3(0.949,0.949,0.937); const vec3 NIGHT = vec3(0.043,0.043,0.051);
+void main(){
+  vec2 p = gl_FragCoord.xy; float m = min(uRes.x, uRes.y*2.2); float cell = uCell;
+  float row = floor(p.y/cell); float off = mod(row,2.0)*0.5*cell;
+  vec2 cc = vec2((floor((p.x+off)/cell)+0.5)*cell - off, (row+0.5)*cell);
+  float dpx = length(cc-uC); float d = dpx/m;
+  float ph = d*uK - uT;
+  float v = 0.5+0.5*sin(ph);
+  vec2 q = abs(cc-uBox)-uHalf; float box = length(max(q,0.0))+min(max(q.x,q.y),0.0);
+  float reach = 1.0 - smoothstep(0.45, 1.25, d);
+  float env = smoothstep(0.0, 0.08*m, box) * smoothstep(0.0, 0.3, p.y/uRes.y) * reach * smoothstep(uR*1.08, uR*1.08 + 30.0, dpx) * (uMaxR > 0.0 ? 1.0 - smoothstep(uMaxR*0.6, uMaxR, dpx) : 1.0);
+  float r = cell*0.5*clamp(v*env*(0.88+0.18*uBeat),0.0,1.0);
+  float a = 1.0 - smoothstep(r-0.9, r+0.6, length(p-cc));
+  float band = mod(floor(ph/6.2831853),3.0);
+  vec3 col = band<0.5 ? RED : (band<1.5 ? mix(DAY, NIGHT, uDay) : DEEP);
+  gl_FragColor = vec4(col, a*0.85);
+}`;
+    const sh = (ty, s) => { const o = gl.createShader(ty); gl.shaderSource(o, s); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null; };
+    const vs = sh(gl.VERTEX_SHADER, 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}'), fs = sh(gl.FRAGMENT_SHADER, FS);
+    if (!vs || !fs) return;
+    const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr); gl.useProgram(pr);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+    const al = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(al); gl.vertexAttribPointer(al, 2, gl.FLOAT, false, 0, 0);
+    const U = {}; ['uRes','uC','uT','uBeat','uBox','uHalf','uCell','uR','uK','uMaxR','uDay'].forEach(n => U[n] = gl.getUniformLocation(pr, n));
+    gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    root.classList.add('gmx-corners');
+
+    const mk = document.createElement('div'); mk.className = 'gmx-cmark'; mk.setAttribute('aria-hidden', 'true');
+    mk.innerHTML = '<svg viewBox="0 0 240 240"><defs><filter id="gmx-cm-glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.2"/></filter><mask id="gmx-cm-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="240" height="240"><rect width="240" height="240" fill="#fff"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#000" stroke-width="21.8" stroke-linecap="round" stroke-linejoin="round"/></mask></defs><g mask="url(#gmx-cm-cut)"><g class="rg" fill="none"><circle cx="120" cy="120" r="107.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="104" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="79.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="76" stroke="#FF1E24" stroke-width="5"/><circle cx="120" cy="120" r="51.4" stroke="#0B0B0D" stroke-width="3.4"/><circle cx="120" cy="120" r="48" stroke="#FF1E24" stroke-width="5"/></g></g><circle cx="120" cy="120" r="18" fill="#0B0B0D"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" filter="url(#gmx-cm-glow)"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#0B0B0D" stroke-opacity=".8" stroke-width="10.4" stroke-linecap="round" stroke-linejoin="round"/><polyline points="6,120 30,120 48,84 68,150 88,96 108,138 120,114 132,138 152,96 172,150 192,84 210,120 234,120" fill="none" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    /* logo 2026-12-04 (the fgf cover mark): the mask cut, glow, keyline and white wave are polylines, all rolled together */
+    const wvs = Array.from(mk.querySelectorAll('polyline')), dt = mk.querySelector('svg > circle');
+    const bases = wvs.map(w => w.getAttribute('points').split(' ').map(p => p.split(',').map(Number)));
+    const hex = (a, b, t) => '#' + [1, 3, 5].map(i => Math.round(parseInt(a.substr(i, 2), 16) * (1 - t) + parseInt(b.substr(i, 2), 16) * t).toString(16).padStart(2, '0')).join('');
+    const small = matchMedia('(max-width:640px)').matches;
+    const dpr = Math.min(devicePixelRatio || 1, small ? 2 : 1.5);
+    const ink = e => { const rg = document.createRange(); rg.selectNodeContents(e); const r = rg.getBoundingClientRect(); return r.width ? r : e.getBoundingClientRect(); };
+    let cur = null, geo = null, W = 0, H = 0;
+
+    const hide = () => { geo = null; cv.classList.remove('on'); mk.classList.remove('on'); mk.style.display = 'none'; };
+    function measure(){
+      if (!cur) return hide();
+      const sr = cur.getBoundingClientRect(), cw = sr.width;
+      const wrap = cur.querySelector('.wrap') || cur;
+      const head = [...wrap.children].filter(e => e.matches('.eyebrow, h2'));
+      if (!head.length) return hide();
+      const rel = r => ({l: r.left - sr.left, r: r.right - sr.left, t: r.top - sr.top, b: r.bottom - sr.top});
+      const hs = head.map(e => rel(ink(e)));
+      const txt = {l: Math.min(...hs.map(r => r.l)), r: Math.max(...hs.map(r => r.r)), t: Math.min(...hs.map(r => r.t)), b: Math.max(...hs.map(r => r.b))};
+      // short lines under the heading join the clear zone, the first wide line ends the field so no dots sit under copy
+      let cutoff = Infinity;
+      const rest = [...wrap.children].slice([...wrap.children].indexOf(head[head.length - 1]) + 1);
+      for (const e of rest) {
+        const r = rel(ink(e)); if (r.r - r.l <= 0) continue; if (r.t > txt.b + 400) break;
+        if (r.r <= txt.r + 40) { txt.r = Math.max(txt.r, r.r); txt.b = Math.max(txt.b, r.b); txt.l = Math.min(txt.l, r.l); }
+        else { cutoff = r.t - 6; break; }
+      }
+      let size, cx, cy, maxR, k;
+      if (small) {
+        size = 72; if (cw - txt.r < size + 28) return hide();
+        cx = cw - size / 2 - 16; cy = Math.max(size / 2 + 18, txt.t + size / 2 - 6); maxR = size * 1.3; k = 40;
+      } else {
+        const space = cw - txt.r;
+        size = Math.min(220, space - 80); cx = txt.r + space / 2; maxR = 0; k = 26;
+        // the mark never sits on top of the copy under the heading
+        const top0 = Math.max(18, txt.t - 24);
+        const after = [...wrap.children].slice([...wrap.children].indexOf(head[head.length - 1]) + 1);
+        for (const e of after) {
+          const r = rel(ink(e)); if (r.t > top0 + 260) break;
+          if (r.r > cx - size / 2 - 20) { size = Math.min(size, r.t - 14 - top0); break; }
+        }
+        if (size < 110) return hide();
+        cy = top0 + size / 2;
+      }
+      const R = size / 2;
+      const hCss = Math.min(sr.height, cutoff, Math.max(cy + R + 120, txt.b + 90));
+      cv.style.height = hCss + 'px'; W = cv.width = Math.round(cw * dpr); H = cv.height = Math.round(hCss * dpr); gl.viewport(0, 0, W, H);
+      Object.assign(mk.style, {display: 'block', width: size + 'px', height: size + 'px', left: (cx - R) + 'px', top: (cy - R) + 'px'});
+      const light = cur.classList.contains('day-section');
+      wvs.forEach(p => { const t = p.getAttribute('data-t'); if (t !== null) p.setAttribute('stroke', hex('#FF1C02', light ? '#0B0B0D' : '#FFFFFF', +t)); });
+      geo = {c: [cx * dpr, H - cy * dpr], R: R * dpr, k, maxR: maxR * dpr, day: cur.classList.contains('day-section') ? 1 : 0,
+             box: [((txt.l + txt.r) / 2) * dpr, H - ((txt.t + txt.b) / 2) * dpr], half: [((txt.r - txt.l) / 2 + 24) * dpr, ((txt.b - txt.t) / 2 + 16) * dpr]};
+      requestAnimationFrame(() => { cv.classList.add('on'); mk.classList.add('on'); });
+    }
+
+    // the section whose heading band is nearest the top of the screen gets the corner
+    let pick = 0, swap = 0;
+    function choose(){
+      pick = 0;
+      let best = null, bs = Infinity;
+      secs.forEach(s => { const r = s.getBoundingClientRect(); if (r.top < innerHeight * 0.8 && r.top > -420 && r.bottom > 0) { const sc = Math.abs(r.top - innerHeight * 0.12); if (sc < bs) { bs = sc; best = s; } } });
+      if (best === cur) { kick(); return; }
+      cv.classList.remove('on'); mk.classList.remove('on');
+      clearTimeout(swap);
+      swap = setTimeout(() => { cur = best; if (cur) { cur.appendChild(cv); cur.appendChild(mk); } measure(); kick(); }, cur ? 350 : 0);
+    }
+    addEventListener('scroll', () => { if (!pick) pick = requestAnimationFrame(choose); }, {passive: true});
+    addEventListener('resize', () => { measure(); });
+    document.fonts && document.fonts.ready.then(measure);
+    setTimeout(choose, 400);
+
+    let running = false, last = 0;
+    const t0 = performance.now();
+    function frame(now){
+      const r = cur && cur.getBoundingClientRect();
+      if (!geo || !r || r.top > innerHeight || r.top + H / dpr < 0 || document.hidden) { running = false; return; }
+      requestAnimationFrame(frame);
+      if (now - last < 1000 / (small ? 30 : 60) - 1) return; last = now;
+      const t = (now - t0) / 1000, beat = 0.5 + 0.5 * Math.sin(t * Math.PI * 2 / 6);
+      gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.uniform2f(U.uRes, W, H); gl.uniform2f(U.uC, geo.c[0], geo.c[1]); gl.uniform1f(U.uT, t * 1.6); gl.uniform1f(U.uBeat, beat);
+      gl.uniform2f(U.uBox, geo.box[0], geo.box[1]); gl.uniform2f(U.uHalf, geo.half[0], geo.half[1]);
+      gl.uniform1f(U.uCell, Math.max(12 * dpr, W / 90)); gl.uniform1f(U.uR, geo.R); gl.uniform1f(U.uK, geo.k); gl.uniform1f(U.uMaxR, geo.maxR); gl.uniform1f(U.uDay, geo.day);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      const ks = bases[0].map((_, i) => 0.8 + 0.22 * Math.sin(t * 1.7 - i * 0.62) + 0.08 * beat);   // one rolling wave for every strand
+      wvs.forEach((w, j) => w.setAttribute('points', bases[j].map(([x, y], i) => (i < 2 || i > bases[j].length - 3) ? x + ',' + y : x + ',' + (120 + (y - 120) * ks[i]).toFixed(1)).join(' ')));
+      if (dt) dt.setAttribute('r', (18 + 2.5 * beat).toFixed(2));
+    }
+    function kick(){ if (!running && geo) { running = true; requestAnimationFrame(frame); } }
+    document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
+  })();
+
+  /* ---------- hero: halftone pulse field + living logo ---------- */
+  const hero = document.querySelector('.hero'); if (!hero) return;
+  const mark = hero.querySelector('.mark'), word = hero.querySelector('.wordmark'), maxEl = hero.querySelector('.max');
+  /* logo 2026-12-04 (the fgf cover mark): mask cut, glow, keyline and white wave are polylines, every one moved by the same rolling wave */
+  const waves = mark ? Array.from(mark.querySelectorAll('polyline')) : [], wave = waves[0], dot = mark && mark.querySelector(':scope > circle');
+  const bases = waves.map(w => w.getAttribute('points').trim().split(/\s+/).map(p => p.split(',').map(Number)));
+
+  const cv = document.createElement('canvas'); cv.className = 'hero-fx'; cv.setAttribute('aria-hidden', 'true');
+  hero.prepend(cv);
+  const gl = cv.getContext('webgl', {antialias: false, alpha: true, premultipliedAlpha: false});
+  let prog2 = null, U = {};
+  if (gl) {
+    const VS = 'attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}';
+    const FS = `
+precision highp float;
+uniform vec2 uRes; uniform vec2 uC; uniform float uT; uniform float uBeat; uniform float uLogoR;
+uniform vec2 uWord; uniform vec2 uWordHalf; uniform vec2 uP; uniform vec3 uShock; uniform float uCell; uniform float uClearK;
+const vec3 RED = vec3(1.0,0.110,0.008); const vec3 DEEP = vec3(0.8,0.078,0.0); const vec3 DAY = vec3(0.949,0.949,0.937);
+void main(){
+  vec2 p = gl_FragCoord.xy; float m = min(uRes.x,uRes.y); float cell = uCell;
+  float row = floor(p.y/cell); float off = mod(row,2.0)*0.5*cell;
+  vec2 cc = vec2((floor((p.x+off)/cell)+0.5)*cell - off, (row+0.5)*cell);
+  float d = length(cc-uC)/m;
+  float ph = d*20.0 - uT*1.7;
+  float ph2 = length(cc-uP)/m*14.0 - uT*1.1;
+  float v = (0.5+0.5*sin(ph))*0.8 + (0.5+0.5*sin(ph2))*0.3;
+  float sd = length(cc-uShock.xy)/m, age = uT-uShock.z;
+  v += 0.9*exp(-pow((sd-age*0.55)*14.0,2.0))*exp(-age*1.2)*step(0.0,age);
+  float clearR = uLogoR/m*uClearK;
+  float rr = min(uWordHalf.x,uWordHalf.y)*0.9; vec2 q = abs(cc-uWord)-(uWordHalf-vec2(rr));
+  float box = length(max(q,0.0))+min(max(q.x,q.y),0.0)-rr;
+  float env = smoothstep(clearR, clearR+0.08, d) * smoothstep(0.0, 0.08*m, box);
+  float r = cell*0.5*clamp(v*env*(0.9+0.18*uBeat),0.0,1.0);
+  float a = 1.0 - smoothstep(r-0.9, r+0.6, length(p-cc));
+  float band = mod(floor(ph/6.2831853),3.0);
+  vec3 col = band<0.5 ? RED : (band<1.5 ? DAY : DEEP);
+  vec2 uv = p/uRes-0.5; float vig = 1.0 - smoothstep(0.35, 0.75, length(uv*vec2(1.0,1.3)));
+  gl_FragColor = vec4(col, a*(0.35+0.65*vig)*0.9);
+}`;
+    const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); return gl.getShaderParameter(o, gl.COMPILE_STATUS) ? o : null; };
+    const vs = sh(gl.VERTEX_SHADER, VS), fs = sh(gl.FRAGMENT_SHADER, FS);
+    if (vs && fs) {
+      prog2 = gl.createProgram(); gl.attachShader(prog2, vs); gl.attachShader(prog2, fs); gl.linkProgram(prog2); gl.useProgram(prog2);
+      gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+      gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 3,-1, -1,3]), gl.STATIC_DRAW);
+      const l = gl.getAttribLocation(prog2, 'a'); gl.enableVertexAttribArray(l); gl.vertexAttribPointer(l, 2, gl.FLOAT, false, 0, 0);
+      ['uRes','uC','uT','uBeat','uLogoR','uWord','uWordHalf','uP','uShock','uCell','uClearK'].forEach(n => U[n] = gl.getUniformLocation(prog2, n));
+      gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA);
+    }
+  }
+
+  const small = matchMedia('(max-width:640px)').matches;
+  const dpr = Math.min(devicePixelRatio || 1, small ? 1 : 1.5);
+  let W = 0, H = 0, geo = null;
+  const measure = () => {
+    const hr = hero.getBoundingClientRect();
+    W = cv.width = Math.round(hr.width * dpr); H = cv.height = Math.round(hr.height * dpr);
+    if (gl) gl.viewport(0, 0, W, H);
+    const mr = mark.getBoundingClientRect(), wr = word.getBoundingClientRect();
+    const last = hero.querySelector('.tagline'), tr = last ? last.getBoundingClientRect() : wr;
+    const links = hero.querySelector('.hero-links'), lw = links ? links.getBoundingClientRect().width : 0;
+    const top = wr.top - hr.top - 10, bot = small ? hr.height + 40 : tr.bottom - hr.top + 10;
+    geo = {
+      c: [(mr.left + mr.width/2 - hr.left) * dpr, H - (mr.top + mr.height/2 - hr.top) * dpr],
+      R: mr.width/2 * dpr,
+      word: [(wr.left + wr.width/2 - hr.left) * dpr, H - ((top + bot)/2) * dpr],
+      half: [(small ? hr.width : wr.width/2 + 30) * dpr, ((bot - top)/2) * dpr],
+    };
+  };
+  measure();
+  if ('ResizeObserver' in window) new ResizeObserver(measure).observe(hero); else addEventListener('resize', measure);
+  document.fonts && document.fonts.ready.then(measure);
+
+  let P = [0, 0], PT = [0, 0], shock = [0, 0, -99], visible = true;
+  hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); PT = [(e.clientX - r.left) * dpr, H - (e.clientY - r.top) * dpr]; });
+  hero.addEventListener('pointerdown', e => { if (e.target.closest('a,button')) return; const r = hero.getBoundingClientRect(); shock = [(e.clientX - r.left) * dpr, H - (e.clientY - r.top) * dpr, (performance.now() - t0) / 1000]; });
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) kick(); }).observe(hero);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) kick(); });
+
+  const t0 = performance.now(); let last = 0, running = false;
+  const cap = small ? 30 : 60;
+  function draw(t){
+    const b = RM ? 0.3 : beatAt(t);
+    if (prog2 && geo) {
+      P[0] += (PT[0] - P[0]) * 0.04; P[1] += (PT[1] - P[1]) * 0.04;
+      if (!PT[0]) { P = [W * (0.5 + 0.45 * Math.cos(t * 0.07)), H * (0.5 + 0.4 * Math.sin(t * 0.05))]; }
+      gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.uniform2f(U.uRes, W, H); gl.uniform2f(U.uC, geo.c[0], geo.c[1]); gl.uniform1f(U.uT, t); gl.uniform1f(U.uBeat, b);
+      gl.uniform1f(U.uLogoR, geo.R); gl.uniform2f(U.uWord, geo.word[0], geo.word[1]); gl.uniform2f(U.uWordHalf, geo.half[0], geo.half[1]);
+      gl.uniform2f(U.uP, P[0], P[1]); gl.uniform3f(U.uShock, shock[0], shock[1], shock[2]);
+      gl.uniform1f(U.uClearK, small ? 1.02 : 1.35); gl.uniform1f(U.uCell, Math.max(14 * dpr, Math.min(W, H) / 52));
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+      cv.classList.add('on');
+    }
+    if (wave && !RM) {
+      const ks = bases[0].map((_, i) => 0.8 + 0.22 * Math.sin(t * 1.7 - i * 0.62) + 0.08 * b);   // a wave rolling through the line
+      waves.forEach((w, j) => w.setAttribute('points', bases[j].map(([x, y], i) =>
+        (i < 2 || i > bases[j].length - 3) ? x + ',' + y : x + ',' + (120 + (y - 120) * ks[i]).toFixed(1)).join(' ')));
+      if (dot) dot.setAttribute('r', (18 + 2.5 * b).toFixed(2));
+    }
+  }
+  function loop(now){
+    if (!visible || document.hidden) { running = false; return; }
+    requestAnimationFrame(loop);
+    if (now - last < 1000 / cap - 1) return;
+    last = now; draw((now - t0) / 1000);
+  }
+  function kick(){ if (!running && !RM) { running = true; requestAnimationFrame(loop); } }
+  if (RM) draw(4); else kick();
+})();
+</script>
+<script src="/gmx-nav.js?v=51" defer></script>
+<script src="/gmx-more.js?v=3" defer></script>
+<script src="/gmx-reel.js?v=1" defer></script>
+</body>
+</html>

@@ -50,7 +50,8 @@ PLAYER_RE = re.compile(r'<audio\b(?=[^>]*\sdata-gmx-player[\s=>])[^>]*>', re.I)
 PLAYER_SRC_RE = re.compile(r'\ssrc\s*=\s*(?:"([^"]*)"|\'([^\']*)\')', re.I)
 player_errors = []
 # the posts archive (posts/<slug>/, 2026-12-09): its video slides stream from our own object storage. only the pages
-# under posts/ get this host, every other page keeps media-src as it was
+# under posts/ get this host, every other page keeps media-src as it was. the lab/ test pages (2026-12-10, the hero
+# video test) get it the same way
 POSTS_MEDIA = ['https://media.groovesmaxxing.com']
 
 SCRIPT_RE = re.compile(r'<script\b([^>]*)>(.*?)</script>', re.S | re.I)
@@ -132,7 +133,7 @@ def policy(path, s):
         scripts += ["'unsafe-hashes'"] + sorted(handlers)
     connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan else [])
     media = ["'self'"] + (PLAYER_MEDIA if player_ok(path, ''.join(markup)) else [])
-    if path.replace(chr(92), '/').startswith('posts/'):
+    if path.replace(chr(92), '/').startswith(('posts/', 'lab/')):
         media += POSTS_MEDIA
     return '; '.join([
         "default-src 'self'",
