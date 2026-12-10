@@ -94,6 +94,22 @@ button{cursor:pointer;background:none;border:0}
 .acts button:disabled{opacity:.35;cursor:default}
 .acts .go{background:var(--racing);border-color:var(--racing);color:var(--night);font-weight:700}
 
+/* round two (2026-12-10): edit or browse, the selected item card, the slim bar while dragging */
+.grip{flex:1 1 auto}
+.seg.mode{margin-left:auto}
+.panel.slim .bar .seg:not(.mode),.panel.slim .grip .gs{display:none}
+.panel.slim .bar{padding-top:2px;padding-bottom:2px}
+.grp.sel{border:1px solid var(--racing);border-radius:16px;padding:12px 12px 8px;margin:10px 0 6px;background:#18181c}
+.selhead{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-bottom:8px}
+.selhead h2{margin:0}
+.selhead small{display:block;font-family:'Space Mono',monospace;font-size:.66rem;color:var(--steel);overflow-wrap:anywhere}
+.selrow{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:10px 0 4px}
+.selrow button{min-height:44px;border:1px solid #2c2c31;border-radius:999px;font-family:'Space Mono',monospace;font-size:.72rem;color:#dcdcd6}
+.selrow button:disabled{opacity:.3;cursor:default}
+.selrow button[aria-pressed="true"]{border-color:var(--racing);color:var(--racing)}
+.rl .lb{cursor:pointer}
+.rl li.picked{box-shadow:inset 3px 0 0 var(--racing)}
+
 /* desktop: the panel sits on the left */
 @media (min-width:900px){
   .sbx{flex-direction:row}

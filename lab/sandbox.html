@@ -10,14 +10,18 @@
 <title>lab sandbox, groovesMAXXING</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/gmx-fonts.css?v=2">
-<link rel="stylesheet" href="/lab/sandbox.css?v=1">
+<link rel="stylesheet" href="/lab/sandbox.css?v=2">
 </head>
 <body>
 <div class="sbx" id="sbx">
 
 <aside class="panel" id="panel" aria-label="sandbox controls">
 <div class="bar">
-<button class="grip" id="grip" type="button" aria-expanded="true" aria-controls="pbody"><span class="gl" aria-hidden="true"></span><span class="gt">sandbox</span><span class="gs" id="gstate">hide controls</span></button>
+<button class="grip" id="grip" type="button" aria-expanded="true" aria-controls="pbody"><span class="gl" aria-hidden="true"></span><span class="gt">sandbox</span><span class="gs" id="gstate">hide</span></button>
+<div class="seg mode" role="group" aria-label="what a tap in the preview does">
+<button type="button" data-mode="edit">edit</button>
+<button type="button" data-mode="browse">browse</button>
+</div>
 <div class="seg" role="group" aria-label="page">
 <button type="button" data-page="home">home</button>
 <button type="button" data-page="scan">scan</button>
@@ -31,13 +35,33 @@
 
 <div class="pbody" id="pbody">
 
-<p class="intro">the real page, live. move blocks, try fonts and colours, then hit <b>copy my settings</b> and paste them back. nothing here touches the site.</p>
-
-<section class="grp" id="g-sections">
-<h2>sections</h2>
-<p class="hint" id="sec-hint">drag the handle, or use the arrows. hide takes a block out of the preview.</p>
-<div id="lists"></div>
+<section class="grp sel" id="g-sel" hidden aria-labelledby="sel-name">
+<div class="selhead"><div><h2 id="sel-name">selected</h2><small id="sel-sub"></small></div><button type="button" class="mini" id="sel-done">done</button></div>
+<div class="seg wide" role="group" aria-label="align" id="sel-align">
+<button type="button" data-al="left">left</button>
+<button type="button" data-al="center">centre</button>
+<button type="button" data-al="right">right</button>
+</div>
+<label class="sw" id="sel-beside-w"><input type="checkbox" id="sel-beside"><span>sit beside the next item</span></label>
+<label class="sw"><input type="checkbox" id="sel-only"><span id="sel-only-t">only this size</span></label>
+<div id="sel-hero">
+<label class="sl"><span>size <output id="sel-o-scale">100%</output></span><input type="range" id="sel-scale" min="50" max="200" step="5"></label>
+<label class="sl"><span>nudge left and right <output id="sel-o-nx">0px</output></span><input type="range" id="sel-nx" min="-80" max="80" step="4"></label>
+<label class="sl"><span>nudge up and down <output id="sel-o-ny">0px</output></span><input type="range" id="sel-ny" min="-80" max="80" step="4"></label>
+<button type="button" class="mini" id="sel-nreset">reset size and nudge</button>
+</div>
+<div id="sel-sec">
+<label class="sl"><span>space above <output id="sel-o-sp">current</output></span><input type="range" id="sel-sp" min="0" max="160" step="4"></label>
+<button type="button" class="mini" id="sel-spreset">space back to current</button>
+</div>
+<div class="selrow">
+<button type="button" id="sel-up">move up</button>
+<button type="button" id="sel-down">move down</button>
+<button type="button" id="sel-hide">hide</button>
+</div>
 </section>
+
+<p class="intro" id="intro">the real page, live. in <b>edit</b>, tap anything in the preview to select it, then drag it (on a phone: hold it, or drag the <b>move</b> tab). hit <b>copy my settings</b> when it looks right. nothing here touches the site.</p>
 
 <section class="grp" id="g-hero" data-only="home">
 <h2>hero</h2>
@@ -48,6 +72,12 @@
 <label class="sw"><input type="checkbox" id="c-halftone"><span>hero halftone art</span></label>
 </div>
 <label class="sl"><span>wordmark size <output id="o-wm">x1.00</output></span><input type="range" id="c-wm" min="0.6" max="1.6" step="0.02"></label>
+</section>
+
+<section class="grp" id="g-sections">
+<h2>sections</h2>
+<p class="hint" id="sec-hint">drag the handle, or use the arrows. hide takes a block out of the preview.</p>
+<div id="lists"></div>
 </section>
 
 <section class="grp" id="g-type">
@@ -104,6 +134,6 @@
 </main>
 
 </div>
-<script src="/lab/sandbox.js?v=1" defer></script>
+<script src="/lab/sandbox.js?v=2" defer></script>
 </body>
 </html>
