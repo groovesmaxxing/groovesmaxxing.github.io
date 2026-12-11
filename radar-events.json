@@ -1,35 +1,8 @@
 {
-"generated": "2026-12-10T00:12:09+00:00",
+"generated": "2026-12-11T02:44:17+00:00",
 "artist_count": 704,
-"artists_with_events": 119,
+"artists_with_events": 121,
 "events": [
-{
-"date": "2026-12-10",
-"event": "Fcukers *Upgraded venue - relocated to The Tivoli*",
-"venue": "The Princess Theatre",
-"city": "Brisbane",
-"region": "QLD",
-"url": "https://www.ticketmaster.com.au/fcukers-upgraded-venue-relocated-to-the-brisbane-10-12-2026/event/250064EA8FE14FBC",
-"artist": "Fcukers"
-},
-{
-"date": "2026-12-10",
-"event": "Fcukers",
-"venue": "The Tivoli",
-"city": "Brisbane",
-"region": "QLD",
-"url": "https://www.ticketmaster.com.au/fcukers-brisbane-10-12-2026/event/13006532BD837891",
-"artist": "Fcukers"
-},
-{
-"date": "2026-12-10",
-"event": "Rhye (16 and Over)",
-"venue": "Brooklyn Steel",
-"city": "Brooklyn",
-"region": "NY",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7POP6",
-"artist": "Rhye"
-},
 {
 "date": "2026-12-11",
 "event": "Ahmed Spins",
@@ -362,6 +335,15 @@
 "region": "CA",
 "url": "https://www.ticketweb.com/event/jworra-will-clarke-brandon-kaysin-academy-la-tickets/14436674",
 "artist": "J. Worra"
+},
+{
+"date": "2026-12-26",
+"event": "Chris Lake (NYW)",
+"venue": "Echostage",
+"city": "Washington",
+"region": "DC",
+"url": "https://www.ticketmaster.com/chris-lake-nyw-washington-district-of-columbia-12-26-2026/event/1500654E93FD5090",
+"artist": "Marco Strous"
 },
 {
 "date": "2026-12-27",
@@ -1084,6 +1066,15 @@
 "artist": "Infected Mushroom"
 },
 {
+"date": "2027-01-29",
+"event": "Marsolo ",
+"venue": "Howler",
+"city": "Brunswick",
+"region": "VIC",
+"url": "https://www.moshtix.com.au/v2/event/marsolo/203521",
+"artist": "Marsolo"
+},
+{
 "date": "2027-01-30",
 "event": "CAMELPHAT ALL NIGHT LONG",
 "venue": "O2 Victoria Warehouse Manchester",
@@ -1109,6 +1100,15 @@
 "region": "",
 "url": "https://www.universe.com/events/j-worra-1-30-27-forum-columbus-oh-tickets-Z79LPS?ref=ticketmaster",
 "artist": "J. Worra"
+},
+{
+"date": "2027-01-30",
+"event": "Houseology pres. Marsolo",
+"venue": "The Rechabite",
+"city": "Perth",
+"region": "WA",
+"url": "https://www.moshtix.com.au/v2/event/houseology-pres-marsolo/203506",
+"artist": "Marsolo"
 },
 {
 "date": "2027-01-30",
@@ -1382,6 +1382,15 @@
 },
 {
 "date": "2027-02-19",
+"event": "Infected Mushroom (DJ Set)",
+"venue": "Nova SD",
+"city": "San Diego",
+"region": "CA",
+"url": "https://www.ticketweb.com/event/infected-mushroom-dj-set-nova-sd-tickets/15104693",
+"artist": "Infected Mushroom"
+},
+{
+"date": "2027-02-19",
 "event": "JOHN SUMMIT – EUROPE CTRL ESCAPE TOUR",
 "venue": "",
 "city": "Cologne",
@@ -1415,6 +1424,15 @@
 "region": "CO",
 "url": "https://on.fgtix.com/trk/v1yW",
 "artist": "The Martinez Brothers"
+},
+{
+"date": "2027-02-19",
+"event": "Westend - Ages 18+",
+"venue": "DUCTWORK - Houston",
+"city": "Houston",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZe7",
+"artist": "Westend"
 },
 {
 "date": "2027-02-20",
@@ -1451,6 +1469,15 @@
 "region": "CO",
 "url": "https://on.fgtix.com/trk/v1yW",
 "artist": "HUGEL"
+},
+{
+"date": "2027-02-20",
+"event": "Infected Mushroom (DJ Set)",
+"venue": "Academy LA",
+"city": "Los Angeles",
+"region": "CA",
+"url": "https://www.ticketweb.com/event/infected-mushroom-dj-set-academy-la-tickets/15104713",
+"artist": "Infected Mushroom"
 },
 {
 "date": "2027-02-20",
@@ -1550,6 +1577,15 @@
 "region": "",
 "url": "https://www.universe.com/events/devault-2-26-27-forum-columbus-oh-tickets-9ZLSK7?ref=ticketmaster",
 "artist": "Devault"
+},
+{
+"date": "2027-02-26",
+"event": "Modo Prog Presents: Durante, Khen + more TBA",
+"venue": "E1 London",
+"city": "London",
+"region": "GB",
+"url": "https://www.universe.com/events/modo-prog-presents-durante-khen-more-tba-tickets-98HQD0?ref=ticketmaster",
+"artist": "Durante"
 },
 {
 "date": "2027-02-26",
@@ -1838,6 +1874,15 @@
 "region": "QC",
 "url": "https://www.ticketmaster.ca/elderbrook-heart-on-a-wire-tour-montreal-quebec-03-20-2027/event/31006548A41F5699",
 "artist": "Elderbrook"
+},
+{
+"date": "2027-03-20",
+"event": "Matroda - Ages 18+",
+"venue": "DUCTWORK - Houston",
+"city": "Houston",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZeF",
+"artist": "Matroda"
 },
 {
 "date": "2027-03-24",
