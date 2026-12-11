@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-10T08:13:40Z",
+ "generated": "2026-12-11T01:57:35Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 218,
+   "ms": 278,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 142,
+   "ms": 170,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 173,
+   "ms": 140,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 153,
+   "ms": 147,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 72,
+   "ms": 105,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 156,
+   "ms": 172,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 360,
+   "ms": 189,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 95,
+   "ms": 324,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 312,
+   "ms": 338,
    "state": "ok",
-   "note": "generated 2026-12-10"
+   "note": "generated 2026-12-11"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 126,
+   "ms": 229,
    "state": "ok",
-   "note": "generated 2026-12-10"
+   "note": "generated 2026-12-11"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 78,
+   "ms": 123,
    "state": "ok",
    "note": "generated 2026-12-10T00:12:09"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 130,
+   "ms": 294,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 86,
+   "ms": 144,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 703,
+  "ms": 579,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -110,43 +110,13 @@
   ],
   "runs": [
    {
-    "name": "events radar sweep",
-    "status": "completed",
-    "conclusion": "success",
-    "event": "schedule",
-    "branch": "main",
-    "at": "2026-12-10T00:12:48Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48437155325",
-    "state": "ok"
-   },
-   {
-    "name": "freshness",
-    "status": "completed",
-    "conclusion": "success",
-    "event": "schedule",
-    "branch": "main",
-    "at": "2026-12-10T04:59:57Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48476119372",
-    "state": "ok"
-   },
-   {
-    "name": "link watch",
-    "status": "completed",
-    "conclusion": "success",
-    "event": "schedule",
-    "branch": "main",
-    "at": "2026-12-10T01:04:50Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48445239231",
-    "state": "ok"
-   },
-   {
     "name": "pages build and deployment",
     "status": "completed",
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-10T05:25:20Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48479305233",
+    "at": "2026-12-11T01:42:25Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48692166702",
     "state": "ok"
    },
    {
@@ -155,8 +125,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-09T19:25:20Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48385630340",
+    "at": "2026-12-10T08:35:06Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48505958396",
     "state": "ok"
    },
    {
@@ -165,8 +135,8 @@
     "conclusion": "failure",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-10T05:23:33Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48479111891",
+    "at": "2026-12-11T01:39:59Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48691934628",
     "state": "failed"
    },
    {
@@ -175,8 +145,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-10T05:26:12Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48479111869",
+    "at": "2026-12-11T01:43:00Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/48691934567",
     "state": "ok"
    }
   ]
@@ -187,52 +157,52 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-04, 6 days old"
+    "text": "friday.html carries the newest week: 2026-12-04, 7 days old"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-09, 1 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-10, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-04, 6 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-04, 7 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-10, 0 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-10, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-10, 0 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-10, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-10, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-11, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-10, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-11, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-10, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-11, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-10, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-11, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 7 days old"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 8 days old"
    },
    {
     "state": "ok",
