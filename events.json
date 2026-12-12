@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-11T17:59:46Z",
+ "generated": "2026-12-12T09:25:45Z",
  "events": [
+  {
+   "at": "2026-12-12T09:25:45Z",
+   "what": "recognizer",
+   "from": "up",
+   "to": "down",
+   "detail": "no answer: <urlopen error [Errno -2] Name or service not known>"
+  },
+  {
+   "at": "2026-12-12T09:25:45Z",
+   "what": "site watch",
+   "from": "wrong",
+   "to": "down",
+   "detail": "recognizer down; failed workflows: site check"
+  },
   {
    "at": "2026-12-10T08:13:40Z",
    "what": "workflow site check",
