@@ -1,71 +1,8 @@
 {
-"generated": "2026-12-12T02:35:15+00:00",
+"generated": "2026-12-13T01:17:08+00:00",
 "artist_count": 704,
-"artists_with_events": 117,
+"artists_with_events": 115,
 "events": [
-{
-"date": "2026-12-12",
-"event": "Defected Sydney 2026",
-"venue": "ivy Sydney",
-"city": "Sydney",
-"region": "NSW",
-"url": "https://www.moshtix.com.au/v2/event/defected-sydney-2026/198268",
-"artist": "David Penn"
-},
-{
-"date": "2026-12-12",
-"event": "Nightvision x DJ Mag: JAZZY // Edinburgh - DAY PARTY",
-"venue": "The Pitt",
-"city": "Edinburgh",
-"region": "GB",
-"url": "https://www.universe.com/events/nightvision-x-dj-mag-jazzy-edinburgh-day-party-tickets-LVNY3S?ref=ticketmaster",
-"artist": "Jazzy"
-},
-{
-"date": "2026-12-12",
-"event": "JOHN SUMMIT - CTRL ESCAPE TOUR",
-"venue": "Los Angeles Memorial Coliseum",
-"city": "Los Angeles",
-"region": "CA",
-"url": "https://www.ticketmaster.com/john-summit-ctrl-escape-tour-los-angeles-california-12-12-2026/event/0A0064FFC2CDF6B7",
-"artist": "John Summit"
-},
-{
-"date": "2026-12-12",
-"event": "Rossi.",
-"venue": "The Church Nightclub",
-"city": "Denver",
-"region": "CO",
-"url": "https://www.ticketweb.com/event/rossi-the-church-nightclub-tickets/14395974",
-"artist": "Rossi."
-},
-{
-"date": "2026-12-12",
-"event": "SIDEPIECE - 12.12.26 @ The Bluestone - Columbus, OH",
-"venue": "Forum Columbus",
-"city": "Columbus",
-"region": "OH",
-"url": "https://www.universe.com/events/sidepiece-12-12-26-the-bluestone-columbus-oh-tickets-8PDZ6J?ref=ticketmaster",
-"artist": "SIDEPIECE"
-},
-{
-"date": "2026-12-12",
-"event": "Spilt Milk Canberra | 2026",
-"venue": "Exhibition Park In Canberra",
-"city": "Mitchell",
-"region": "ACT",
-"url": "https://www.moshtix.com.au/v2/event/spilt-milk-canberra-2026/198093",
-"artist": "Tobiahs"
-},
-{
-"date": "2026-12-12",
-"event": "Twin Diplomacy",
-"venue": "Ocean Resort Casino, HQ2 Nightclub and HQ2 Dayclub/Beachclub",
-"city": "Atlantic City",
-"region": "NJ",
-"url": "https://www.ticketweb.com/event/twin-diplomacy-ocean-casino-resort-tickets/14191274?REFERRAL_ID=tmfeed",
-"artist": "Twin Diplomacy"
-},
 {
 "date": "2026-12-13",
 "event": "Defected Byron Bay 2026",
@@ -2450,6 +2387,15 @@
 "region": "NL",
 "url": "https://www.ticketmaster.com.mx/midnight-generation-monterrey-27-05-2027/event/14006564BCD99119",
 "artist": "Midnight Generation"
+},
+{
+"date": "2027-05-29",
+"event": "Adriatique",
+"venue": "Festival Hall At Navy Pier",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzp3",
+"artist": "Adriatique"
 },
 {
 "date": "2027-05-29",
