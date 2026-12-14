@@ -1,35 +1,8 @@
 {
-"generated": "2026-12-13T01:17:08+00:00",
+"generated": "2026-12-14T01:05:26+00:00",
 "artist_count": 704,
-"artists_with_events": 115,
+"artists_with_events": 114,
 "events": [
-{
-"date": "2026-12-13",
-"event": "Defected Byron Bay 2026",
-"venue": "The Beach Hotel",
-"city": "Byron Bay",
-"region": "NSW",
-"url": "https://www.moshtix.com.au/v2/event/defected-byron-bay-2026/198282",
-"artist": "David Penn"
-},
-{
-"date": "2026-12-13",
-"event": "Fcukers",
-"venue": "The Timber Yard",
-"city": "Port Melbourne",
-"region": "VIC",
-"url": "https://www.moshtix.com.au/v2/event/fcukers/197502",
-"artist": "Fcukers"
-},
-{
-"date": "2026-12-13",
-"event": "Spilt Milk Gold Coast | 2026",
-"venue": "Gold Coast Sports and Leisure Centre",
-"city": "Carrara ",
-"region": "QLD",
-"url": "https://www.moshtix.com.au/v2/event/spilt-milk-gold-coast-2026/198097",
-"artist": "Tobiahs"
-},
 {
 "date": "2026-12-18",
 "event": "Fcukers",
