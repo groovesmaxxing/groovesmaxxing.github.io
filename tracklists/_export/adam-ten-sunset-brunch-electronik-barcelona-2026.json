@@ -5,12 +5,26 @@
  "set_title": "Adam Ten Sunset @ Brunch Electronik Barcelona 2026",
  "set_slug": "adam-ten-sunset-brunch-electronik-barcelona-2026",
  "page_url": "https://groovesmaxxing.com/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
- "rows": [],
+ "rows": [
+  {
+   "seconds": 1515,
+   "at": "25:15",
+   "artist": null,
+   "title": null,
+   "name": "ID - ID",
+   "named": false,
+   "track_id": "9257391e-e0ae-4132-a4cb-7dbaafb230a6",
+   "people": 1,
+   "sources": [
+    "placement"
+   ]
+  }
+ ],
  "diff": {
-  "agree": 0,
+  "agree": 1,
   "names_an_id_row": [],
   "differs": [],
   "new": [],
-  "page_only": 34
+  "page_only": 33
  }
 }
