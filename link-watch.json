@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T02:15:19Z",
+ "generated": "2026-12-14T02:10:08Z",
  "pages": 1205,
  "links": {
   "checkable": 17555,
@@ -9,9 +9,9 @@
    "soundcloud": 1539,
    "youtube": 1376
   },
-  "checked_within_recheck": 6992,
+  "checked_within_recheck": 6994,
   "asked_this_run": 700,
-  "unknown": 8449,
+  "unknown": 8527,
   "budget": 700,
   "recheck_days": 10
  },
@@ -65,7 +65,7 @@
     "/playlists"
    ],
    "page_count": 1,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-13T17:46:57Z"
   },
   {
@@ -78,7 +78,7 @@
     "/playlists"
    ],
    "page_count": 1,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-13T17:46:57Z"
   },
   {
@@ -130,7 +130,7 @@
     "/artists/gabe-cline"
    ],
    "page_count": 1,
-   "checked": "2026-11-17T19:20:39Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-23T15:25:25Z"
   }
  ],
@@ -172,7 +172,7 @@
     "/labels/realm"
    ],
    "page_count": 1,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-13T17:46:57Z"
   },
   {
@@ -756,7 +756,7 @@
     "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
@@ -1416,7 +1416,7 @@
     "/tracklists/ayybo-lollapalooza-chicago-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-29T17:03:34Z"
   },
   {
@@ -1626,7 +1626,7 @@
     "/upcoming"
    ],
    "page_count": 3,
-   "checked": "2026-11-17T19:20:39Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -1986,7 +1986,7 @@
     "/upcoming"
    ],
    "page_count": 3,
-   "checked": "2026-11-17T19:20:39Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-12-07T23:59:41Z"
   },
   {
@@ -2001,7 +2001,7 @@
     "/tracklists/ayybo-lollapalooza-chicago-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
@@ -2061,7 +2061,7 @@
     "/tracklists/ayybo-lollapalooza-chicago-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
@@ -2076,7 +2076,7 @@
     "/tracklists/ayybo-lollapalooza-chicago-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
@@ -2451,7 +2451,7 @@
     "/tracklists/luch-solomun-1-pacha-ibiza-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-16T20:39:31Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-31T15:51:03Z"
   },
   {
@@ -2928,7 +2928,7 @@
     "/tracklists/kevin-mckay-gu-radio-week-47"
    ],
    "page_count": 2,
-   "checked": "2026-11-17T19:20:39Z",
+   "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -3236,5 +3236,5 @@
    "href": "/calendar#e-seismic-2026"
   }
  ],
- "summary": "9 broken, 4 moved, 3125 read differently, 2 broken anchors, 6992 of 17555 links checked in the last 10 days"
+ "summary": "9 broken, 4 moved, 3125 read differently, 2 broken anchors, 6994 of 17555 links checked in the last 10 days"
 }
