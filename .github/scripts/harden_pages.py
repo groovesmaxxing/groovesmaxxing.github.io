@@ -31,8 +31,11 @@ FONT_PRELOAD = ['<link rel="preload" as="font" type="font/woff2" href="/fonts/po
                 '<link rel="preload" as="font" type="font/woff2" href="/fonts/jetbrainsmono-600-latin.woff2" crossorigin>']
 REFERRER = '<meta name="referrer" content="strict-origin-when-cross-origin">'
 
-# the player apis gmx-player.js and gmx-follow.js load as scripts
-SCRIPT_HOSTS = ['https://www.youtube.com', 'https://w.soundcloud.com']
+# the player apis gmx-player.js and gmx-follow.js load as scripts, then cloudflare web analytics (2026-12-15):
+# the cookieless beacon cloudflare injects at the edge loads from static.cloudflareinsights.com and reports
+# to cloudflareinsights.com (BEACON_CONNECT). without both, the beacon is blocked and web analytics reads 0
+SCRIPT_HOSTS = ['https://www.youtube.com', 'https://w.soundcloud.com', 'https://static.cloudflareinsights.com']
+BEACON_CONNECT = ['https://cloudflareinsights.com']
 # the embeds the pages frame
 FRAME_HOSTS = ['https://open.spotify.com', 'https://w.soundcloud.com', 'https://www.youtube-nocookie.com',
                'https://www.youtube.com', 'https://www.instagram.com', 'https://embed.beatport.com']
@@ -162,7 +165,7 @@ def policy(path, s):
         # one (the no inline handlers rule), so this only fires on a page that slipped past it
         print('WARN %s: inline handler allowed by hash' % path)
         scripts += ["'unsafe-hashes'"] + sorted(handlers)
-    connect = ["'self'"] + api_hosts() + (SCAN_CONNECT if scan or lab else []) + (LAB_STYLE if lab else [])
+    connect = ["'self'"] + api_hosts() + BEACON_CONNECT + (SCAN_CONNECT if scan or lab else []) + (LAB_STYLE if lab else [])
     media = ["'self'"] + (PLAYER_MEDIA if player_ok(path, ''.join(markup)) else [])
     if path.replace(chr(92), '/').startswith(('posts/', 'lab/')) or path.replace(chr(92), '/') == 'index.html':
         media += POSTS_MEDIA
