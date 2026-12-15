@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-14T01:05:26+00:00",
+"generated": "2026-12-15T06:47:13+00:00",
 "artist_count": 704,
-"artists_with_events": 114,
+"artists_with_events": 116,
 "events": [
 {
 "date": "2026-12-18",
@@ -832,6 +832,15 @@
 "artist": "Mousse T."
 },
 {
+"date": "2027-01-25",
+"event": "AO LIVE: Hayden James",
+"venue": "Melbourne Park",
+"city": "Melbourne",
+"region": "VIC",
+"url": "https://www.ticketmaster.com.au/ao-live-hayden-james-melbourne-25-01-2027/event/25006583DE511A0A",
+"artist": "Hayden James"
+},
+{
 "date": "2027-01-28",
 "event": "Infected Mushroom",
 "venue": "Brooklyn Bowl Philadelphia",
@@ -1355,6 +1364,15 @@
 },
 {
 "date": "2027-02-26",
+"event": "Bob Moses (Club Set) 21+",
+"venue": "The Shop - Seattle",
+"city": "Seattle",
+"region": "WA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7v4",
+"artist": "Bob Moses"
+},
+{
+"date": "2027-02-26",
 "event": "Beltran",
 "venue": "Echostage",
 "city": "Washington",
@@ -1814,6 +1832,15 @@
 },
 {
 "date": "2027-03-26",
+"event": "The Martinez Brothers present ORBITA",
+"venue": "O2 Academy Brixton",
+"city": "London",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/the-martinez-brothers-present-orbita-london-26-03-2027/event/3E0065843520F110",
+"artist": "The Martinez Brothers"
+},
+{
+"date": "2027-03-26",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
@@ -1850,11 +1877,11 @@
 },
 {
 "date": "2027-03-27",
-"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
+"event": "Tecate Pal Norte 2027 General Plus Sábado",
 "venue": "Parque Fundidora",
 "city": "Monterrey",
 "region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
+"url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-plus-monterrey-27-03-2027/event/1400655CBD3FB06E",
 "artist": "Luch"
 },
 {
@@ -1886,20 +1913,20 @@
 },
 {
 "date": "2027-03-27",
+"event": "Tecate Pal Norte 2027 General Plus Sábado",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-plus-monterrey-27-03-2027/event/1400655CBD3FB06E",
+"artist": "SOFI TUKKER"
+},
+{
+"date": "2027-03-27",
 "event": "Ultra Music Festival",
 "venue": "FPL Solar Amphitheater at Bayfront Park",
 "city": "Miami",
 "region": "FL",
 "url": "https://on.fgtix.com/trk/DDCK",
-"artist": "SOFI TUKKER"
-},
-{
-"date": "2027-03-27",
-"event": "Abono Ascendente 2 Días, Sábado y Domingo Tecate Pal Norte 2027",
-"venue": "Parque Fundidora",
-"city": "Monterrey",
-"region": "NL",
-"url": "https://www.ticketmaster.com.mx/abono-ascendente-2-dias-sabado-y-monterrey-27-03-2027/event/14006566C436F8DE",
 "artist": "SOFI TUKKER"
 },
 {
@@ -1928,6 +1955,15 @@
 "region": "FL",
 "url": "https://on.fgtix.com/trk/DDCK",
 "artist": "Dom Dolla"
+},
+{
+"date": "2027-03-28",
+"event": "Tecate Pal Norte 2027 General Plus domingo",
+"venue": "Parque Fundidora",
+"city": "Monterrey",
+"region": "NL",
+"url": "https://www.ticketmaster.com.mx/tecate-pal-norte-2027-general-plus-monterrey-28-03-2027/event/1400655CBD40B070",
+"artist": "HUGEL"
 },
 {
 "date": "2027-03-28",
@@ -2845,6 +2881,15 @@
 "city": "London",
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/purple-disco-machine-london-20-11-2027/event/3E0065748C0B26E1",
+"artist": "Purple Disco Machine"
+},
+{
+"date": "2027-11-24",
+"event": "Purple Disco Machine | Premium Seats",
+"venue": "AFAS Live Loge",
+"city": "Amsterdam",
+"region": "NL",
+"url": "https://www.ticketmaster.nl/event/purple-disco-machine-%7C-premium-seats-tickets/1357130806?language=en-us",
 "artist": "Purple Disco Machine"
 },
 {
