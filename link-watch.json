@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-14T02:10:08Z",
+ "generated": "2026-12-15T07:55:03Z",
  "pages": 1205,
  "links": {
-  "checkable": 17555,
+  "checkable": 17551,
   "by_kind": {
-   "other": 8221,
-   "spotify": 6419,
+   "other": 8223,
+   "spotify": 6413,
    "soundcloud": 1539,
    "youtube": 1376
   },
-  "checked_within_recheck": 6994,
+  "checked_within_recheck": 6992,
   "asked_this_run": 700,
-  "unknown": 8527,
+  "unknown": 8532,
   "budget": 700,
   "recheck_days": 10
  },
@@ -159,8 +159,21 @@
     "/artists/maribou-state"
    ],
    "page_count": 1,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-15T07:55:03Z",
    "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
+   "url": "https://kuko.live/",
+   "kind": "other",
+   "code": 200,
+   "note": "lands on entercatharsis.com",
+   "title": null,
+   "pages": [
+    "/artists/kuko"
+   ],
+   "page_count": 1,
+   "checked": "2026-12-15T07:55:03Z",
+   "first_seen": "2026-12-15T07:55:03Z"
   },
   {
    "url": "https://realm-records.com",
@@ -552,22 +565,6 @@
    "first_seen": "2026-11-22T18:00:13Z"
   },
   {
-   "url": "https://open.spotify.com/track/1J3C8kdqUckBrTtgttm0AA",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Relax My Eyes",
-   "pages": [
-    "/tracklists/anotr-burning-man-mayan-warrior-2025",
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2024",
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/belters-only-creamfields-arc-stage-2024"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1gWJZZoUzScXlKgXEKuxFr",
    "kind": "spotify",
    "code": 200,
@@ -614,22 +611,6 @@
    "page_count": 4,
    "checked": "2026-12-07T23:59:41Z",
    "first_seen": "2026-12-07T23:59:41Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/2gyyB70dNaYPD5yKWCpOlV",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Backtrack Blow Up - Max Styler Remix",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/chris-lorenzo-day-trip-festival-2025",
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
-    "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
   },
   {
    "url": "https://open.spotify.com/track/3ISqUJgszdv0r51jRBM2aZ",
@@ -1120,6 +1101,21 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
+   "url": "https://open.spotify.com/track/1I1J5PKyYma6QjBQTpQnNM",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Feelings",
+   "pages": [
+    "/friday",
+    "/tracklists/daniel-dash-play-and-tonic-radio-show-121",
+    "/tracklists/purple-disco-machine-purple-disco-tales-november-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-15T07:55:03Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
    "url": "https://open.spotify.com/track/1JrHF4m9tdRi3Nuc3eYxqn",
    "kind": "spotify",
    "code": 200,
@@ -1330,36 +1326,6 @@
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
-   "url": "https://open.spotify.com/track/2i1aetB4r2OfsJ73ZC86dh",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Legacy (Assanssan)",
-   "pages": [
-    "/friday",
-    "/tracklists/brunello-portola-music-festival-2026",
-    "/upcoming"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-06T18:50:46Z",
-   "first_seen": "2026-12-06T18:50:46Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/2pGybTaIPRo3IHjqXnVAkV",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Hyper",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/anyma-atomium-brussels-2025",
-    "/tracklists/anyma-b2b-solomun-ultra-music-festival-miami-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/2t7OYbIy8VAKophB8wJpN3",
    "kind": "spotify",
    "code": 200,
@@ -1420,36 +1386,6 @@
    "first_seen": "2026-10-29T17:03:34Z"
   },
   {
-   "url": "https://open.spotify.com/track/3GtXtj09UJEbBpAk9KNwpa",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "System Overload",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/anyma-atomium-brussels-2025",
-    "/tracklists/anyma-tomorrowland-weekend-two-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/3Kwj07sN1wdzlRNMU8rNX0",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "How You Feel (Ft. Leven Kali)",
-   "pages": [
-    "/tracklists/anotr-burning-man-mayan-warrior-2025",
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2024",
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/3S7PIQ273n5Yx7e6d6n2Jj",
    "kind": "spotify",
    "code": 200,
@@ -1463,21 +1399,6 @@
    "page_count": 3,
    "checked": "2026-12-08T22:03:03Z",
    "first_seen": "2026-12-08T22:03:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/3kFGYfnYWraDZ8iAWx45QR",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "London's On Fire",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/chris-lorenzo-day-trip-festival-2025",
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-12-03T12:51:01Z"
   },
   {
    "url": "https://open.spotify.com/track/3pCnL6BOtSueW8XaF63gDN",
@@ -1553,21 +1474,6 @@
    "page_count": 3,
    "checked": "2026-11-21T17:45:35Z",
    "first_seen": "2026-11-21T17:45:35Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/4A56h4B9xUuMMXoKuj18HT",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Edge of Desire",
-   "pages": [
-    "/tracklists/anotr-burning-man-mayan-warrior-2025",
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/hugel-b2b-bob-sinclar-hi-ibiza-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
   },
   {
    "url": "https://open.spotify.com/track/4DbMsA1xfyIJ1aDeoaw0fa",
@@ -1702,21 +1608,6 @@
    ],
    "page_count": 3,
    "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/5O3BBu1w4gfT0vsLPN3bfW",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Front 2 Back",
-   "pages": [
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/layton-giordani-space-miami-2025",
-    "/tracklists/solardo-creamfields-halo-stage-2025"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1900,21 +1791,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/73nYQgfeifQwPcBcsk20V7",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Esa Chiquita",
-   "pages": [
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/brunello-lightning-in-a-bottle-2026",
-    "/tracklists/hot-since-82-ade-the-loft-amsterdam-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
    "url": "https://open.spotify.com/track/76Lq3l4TEzt2javAjXezAr",
    "kind": "spotify",
    "code": 200,
@@ -2046,7 +1922,7 @@
     "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-15T07:55:03Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2301,7 +2177,7 @@
     "/tracklists/anyma-b2b-solomun-ultra-music-festival-miami-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-15T07:55:03Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2391,7 +2267,7 @@
     "/tracklists/hot-since-82-ade-the-loft-amsterdam-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-15T07:55:03Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -2876,20 +2752,6 @@
    "first_seen": "2026-11-23T22:12:25Z"
   },
   {
-   "url": "https://open.spotify.com/track/0XP1Nhp81D49371U34enxJ",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "My Beat - Original Mix",
-   "pages": [
-    "/tracklists/anotr-burning-man-mayan-warrior-2025",
-    "/tracklists/michael-bibi-one-life-london-2024"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0ZnPwJf5MAd4gfLrc4Lztz",
    "kind": "spotify",
    "code": 200,
@@ -3002,20 +2864,6 @@
    "first_seen": "2026-11-23T22:12:25Z"
   },
   {
-   "url": "https://open.spotify.com/track/0mZ4AZbfdgf4hvOgeHngX6",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Sound of You (ft TEED)",
-   "pages": [
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/purple-disco-machine-defected-radio-show-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0ogMAJY01QhnEZC1CgwR5P",
    "kind": "spotify",
    "code": 200,
@@ -3056,20 +2904,6 @@
    "page_count": 2,
    "checked": "2026-11-21T17:45:35Z",
    "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1Bh7WlqOEY5uozhDO4o5c1",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "HIDE",
-   "pages": [
-    "/tracklists/adam-sellouk-abstract-festival-2025",
-    "/tracklists/anyma-atomium-brussels-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
-   "first_seen": "2026-11-18T19:00:26Z"
   },
   {
    "url": "https://open.spotify.com/track/1CM0kiqrtCSHClFjTccTOb",
@@ -3224,17 +3058,176 @@
    "page_count": 2,
    "checked": "2026-12-11T03:47:54Z",
    "first_seen": "2026-12-12T03:40:44Z"
-  }
- ],
- "anchors_broken": [
-  {
-   "page": "/events.html",
-   "href": "/calendar#e-edc-orlando-2026"
   },
   {
-   "page": "/events.html",
-   "href": "/calendar#e-seismic-2026"
+   "url": "https://open.spotify.com/track/1PjydXKswaCmzLdORc1X29",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Zero Azucar",
+   "pages": [
+    "/tracklists/franky-rizardo-coachella-2026",
+    "/tracklists/franky-rizardo-flow-superclub-peru-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1QH3YI2AsxNFo5T8RUkXb7",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Moving Blind - Gorgon City Remix",
+   "pages": [
+    "/tracklists/dom-dolla-allianz-stadium-sydney-2025",
+    "/tracklists/dom-dolla-creamfields-steel-yard-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-21T17:45:35Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1SB3vBA3V37paKqQ4BfLVn",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Sweet Boy",
+   "pages": [
+    "/tracklists/camelphat-pacha-yacht-party-ibiza-2025",
+    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-29T18:50:49Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1TtkiapicAnn1NxK2aARnp",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Flex",
+   "pages": [
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-13T02:15:19Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "People 2 Dance",
+   "pages": [
+    "/tracklists/hot-since-82-ade-the-loft-amsterdam-2026",
+    "/tracklists/toman-flow-club-space-miami-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1aBVDx9VjyLEk8rz8pezru",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Gets Like That",
+   "pages": [
+    "/tracklists/max-dean-b2b-luke-dean-kappa-futurfestival-turin-2026",
+    "/tracklists/max-dean-creamfields-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-23T22:12:25Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1bRrHfV2axCZPTP3RktAwC",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Between Us",
+   "pages": [
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1dODQqLzbfB6IHNirEhfv1",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Guacamole",
+   "pages": [
+    "/tracklists/toman-flow-club-space-miami-2026",
+    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1jaivxBi9KxgPRbpZy5X0I",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Powerless (feat. Maximillian)",
+   "pages": [
+    "/friday",
+    "/tracklists/gorgon-city-reframe-studios-outdoors-los-angeles-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-14T02:10:08Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1l4Zm4eLyXdLQxiTXRAx4z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Loco",
+   "pages": [
+    "/friday",
+    "/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-05T18:55:34Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Victory Lap",
+   "pages": [
+    "/tracklists/sammy-virji-asia-tour-zerotokyo-2025",
+    "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-25T20:08:22Z",
+   "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1mWfO6Uc1yMiX1VENDNVRt",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Party All The Time - Tocadisco's Bombenalarm Remix",
+   "pages": [
+    "/tracklists/josh-baker-awakenings-festival-hilvarenbeek-2026",
+    "/tracklists/prospa-b2b-josh-baker-you-me-parc-del-forum-barcelona-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-23T22:12:25Z",
+   "first_seen": "2026-12-15T07:55:03Z"
   }
  ],
- "summary": "9 broken, 4 moved, 3125 read differently, 2 broken anchors, 6994 of 17555 links checked in the last 10 days"
+ "anchors_broken": [],
+ "summary": "9 broken, 5 moved, 3031 read differently, 0 broken anchors, 6992 of 17551 links checked in the last 10 days"
 }
