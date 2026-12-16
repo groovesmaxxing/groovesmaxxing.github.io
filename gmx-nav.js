@@ -283,6 +283,8 @@ function regSW(){
 function mount(){
   if(document.querySelector('meta[http-equiv="refresh"]'))return;
   buildTabs();buildFab();watchNow();loadAccount();watchHdr();regSW();
+  /* service names in links become logos (2026-12-16). its own file, so the marks are fetched once and cached */
+  var lg=document.createElement('script');lg.src='/gmx-logos.js?v=1';lg.defer=true;document.head.appendChild(lg);
 }
 if(document.body)mount();else document.addEventListener('DOMContentLoaded',mount);
 window.gmxQuick={open:open,close:close};
