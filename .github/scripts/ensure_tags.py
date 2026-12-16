@@ -42,6 +42,8 @@ T = {
     'hub_art_js': '<script src="/gmx-hub-art.js?v=3" defer></script>',
     # the artists list with faces (2026-12-16): a still from each artist's own page in the row's disc
     'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
+    # the labels list with pictures (2026-12-16): stills of each label's roster behind its row
+    'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
@@ -578,6 +580,17 @@ def issue_nav():
             changed += 1
     return changed
 n += artists_dir()
+# the labels list (2026-12-16): the script that puts roster stills behind each row. the page is written on the
+# laptop, so the tag is put back after every render.
+def labels_dir(path='labels.html'):
+    try: s = open(path, encoding='utf-8').read()
+    except OSError: return False
+    if T['labels_art_js'] in s or '</body>' not in s: return False
+    s = re.sub(r'\n?<script src="/gmx-labels-art\.js[^"]*" defer></script>', '', s)
+    s = s.replace('</body>', T['labels_art_js'] + '\n</body>', 1)
+    open(path, 'w', encoding='utf-8').write(s)
+    return True
+n += labels_dir()
 n += footer_links()
 n += issue_nav()
 # the "more" expander (2026-10-14): on every page, so a data-more attribute works wherever it lands
