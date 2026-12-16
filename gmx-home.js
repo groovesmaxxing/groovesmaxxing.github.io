@@ -32,13 +32,30 @@ if(ul)fetch('/tracklists/').then(function(r){return r.ok?r.text():''}).then(func
     var li=el('li'),a=el('a','tlc'),ph=el('span','ph'),img=new Image(),meta=el('span','meta'),ct=el('span','ct');
     var ar=el('span','ar',x.artist),evn=el('span','ev',x.ev);
     a.href='/tracklists/'+x.slug;a.setAttribute('aria-label',x.artist+(x.ev?', '+x.ev:''));
-    img.alt='';img.width=1200;img.height=630;img.decoding='async';img.loading='lazy';img.src='/og/tracklists/'+x.slug+'.jpg';
+    img.alt='';img.width=1200;img.height=630;img.decoding='async';img.loading='lazy';x.img=img;x.ph=ph;img.src='/og/tracklists/'+x.slug+'.jpg';
     ar.setAttribute('translate','no');evn.setAttribute('translate','no');
     ct.appendChild(el('span','',x.cnt));ct.appendChild(el('b','',x.when));
     ph.appendChild(img);meta.appendChild(ar);meta.appendChild(evn);meta.appendChild(ct);a.appendChild(ph);a.appendChild(meta);li.appendChild(a);
     ul.insertBefore(li,fb);
   });
   if(fb)fb.parentNode.removeChild(fb);
+  /* the set's own video still in place of the type-only share card, when the page has a video (tracklist-art.json,
+     built from the pages). a set with no video, or a still that will not load, keeps the share card */
+  fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).then(function(j){
+    var yt=(j&&j.yt)||{};
+    rows.forEach(function(x){
+      var id=yt[x.slug];if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return;
+      var pic=new Image(),base='https://i.ytimg.com/vi/'+id+'/',small=false;
+      pic.alt='';pic.decoding='async';pic.width=1280;pic.height=720;
+      pic.onload=function(){
+        /* youtube answers a missing big still with a 120px grey card: take the small one that always exists */
+        if(pic.naturalWidth<=120&&!small){small=true;pic.src=base+'mqdefault.jpg';return}
+        if(pic.naturalWidth<=120)return;
+        x.ph.classList.add('still');x.ph.replaceChild(pic,x.img);
+      };
+      pic.src=base+'maxresdefault.jpg';
+    });
+  }).catch(function(){});
 }).catch(function(){if(tl)tl.classList.add('failed')});
 
 /* open ids: the three newest sets with rows still unnamed, from open-ids.json (big, so only when the block nears the screen) */
