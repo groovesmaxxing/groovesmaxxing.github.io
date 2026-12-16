@@ -13,7 +13,7 @@ import glob, json, os, re, sys
 from datetime import date
 
 urls = ['/', '/scan', '/more', '/search', '/sets', '/artists', '/events', '/radio', '/crate', '/upcoming', '/open-ids', '/tracklists/',
-        '/gmx-nav.js?v=53', '/gmx-lang.js?v=25', '/gmx-nav.css?v=22', '/gmx-sheet.js?v=5', '/gmx-sheet.css?v=4','/gmx-player.js?v=1', '/gmx-player.css?v=3', '/gmx-motion.js?v=4', '/gmx-motion.css?v=3',
+        '/gmx-nav.js?v=54', '/gmx-lang.js?v=25', '/gmx-nav.css?v=22', '/gmx-sheet.js?v=5', '/gmx-sheet.css?v=4','/gmx-player.js?v=1', '/gmx-player.css?v=3', '/gmx-motion.js?v=4', '/gmx-motion.css?v=3',
         '/gmx-refresh.js?v=1', '/gmx-scan.js?v=14', '/gmx-clips.js', '/gmx-sets.js?v=2', '/gmx-follow.js?v=2', '/gmx-crate.js?v=1', '/gmx-upcoming.js?v=6','/gmx-profile.css?v=4', '/gmx-label.css?v=3',
         '/gmx-capture-worklet.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon.svg',
         '/sets-index.json', '/set-tags.json', '/search-index.json', '/artists-index.json', '/radar-denver.json', '/names-index.json', '/related-index.json', '/gmx-related.js?v=3', '/tracks-index.json', '/open-ids.json']
@@ -26,7 +26,7 @@ urls += ['/' + f.replace(os.sep, '/') for f in sorted(glob.glob('media/covers/mo
 # the font css only: the 5 latin files the site draws are in the sw.js SHELL, other subsets are saved when a page first uses one
 urls += ['/gmx-fonts.css?v=3']
 urls += ['/gmx-home.js?v=3']   # the home page script (home v2, 2026-12-10)
-urls += ['/gmx-hub-art.js?v=3', '/tracklist-art.json', '/gmx-artists-art.js?v=1', '/gmx-labels-art.js?v=1', '/gmx-venues-art.js?v=1']   # the tracklists hub picture cards and the stills map (2026-12-16)
+urls += ['/gmx-hub-art.js?v=3', '/tracklist-art.json', '/gmx-artists-art.js?v=1', '/gmx-labels-art.js?v=1', '/gmx-venues-art.js?v=1', '/gmx-logos.js?v=1']   # the tracklists hub picture cards and the stills map (2026-12-16)
 # what the precached pages load that was missing (web review 2026-11-09): the events radar's tour list, the
 # october overlay on the home page, the spanish words for a visitor who picked es
 urls += ['/radar-events.json', '/gmx-spooky.js?v=6', '/gmx-lang-es.js?v=25']
