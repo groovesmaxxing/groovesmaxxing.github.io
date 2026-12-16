@@ -92,16 +92,43 @@ def profile_stills(folder='artists'):
     return out
 
 
+ROSTER_LINK = re.compile(r'href="/artists/([a-z0-9-]+)"')
+
+
+def label_stills(profiles, folder='labels', most=4):
+    """up to four stills for each label page, keyed by the label slug: the stills of the first artists its
+    page names who have one, in the page's own order. a label has no picture of its own, so its row on the
+    labels list shows who is on it. a label naming nobody with a still is left out and keeps a name card."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(folder, '*.html'))):
+        slug = os.path.basename(path)[:-5]
+        if slug == 'index':
+            continue
+        with open(path, encoding='utf-8') as f:
+            src = f.read()
+        ids = []
+        for a in ROSTER_LINK.findall(src[src.find('<body'):]):
+            i = profiles.get(a)
+            if i and i not in ids:
+                ids.append(i)
+            if len(ids) == most:
+                break
+        if ids:
+            out[slug] = ids
+    return out
+
+
 if __name__ == '__main__':
     art = build()
     borrowed = artist_stills(art)
     profiles = profile_stills()
+    labels = label_stills(profiles)
     old = None
     if os.path.isfile('tracklist-art.json'):
         with open('tracklist-art.json', encoding='utf-8') as f:
             old = json.load(f)
-    if not old or old.get('yt') != art or old.get('artist') != borrowed or old.get('page') != profiles:   # the date only moves when a still does, so a quiet push changes nothing
+    if not old or old.get('yt') != art or old.get('artist') != borrowed or old.get('page') != profiles or old.get('label') != labels:   # the date only moves when a still does, so a quiet push changes nothing
         with open('tracklist-art.json', 'w', encoding='utf-8', newline='\n') as f:
-            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles}, f, ensure_ascii=False, separators=(',', ':'))
+            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles, 'label': labels}, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
-    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a still' % (len(art), len(borrowed), len(profiles)))
+    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a still, %d labels with roster stills' % (len(art), len(borrowed), len(profiles), len(labels)))
