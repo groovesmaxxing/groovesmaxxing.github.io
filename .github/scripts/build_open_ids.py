@@ -15,6 +15,14 @@ for m in re.finditer(r'<a class="hrow" href="([^"]+)">.*?<td class="ct">(.*?)</t
     order.append(slug); when[slug] = text(dt.group(1) if dt else '')
 rank = {s: i for i, s in enumerate(order)}
 
+# the picture on each set's card (G-MO 2026-12-16: pictures, not only words). tracklist-art.json is written by
+# build_tracklist_art.py, which runs before this script. missing or unreadable, the cards carry no picture.
+try:
+    _art = json.load(open('tracklist-art.json', encoding='utf-8'))
+    ART = dict(_art.get('artist') or {}, **(_art.get('yt') or {}))
+except (OSError, ValueError):
+    ART = {}
+
 sets = []
 for f in sorted(glob.glob('tracklists/*.html')):
     if f.endswith('/index.html'): continue
@@ -43,6 +51,8 @@ for f in sorted(glob.glob('tracklists/*.html')):
     if not open_rows: continue
     entry = {'slug': slug, 'u': '/tracklists/' + slug, 'h1': h1, 'where': where, 'when': when.get(slug, ''), 'src': src, 'total': total, 'open': open_rows}
     if yt: entry['yt'] = yt.group(1)
+    still = (yt.group(1) if yt else None) or ART.get(slug)   # the set's own video still, else one from the artist's page
+    if still: entry['still'] = still
     sets.append(entry)
 sets.sort(key=lambda e: (rank.get(e['slug'], 10**6), e['slug']))
 count = sum(len(e['open']) for e in sets)
@@ -64,8 +74,9 @@ def block(e):
         (' id="%s-t%s"' % (esc(e['slug']), esc(r['tn']))) if r['tn'] and not re.search(r'\s', r['tn']) else '',
         ('<a href="%s" target="_blank" rel="noopener" aria-label="play %s from %s">%s ↗</a>' % (esc(r['l']), esc(e['h1']), esc(r['at']), esc(r['at']))) if r.get('l') else esc(r['at']),
         esc(r['tn']), ('<i>%s</i>' % esc(r['note'])) if r['note'] else '') for r in e['open'])
-    return '<section class="oset" id="%s"><div class="oh"><a class="nm" href="%s">%s</a><span class="wh">%s%s</span><span class="ct">%d open <small>of %d</small></span></div>%s</section>' % (
-        esc(e['slug']), esc(e['u']), esc(e['h1']), esc(e['where']), (' · ' + esc(e['when'])) if e['when'] else '', len(e['open']), e['total'], rows)
+    ph = ('<a class="ph" href="%s" tabindex="-1" aria-hidden="true"><img src="https://i.ytimg.com/vi/%s/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></a>' % (esc(e['u']), esc(e['still']))) if e.get('still') else ''
+    return '<section class="oset" id="%s"><div class="oh%s">%s<a class="nm" href="%s">%s</a><span class="wh">%s%s</span><span class="ct">%d open <small>of %d</small></span></div><div class="orows">%s</div></section>' % (
+        esc(e['slug']), '' if ph else ' nop', ph, esc(e['u']), esc(e['h1']), esc(e['where']), (' · ' + esc(e['when'])) if e['when'] else '', len(e['open']), e['total'], rows)
 
 def between(page, start, end, body):
     a, b = page.find(start), page.find(end)
