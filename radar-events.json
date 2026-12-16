@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-15T06:47:13+00:00",
-"artist_count": 704,
+"generated": "2026-12-16T04:25:39+00:00",
+"artist_count": 705,
 "artists_with_events": 116,
 "events": [
 {
@@ -11,6 +11,15 @@
 "region": "NY",
 "url": "https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F",
 "artist": "Fcukers"
+},
+{
+"date": "2026-12-18",
+"event": "GENESI (21+)",
+"venue": "1015 Folsom",
+"city": "San Francisco",
+"region": "CA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9",
+"artist": "GENESI"
 },
 {
 "date": "2026-12-18",
@@ -119,6 +128,15 @@
 "region": "DC",
 "url": "https://www.ticketmaster.com/chris-lake-nyw-washington-district-of-columbia-12-26-2026/event/1500654E93FD5090",
 "artist": "Chris Lake"
+},
+{
+"date": "2026-12-26",
+"event": "Green Velvet (18+ Event)",
+"venue": "Radius - Chicago",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkkC4",
+"artist": "Green Velvet"
 },
 {
 "date": "2026-12-26",
@@ -383,6 +401,15 @@
 },
 {
 "date": "2026-12-31",
+"event": "D.O.D. (Ages 18 & Over w/ Valid Government ID)",
+"venue": "Radius - Chicago",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAok",
+"artist": "D.O.D"
+},
+{
+"date": "2026-12-31",
 "event": "Dom Dolla",
 "venue": "Factory Town",
 "city": "Miami",
@@ -608,6 +635,15 @@
 },
 {
 "date": "2027-01-02",
+"event": "Odd Mob (18 and Over with Valid Government ID)",
+"venue": "Radius - Chicago",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkAC9",
+"artist": "Odd Mob"
+},
+{
+"date": "2027-01-02",
 "event": "Polo and Pan",
 "venue": "Berhta",
 "city": "Washington",
@@ -830,15 +866,6 @@
 "region": "VIC",
 "url": "https://www.moshtix.com.au/v2/event/tmrw-music-one-hit-pres-brighter-daze-melbourne/201293",
 "artist": "Mousse T."
-},
-{
-"date": "2027-01-25",
-"event": "AO LIVE: Hayden James",
-"venue": "Melbourne Park",
-"city": "Melbourne",
-"region": "VIC",
-"url": "https://www.ticketmaster.com.au/ao-live-hayden-james-melbourne-25-01-2027/event/25006583DE511A0A",
-"artist": "Hayden James"
 },
 {
 "date": "2027-01-28",
@@ -1631,6 +1658,15 @@
 "region": "QC",
 "url": "https://www.universe.com/events/j-worra-tickets-W1Y920?ref=ticketmaster",
 "artist": "J. Worra"
+},
+{
+"date": "2027-03-13",
+"event": "Matroda",
+"venue": "LIV Nightclub Miami",
+"city": "Miami Beach",
+"region": "FL",
+"url": "https://www.ticketweb.com/event/matroda-liv-nightclub-miami-tickets/15117033",
+"artist": "Matroda"
 },
 {
 "date": "2027-03-17",
