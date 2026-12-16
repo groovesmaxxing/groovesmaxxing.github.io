@@ -68,15 +68,40 @@ def artist_stills(have, hub='tracklists/index.html', folder='artists'):
     return out
 
 
+# a still chosen by eye for an artist whose page leads with one that does not show them
+PROFILE_PICK = {
+    'lp-giobbi': '7W3RGzD1o_k',
+}
+
+
+def profile_stills(folder='artists'):
+    """the first video still on each artist page, keyed by the artist slug: the picture next to a followed
+    artist in the crate. a page with no still is left out and the crate draws the rings."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(folder, '*.html'))):
+        slug = os.path.basename(path)[:-5]
+        if slug == 'index':
+            continue
+        if slug in PROFILE_PICK:
+            out[slug] = PROFILE_PICK[slug]
+            continue
+        with open(path, encoding='utf-8') as f:
+            m = STILL.search(f.read())
+        if m:
+            out[slug] = m.group(1)
+    return out
+
+
 if __name__ == '__main__':
     art = build()
     borrowed = artist_stills(art)
+    profiles = profile_stills()
     old = None
     if os.path.isfile('tracklist-art.json'):
         with open('tracklist-art.json', encoding='utf-8') as f:
             old = json.load(f)
-    if not old or old.get('yt') != art or old.get('artist') != borrowed:   # the date only moves when a still does, so a quiet push changes nothing
+    if not old or old.get('yt') != art or old.get('artist') != borrowed or old.get('page') != profiles:   # the date only moves when a still does, so a quiet push changes nothing
         with open('tracklist-art.json', 'w', encoding='utf-8', newline='\n') as f:
-            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed}, f, ensure_ascii=False, separators=(',', ':'))
+            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles}, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
-    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page' % (len(art), len(borrowed)))
+    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a still' % (len(art), len(borrowed), len(profiles)))
