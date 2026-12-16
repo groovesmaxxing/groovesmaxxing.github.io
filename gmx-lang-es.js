@@ -202,6 +202,8 @@ words:{
 /* dropping soon (2026-11-05): the sample pill and its beatport player */
 'sample':'muestra',
 'beatport sample':'muestra de beatport',
+/* dropping soon, picture first (2026-12-15): the words the logo buttons and the dot say to a screen reader */
+'pre-order on beatport':'preventa en beatport','listen on apple music':'escúchalo en apple music','the announcement on instagram':'el anuncio en instagram','heavy rotation artist':'artista en heavy rotation',
 'label tba':'disquera por anunciar','various artists':'varios artistas','album':'álbum',
 'soonest first. a release stays here through the weekend after its day, then moves to released on monday.':'lo más próximo primero. un lanzamiento se queda aquí hasta el fin de semana después de su día, luego pasa a ya salieron el lunes.',
 'out now, newest first, the last 3 months. tap through and listen.':'ya salieron, lo más nuevo primero, los últimos 3 meses. toca y escucha.',
