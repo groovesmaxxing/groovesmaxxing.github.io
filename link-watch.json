@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-15T07:55:03Z",
- "pages": 1205,
+ "generated": "2026-12-16T04:50:45Z",
+ "pages": 1207,
  "links": {
-  "checkable": 17551,
+  "checkable": 17746,
   "by_kind": {
-   "other": 8223,
-   "spotify": 6413,
-   "soundcloud": 1539,
-   "youtube": 1376
+   "other": 8399,
+   "spotify": 6420,
+   "soundcloud": 1550,
+   "youtube": 1377
   },
   "checked_within_recheck": 6992,
   "asked_this_run": 700,
-  "unknown": 8532,
+  "unknown": 8544,
   "budget": 700,
   "recheck_days": 10
  },
@@ -121,6 +121,19 @@
    "first_seen": "2026-11-05T18:15:14Z"
   },
   {
+   "url": "https://www.youtube.com/@camelphat3734",
+   "kind": "other",
+   "code": 404,
+   "note": null,
+   "title": null,
+   "pages": [
+    "/artists/camelphat"
+   ],
+   "page_count": 1,
+   "checked": "2026-12-16T04:50:45Z",
+   "first_seen": "2026-12-16T04:50:45Z"
+  },
+  {
    "url": "https://www.youtube.com/@gabrl_music",
    "kind": "other",
    "code": 404,
@@ -132,6 +145,32 @@
    "page_count": 1,
    "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-23T15:25:25Z"
+  },
+  {
+   "url": "https://www.youtube.com/@tcts8537",
+   "kind": "other",
+   "code": 404,
+   "note": null,
+   "title": null,
+   "pages": [
+    "/artists/tcts"
+   ],
+   "page_count": 1,
+   "checked": "2026-12-16T04:50:45Z",
+   "first_seen": "2026-12-16T04:50:45Z"
+  },
+  {
+   "url": "https://www.youtube.com/@yamagucci3835",
+   "kind": "other",
+   "code": 404,
+   "note": null,
+   "title": null,
+   "pages": [
+    "/artists/yamagucci"
+   ],
+   "page_count": 1,
+   "checked": "2026-12-16T04:50:45Z",
+   "first_seen": "2026-12-16T04:50:45Z"
   }
  ],
  "moved": [
@@ -1262,7 +1301,7 @@
     "/tracklists/pawsa-pawsa-in-the-park-gunnersbury-park-london-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
@@ -1337,7 +1376,7 @@
     "/tracklists/pete-tong-creamfields-steel-yard-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
@@ -1412,7 +1451,7 @@
     "/tracklists/layton-giordani-space-miami-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1847,7 +1886,7 @@
     "/tracklists/dom-dolla-allianz-stadium-sydney-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1892,7 +1931,7 @@
     "/tracklists/anyma-tomorrowland-weekend-two-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2342,7 +2381,7 @@
     "/tracklists/pete-tong-creamfields-steel-yard-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
@@ -2594,7 +2633,7 @@
     "/tracklists/dom-dolla-creamfields-steel-yard-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2650,7 +2689,7 @@
     "/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026"
    ],
    "page_count": 2,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -2664,7 +2703,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
@@ -2678,7 +2717,7 @@
     "/tracklists/anyma-b2b-solomun-ultra-music-festival-miami-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2916,7 +2955,7 @@
     "/tracklists/black-coffee-mayan-warrior-burning-man-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-19T19:08:14Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
@@ -3014,7 +3053,7 @@
     "/tracklists/anyma-b2b-solomun-ultra-music-festival-miami-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-18T19:00:26Z",
+   "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-12-12T03:40:44Z"
   },
   {
@@ -3229,5 +3268,5 @@
   }
  ],
  "anchors_broken": [],
- "summary": "9 broken, 5 moved, 3031 read differently, 0 broken anchors, 6992 of 17551 links checked in the last 10 days"
+ "summary": "12 broken, 5 moved, 3036 read differently, 0 broken anchors, 6992 of 17746 links checked in the last 10 days"
 }
