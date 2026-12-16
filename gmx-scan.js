@@ -1788,6 +1788,31 @@ autobar.addEventListener('click',function(e){
   if(b.id==='autobtn'){if(auto)autoStop('stopped');else autoStart();return}
   if(b.id==='autonow'){if(!busy){clearTimeout(autoTimer);autoTimer=null;startScan()}}
 });
+/* this phone (2026-12-16). inside the android app the page can ask the app to name what the phone itself plays. the app listens natively and answers with notifications. the page only draws the switch and shows what the app says is true. outside the app there is no GMXApp, and none of this shows. */
+var appBridge=(window.GMXApp&&typeof window.GMXApp.postMessage==='function')?window.GMXApp:null, appState={supported:false,listening:false,note:''}, appBusy=false, appBusyTimer=null, srcsw=null;
+var IC_ROOM='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
+var IC_PHONE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.2 13.5v-3M12 15v-6M13.8 13.5v-3"/></svg>';
+function appSend(o){try{appBridge.postMessage(JSON.stringify(o))}catch(e){}}
+function appWait(on){appBusy=on;clearTimeout(appBusyTimer);appBusyTimer=on?setTimeout(function(){appBusy=false;renderSource()},60000):null}
+function renderSource(){
+  if(!appBridge||!autobar)return;
+  if(!srcsw){srcsw=document.createElement('div');srcsw.className='srcsw';srcsw.id='srcsw';autobar.parentNode.insertBefore(srcsw,autobar);srcsw.addEventListener('click',onSource)}
+  if(!appState.supported){srcsw.hidden=true;return}
+  srcsw.hidden=false;
+  var on=appState.listening;
+  var h='<div class="seg" role="group" aria-label="what to listen to"><button type="button" data-src="room" aria-pressed="'+(on?'false':'true')+'"'+(on?'':' class="on"')+'>'+IC_ROOM+'the room</button><button type="button" data-src="phone" aria-pressed="'+(on?'true':'false')+'"'+(on?' class="on"':'')+'>'+IC_PHONE+'this phone</button></div>';
+  if(on)h+='<p class="live" role="status"><i></i>listening to this phone</p><p class="sub">open any app. a name arrives as a notification.</p><button class="btn ghost" type="button" data-src="room">stop</button>';
+  else if(appBusy)h+='<p class="sub">android asks to share your screen. we only read the sound.</p>';
+  if(appState.note)h+='<p class="sub" role="status">'+esc(appState.note)+'</p>';
+  srcsw.innerHTML=h;
+}
+function onSource(e){
+  var b=e.target.closest('[data-src]');if(!b||appBusy)return;
+  if(b.getAttribute('data-src')==='phone'){if(appState.listening)return;appState.note='';appWait(true);renderSource();appSend({t:'phone-start',device:deviceId()})}
+  else if(appState.listening){appWait(true);appSend({t:'phone-stop'})}
+}
+window.gmxAppState=function(s){appWait(false);appState={supported:!!(s&&s.supported),listening:!!(s&&s.listening),note:(s&&typeof s.note==='string')?s.note.slice(0,160):''};renderSource()};
+if(appBridge)appSend({t:'hello'});
 /* tonight: every result while a session is open, with its offset from the start. a repeat of the last row counts up instead of repeating. */
 /* ---- tell me when it drops (the follow control, reworded by DECISION 11 on 2026-10-28), and the account (2026-10-11) ---- */
 function followRow(cand){
