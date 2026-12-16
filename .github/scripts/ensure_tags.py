@@ -45,7 +45,7 @@ T = {
     # the labels list with pictures (2026-12-16): stills of each label's roster behind its row
     'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
     # the denver venues with pictures (2026-12-16): a still from each room on top of its card
-    'venues_art_js': '<script src="/gmx-venues-art.js?v=1" defer></script>',
+    'venues_art_js': '<script src="/gmx-venues-art.js?v=2" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
