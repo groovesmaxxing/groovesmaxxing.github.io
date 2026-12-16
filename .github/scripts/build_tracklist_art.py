@@ -2,9 +2,11 @@
 """Build tracklist-art.json: the YouTube id of each tracklist page's own set video, keyed by the page slug, so a
 tracklist card can show the set's video still next to its name (G-MO 2026-12-16: pictures, not only words).
 The id is read from the page itself: the VideoObject thumbnail first, else the first i.ytimg.com still on the
-page. A page with no video (a substack or soundcloud set) is left out and its card keeps the share card.
+page. A page with no video (a substack, soundcloud or spotify set) borrows a still from the artist's own page on
+the site instead, kept apart under "artist" (G-MO 2026-12-16: a picture of the artist at least). The artist is
+the hub row's name, the first name of a b2b. No artist page, or no still on it, and the card keeps the share card.
 Stdlib only. Rebuilt on every push by the site-data workflow."""
-import glob, json, os, re
+import glob, html, json, os, re, unicodedata
 from datetime import date
 
 THUMB = re.compile(r'"thumbnailUrl"\s*:\s*\[?\s*"https://i\.ytimg\.com/vi/([A-Za-z0-9_-]{11})/')
@@ -29,14 +31,52 @@ def build(folder='tracklists'):
     return art
 
 
+# a still chosen by eye for a set whose first artist-page still does not show the artist
+PICK = {
+    'lp-giobbi-solomun-warm-up-los-angeles-2026': '7W3RGzD1o_k',   # the first still is a wide venue shot
+}
+ROW = re.compile(r'<a class="hrow" href="([^"]+)">.*?<b>(.*?)</b>')
+
+
+def slugify(name):
+    name = html.unescape(re.sub(r'<[^>]+>', '', name))
+    name = re.split(r'\s+(?:b2b|b3b|x|vs\.?)\s+', name, flags=re.I)[0]
+    name = unicodedata.normalize('NFKD', name).encode('ascii', 'ignore').decode()
+    return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
+
+
+def artist_stills(have, hub='tracklists/index.html', folder='artists'):
+    out = {}
+    if not os.path.isfile(hub):
+        return out
+    with open(hub, encoding='utf-8') as f:
+        rows = ROW.findall(f.read())
+    for href, name in rows:
+        slug = href.rsplit('/', 1)[-1]
+        if slug in have:
+            continue
+        if slug in PICK:
+            out[slug] = PICK[slug]
+            continue
+        page = os.path.join(folder, slugify(name) + '.html')
+        if not os.path.isfile(page):
+            continue
+        with open(page, encoding='utf-8') as f:
+            m = STILL.search(f.read())
+        if m:
+            out[slug] = m.group(1)
+    return out
+
+
 if __name__ == '__main__':
     art = build()
+    borrowed = artist_stills(art)
     old = None
     if os.path.isfile('tracklist-art.json'):
         with open('tracklist-art.json', encoding='utf-8') as f:
             old = json.load(f)
-    if not old or old.get('yt') != art:   # the date only moves when a still does, so a quiet push changes nothing
+    if not old or old.get('yt') != art or old.get('artist') != borrowed:   # the date only moves when a still does, so a quiet push changes nothing
         with open('tracklist-art.json', 'w', encoding='utf-8', newline='\n') as f:
-            json.dump({'generated': date.today().isoformat(), 'yt': art}, f, ensure_ascii=False, separators=(',', ':'))
+            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed}, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
-    print('tracklist-art.json: %d tracklists with a video still' % len(art))
+    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page' % (len(art), len(borrowed)))
