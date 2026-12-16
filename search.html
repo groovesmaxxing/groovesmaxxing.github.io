@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-JZNKGklJgWFweBOGBeUfHMm9fyGbNyHxjQOxUfL8c4s='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-PjYV2GKhtqYZ6RQtEwb3mWb0grN5telqhwEkA31B1nc='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -124,7 +124,24 @@ details.az .drow:last-child{border-bottom:0}
 .hint{font-family:'Space Mono',monospace;font-size:.8rem;color:var(--steel);line-height:1.7;margin-top:26px}
 .hint a{color:#cfcfc9}
 mark{background:none;color:var(--racing)}
-@media (max-width:640px){.hit{flex-wrap:wrap}.hs{margin-left:34px;max-width:calc(100% - 34px);min-width:0;overflow-wrap:anywhere;text-align:left}}
+/* picture first (2026-12-16) */
+.hit{align-items:center}
+.hit .hp{flex:none;width:76px;aspect-ratio:16/9;border-radius:8px;overflow:hidden;position:relative;background:#111114;border:1px solid var(--line)}
+.hit .hp.rd{width:46px;aspect-ratio:1;border-radius:50%;margin:0 15px}
+.hp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.hp.none{background:repeating-radial-gradient(circle at 50% 50%,rgba(255,28,2,.6) 0 1.5px,transparent 1.5px 7px),#111114}
+.hit .ht{display:flex;flex-direction:column;gap:2px;min-width:0}
+.hit .ht .hs{margin:0;max-width:none;text-align:left;overflow-wrap:anywhere}
+/* on a phone each chip row is one line that scrolls sideways, so results and pictures start higher */
+@media (max-width:699px){.searchbar .lanechips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:-26px;margin-right:-26px;padding-left:26px;padding-right:26px}.searchbar .lanechips::-webkit-scrollbar{display:none}.searchbar .lanechips>*{flex:none}}
+.idle{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:10px}
+@media (min-width:700px){.idle{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.idle .ic{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--day)}
+.idle .ic:hover{border-color:rgba(255,28,2,.55)}
+.idle .ic .hp{display:block;position:relative;aspect-ratio:16/9;background:#111114;overflow:hidden}
+.idle .ic .in{font-weight:700;font-size:.95rem;padding:10px 12px 2px}
+.idle .ic .is{color:var(--steel);font-size:.78rem;padding:0 12px;margin-bottom:11px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:640px){.hs{margin-left:34px;max-width:calc(100% - 34px);min-width:0;overflow-wrap:anywhere;text-align:left}}
 .sounds{margin-top:10px}.sounds .sl{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:var(--racing);align-self:center;margin-right:4px}
 </style>
 <link rel="canonical" href="https://groovesmaxxing.com/search">
@@ -201,9 +218,34 @@ function loadTracks(){
 /* a track key holds words only, so the terms lose their brackets and dashes before they are looked up */
 function bare(terms){return terms.map(function(t){return t.replace(/[^\p{L}\p{N}]+/gu,'')}).filter(Boolean)}
 function score(it,terms){var k=it.k,n=fold(it.n),s=0;for(var i=0;i<terms.length;i++){var t=terms[i];if(k.indexOf(t)<0)return 0;s+=n.indexOf(t)===0?3:n.indexOf(t)>-1?2:1}return s}
+/* the picture on a result (G-MO 2026-12-16: pictures, not only words), from /tracklist-art.json: an artist's page
+   still, a tracklist's or a track's set still, and for a set or a talk the still of the artist it is filed under.
+   a label, an issue, or anything with no still draws the rings */
+var ART=null;
+function still(it){
+  var u=String(it.u||''),m;
+  if(!ART)return '';
+  if(m=/^\/artists\/([a-z0-9-]+)$/.exec(u))return (ART.page||{})[m[1]]||'';
+  if(m=/^\/tracklists\/([a-z0-9-]+)/.exec(u))return (ART.yt||{})[m[1]]||(ART.artist||{})[m[1]]||'';
+  if(m=/^\/(?:sets|interviews)#([a-z0-9-]+)$/.exec(u))return (ART.page||{})[m[1]]||'';
+  return '';
+}
+function pic(it){
+  var id=still(it),k=(it.t==='artist'||it.t==='label'||it.t==='issue')?' rd':'';
+  return '<span class="hp'+k+(id?'':' none')+'" aria-hidden="true">'+(id?'<img src="https://i.ytimg.com/vi/'+id+'/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">':'')+'</span>';
+}
+/* an empty box is not an empty page: the newest tracklists as picture cards, so there is something to tap */
+function idle(){
+  load().then(function(j){
+    if(!j||fold(q.value))return;
+    var l=j.items.filter(function(it){return it.t==='tracklist'}).slice(0,6);
+    res.innerHTML=l.length?'<div class="grp">newest tracklists</div><div class="idle">'+l.map(function(it){var p=String(it.n).split(' · ');
+      return '<a class="ic" href="'+esc(it.u)+'">'+pic(it)+'<span class="in">'+esc(p[0])+'</span><span class="is">'+esc(p.slice(1).join(' · '))+'</span></a>'}).join('')+'</div>':'';
+  });
+}
 function run(){
   var v=fold(q.value),terms=v.split(' ').filter(Boolean);
-  if(!terms.length){res.innerHTML='';nores.style.display='none';return}
+  if(!terms.length){res.innerHTML='';nores.style.display='none';idle();return}
   if(!tracks)loadTracks().then(function(){if(fold(q.value)===v)run()});
   load().then(function(j){
     if(!j)return;
@@ -216,7 +258,7 @@ function run(){
       h.sort(function(a,b){return b[0]-a[0]||a[1].n.localeCompare(b[1].n)});
       var show=expanded[k]?h:h.slice(0,LIMIT);
       out+='<div class="grp">'+KIND[k][0]+'<span>'+h.length+'</span></div>';
-      show.forEach(function(p){var it=p[1];out+='<a class="hit" href="'+esc(it.u)+'"><span class="hk" aria-hidden="true">'+KIND[k][1]+'</span><span class="hn">'+mark(it.n,terms)+'</span><span class="hs">'+mark(it.s,terms)+'</span></a>'});
+      show.forEach(function(p){var it=p[1];out+='<a class="hit" href="'+esc(it.u)+'">'+pic(it)+'<span class="ht"><span class="hn">'+mark(it.n,terms)+'</span><span class="hs">'+mark(it.s,terms)+'</span></span></a>'});
       if(h.length>show.length)out+='<button type="button" class="lc morebtn" data-more="'+k+'">all '+h.length+' '+KIND[k][0]+'</button>';
     });
     res.innerHTML=out;nores.style.display=total||!tracks?'none':'block';
@@ -226,7 +268,8 @@ res.addEventListener('click',function(e){var b=e.target.closest('[data-more]');i
 chips.forEach(function(c){c.addEventListener('click',function(){var k=c.getAttribute('data-k');only=only===k?'':k;chips.forEach(function(x){var on=x.getAttribute('data-k')===only;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')});expanded={};run()})});
 var t=null;q.addEventListener('input',function(){clearTimeout(t);t=setTimeout(function(){run();paintSounds();try{var u=new URL(location);if(q.value)u.searchParams.set('q',q.value);else u.searchParams.delete('q');history.replaceState(null,'',u)}catch(e){}},80)});
 try{var q0=new URLSearchParams(location.search).get('q');if(q0){q.value=q0;run()}}catch(e){}
-load();q.focus();
+fetch('/tracklist-art.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){ART=j;run()}).catch(function(){});
+run();q.focus();
 })();
 </script>
 
