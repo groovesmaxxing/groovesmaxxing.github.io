@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-16T04:25:39+00:00",
+"generated": "2026-12-16T19:31:38+00:00",
 "artist_count": 705,
-"artists_with_events": 116,
+"artists_with_events": 121,
 "events": [
 {
 "date": "2026-12-18",
@@ -293,6 +293,15 @@
 },
 {
 "date": "2026-12-29",
+"event": "Beltran - Ages 21+",
+"venue": "District - GA",
+"city": "Atlanta",
+"region": "GA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvEvw",
+"artist": "Beltran"
+},
+{
+"date": "2026-12-29",
 "event": "Gorgon City - Ages 18+",
 "venue": "Radius - Chicago",
 "city": "Chicago",
@@ -308,6 +317,24 @@
 "region": "FL",
 "url": "https://www.ticketweb.com/event/tiesto-liv-nightclub-miami-tickets/15102273",
 "artist": "Tiësto"
+},
+{
+"date": "2026-12-30",
+"event": "Beltran (18 and Over with Valid Government ID)",
+"venue": "Radius - Chicago",
+"city": "Chicago",
+"region": "IL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkACo",
+"artist": "Beltran"
+},
+{
+"date": "2026-12-30",
+"event": "Josh Baker (18 and Over)",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAYft",
+"artist": "Josh Baker"
 },
 {
 "date": "2026-12-30",
@@ -473,6 +500,15 @@
 },
 {
 "date": "2026-12-31",
+"event": "Josh Baker: SLC NYE 12/31 - Ages 18+",
+"venue": "Rockwell at The Complex - UT",
+"city": "Salt Lake City",
+"region": "UT",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeboz",
+"artist": "Josh Baker"
+},
+{
+"date": "2026-12-31",
 "event": "New Year's Eve with KÍLA",
 "venue": "Monroes",
 "city": "Galway",
@@ -581,6 +617,24 @@
 },
 {
 "date": "2027-01-01",
+"event": "AYYBO - Ages 21+",
+"venue": "1015 Folsom",
+"city": "San Francisco",
+"region": "CA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70__",
+"artist": "AYYBO"
+},
+{
+"date": "2027-01-01",
+"event": "Beltran - Ages 21+",
+"venue": "Pier 48",
+"city": "San Francisco",
+"region": "CA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7P",
+"artist": "Beltran"
+},
+{
+"date": "2027-01-01",
 "event": "Field Day 2027",
 "venue": "The Domain",
 "city": "Sydney",
@@ -605,6 +659,15 @@
 "region": "ON",
 "url": "https://www.ticketweb.ca/event/gorgon-city-rebel-tickets/15085653",
 "artist": "Gorgon City"
+},
+{
+"date": "2027-01-01",
+"event": "Max Dean b2b Luke Dean (18 and Over)",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAekfZ",
+"artist": "Max Dean"
 },
 {
 "date": "2027-01-01",
@@ -652,6 +715,15 @@
 "artist": "Polo & Pan"
 },
 {
+"date": "2027-01-02",
+"event": "SOSA - Ages 21+",
+"venue": "Pacha New York",
+"city": "New York",
+"region": "NY",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe8vz",
+"artist": "SOSA"
+},
+{
 "date": "2027-01-03",
 "event": "Rufus Du Sol (21 and Over)",
 "venue": "Pier 80 - San Francisco",
@@ -677,6 +749,15 @@
 "region": "CA",
 "url": "https://www.ticketmaster.com/cid-hollywood-california-01-09-2027/event/0900653032FDAFBF",
 "artist": "CID"
+},
+{
+"date": "2027-01-13",
+"event": "Roosevelt - One Night Only",
+"venue": "Kantine am Berghain",
+"city": "Berlin",
+"region": "DE",
+"url": "https://www.ticketmaster.de/event/roosevelt-one-night-only-tickets/587914646?language=en-us",
+"artist": "Roosevelt"
 },
 {
 "date": "2027-01-15",
@@ -731,6 +812,24 @@
 "region": "FL",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PbbY",
 "artist": "Infected Mushroom"
+},
+{
+"date": "2027-01-16",
+"event": "James Hype",
+"venue": "Royale Boston",
+"city": "Boston",
+"region": "MA",
+"url": "https://www.ticketweb.com/event/james-hype-royale-boston-tickets/15120553?REFERRAL_ID=tmfeed",
+"artist": "James Hype"
+},
+{
+"date": "2027-01-16",
+"event": "OMRI. | House Rules",
+"venue": "The Penthouse | FIVE Palm",
+"city": "Dubai",
+"region": "AE",
+"url": "https://www.ticketmaster.ae/event/omri-%7C-house-rules-tickets/1748687755",
+"artist": "OMRI."
 },
 {
 "date": "2027-01-16",
@@ -806,6 +905,15 @@
 },
 {
 "date": "2027-01-23",
+"event": "AYYBO - Ages 21+",
+"venue": "Royale Boston",
+"city": "Boston",
+"region": "MA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA78Zs",
+"artist": "AYYBO"
+},
+{
+"date": "2027-01-23",
 "event": "FLAMINGO PIER (LIVE). WOVEN TOGETHER ALBUM RELEASE TOUR.",
 "venue": "The Night Cat",
 "city": "Fitzroy",
@@ -868,6 +976,15 @@
 "artist": "Mousse T."
 },
 {
+"date": "2027-01-25",
+"event": "AO LIVE: Hayden James",
+"venue": "Melbourne Park",
+"city": "Melbourne",
+"region": "VIC",
+"url": "https://www.ticketmaster.com.au/ao-live-hayden-james-melbourne-25-01-2027/event/25006583DE511A0A",
+"artist": "Hayden James"
+},
+{
 "date": "2027-01-28",
 "event": "Infected Mushroom",
 "venue": "Brooklyn Bowl Philadelphia",
@@ -875,6 +992,15 @@
 "region": "PA",
 "url": "https://www.ticketmaster.com/infected-mushroom-philadelphia-pennsylvania-01-28-2027/event/0200655F1EBD8DC6",
 "artist": "Infected Mushroom"
+},
+{
+"date": "2027-01-29",
+"event": "AYYBO (18 and Over with Valid Government ID)",
+"venue": "Shrine Expo Hall",
+"city": "Los Angeles",
+"region": "CA",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7V4k",
+"artist": "AYYBO"
 },
 {
 "date": "2027-01-29",
@@ -986,6 +1112,15 @@
 },
 {
 "date": "2027-02-05",
+"event": "AYYBO",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA78us",
+"artist": "AYYBO"
+},
+{
+"date": "2027-02-05",
 "event": "D.O.D - Ages 18+",
 "venue": "Royal Oak Music Theatre",
 "city": "Royal Oak",
@@ -1028,6 +1163,15 @@
 "region": "OK",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Vvo",
 "artist": "Wade"
+},
+{
+"date": "2027-02-06",
+"event": "AYYBO (18 and Over)",
+"venue": "DUCTWORK - Houston",
+"city": "Houston",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAsbF",
+"artist": "AYYBO"
 },
 {
 "date": "2027-02-06",
@@ -1499,6 +1643,15 @@
 },
 {
 "date": "2027-02-27",
+"event": "Sidney Charles & Hidde Van Wee",
+"venue": "Electric Studios",
+"city": "Sheffield",
+"region": "GB",
+"url": "https://www.universe.com/events/sidney-charles-hidde-van-wee-tickets-WGBRMQ?ref=ticketmaster",
+"artist": "Sidney Charles"
+},
+{
+"date": "2027-02-27",
 "event": "San Antonio Stock Show & Rodeo Finals Followed By Wade Bowen",
 "venue": "Frost Bank Center",
 "city": "San Antonio",
@@ -1604,6 +1757,15 @@
 "region": "TX",
 "url": "https://www.ticketmaster.com/ella-langley-the-dandelion-tour-dallas-texas-03-06-2027/event/0C006581BDAB4F04",
 "artist": "Wade"
+},
+{
+"date": "2027-03-07",
+"event": "AYYBO",
+"venue": "Lowbrow Palace",
+"city": "El Paso",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7aPY",
+"artist": "AYYBO"
 },
 {
 "date": "2027-03-11",
