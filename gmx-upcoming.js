@@ -22,6 +22,10 @@
      (r-<title and artists>) so /upcoming#r-... opens its tab and fold and scrolls to it; a row with no store link
      gets a beatport search (released) or says no link yet; the released tab points at the friday list and the
      picks. the css for these is injected here so a rebuild of upcoming.html keeps it.
+   - picture first 2026-12-15: a row is a card (cover, logo button, one line each of title, artists and label)
+     and its link says its words only to a screen reader (a.go holds an svg and span.vh). the graduation and
+     relist move the row elements themselves, so a card keeps its cover and its button, and a row with no link
+     gets the beatport logo with its search link, not the words.
    without this script both lists read in full, one under the other. */
 (function(){
 'use strict';
@@ -58,6 +62,11 @@ var CSS='.ur-play{position:relative}.ur-play::before{content:"";position:absolut
   '.ur-hub a,.ev .where a.gmx-ar{color:inherit;text-decoration:underline;text-underline-offset:3px}.ur-hub a{color:var(--racing);white-space:nowrap}'+
   '.ev.ur-hit{outline:2px solid var(--racing);outline-offset:4px;border-radius:8px}.ur-nolink{color:var(--steel)}'+
   '.gmx-mine button b{opacity:1}';
+/* the logo button's icon, the beatport symbol upcomingpage.py puts in the page's hidden svg sprite (2026-12-15) */
+var ICON='<svg class="ur-ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><use href="#ur-i-beatport"/></svg>';
+/* a logo button says its words only to a screen reader: the hidden span and the aria-label move together */
+function say(a,words){var v=a.querySelector('.vh'),sv=a.getAttribute('data-svc');if(v)v.textContent=words;
+  a.setAttribute('aria-label',words==='listen'?(sv==='spotify'?'listen on spotify':sv==='apple'?'listen on apple music':'listen'):words)}
 function css(){if(document.getElementById('ur-js-css'))return;var st=document.createElement('style');st.id='ur-js-css';st.textContent=CSS;document.head.appendChild(st)}
 /* the track a sample pill plays: a release's own row reads its h4, a track row the text before the bpm */
 function trackOf(a){
@@ -99,7 +108,7 @@ function start(){
     /* a row with no store link: a beatport search once it is out, a plain word before */
     if(!ev.querySelector('a.go')){
       var h4=ev.querySelector('h4'),q=((h4&&h4.firstChild&&h4.firstChild.nodeType===3?h4.firstChild.nodeValue:'')+' '+text(ev.querySelector('h4 small'))).replace(/\s+/g,' ').trim();
-      if(ev.getAttribute('data-out')==='1'){var g=document.createElement('a');g.className='go';g.href='https://www.beatport.com/search?q='+encodeURIComponent(q);g.target='_blank';g.rel='noopener';g.textContent='search beatport →';ev.appendChild(g)}
+      if(ev.getAttribute('data-out')==='1'){var g=document.createElement('a');g.className='go';g.href='https://www.beatport.com/search?q='+encodeURIComponent(q);g.target='_blank';g.rel='noopener';g.setAttribute('aria-label','search beatport');g.setAttribute('data-svc','beatport');g.innerHTML=ICON+'<span class="vh">search beatport</span>';ev.appendChild(g)}
       else{var w=document.createElement('span');w.className='go ur-nolink';w.textContent='no link yet';ev.appendChild(w)}
     }
   });
@@ -156,7 +165,7 @@ function start(){
         if(r&&d){if(n>-7&&n<14){d.textContent=text(r);r.textContent=say}else d.textContent=say}
         if(k==='released'?n===0:n<=0&&!past(iso)){
           el.classList.add('ur-now');
-          [].forEach.call(el.querySelectorAll('a.go'),function(a){var t=text(a);if(t==='pre-order →')a.textContent='on beatport →';else if(t==='pre-save →')a.textContent='listen →'});
+          [].forEach.call(el.querySelectorAll('a.go'),function(a){var t=text(a);if(t==='pre-order')say(a,'on beatport');else if(t==='pre-save')say(a,'listen')});
         }
       }
       var c=el.querySelector('.ur-n');
