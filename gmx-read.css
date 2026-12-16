@@ -283,3 +283,33 @@ html .tag.badge.ss .via,html .tag.badge.vb .via,html .vb-lines .via{font-size:.7
 .wrap:has(>.embed)>.embed{order:-2;margin-top:6px}
 .wrap:has(>.embed)>.mast{order:-1;padding-top:14px}
 .wrap:has(>.embed)>.embed+.rule{display:none}
+
+/* ---------- phone tops, round two (2026-12-16, G-MO: pictures on the first screen) ----------
+   labels, events, sets, talks and dropping soon opened on a headline and a paragraph. on a phone the paragraph is
+   clipped to one pixel (still read by screen readers and search engines), the headline is smaller, and the
+   labels correction box moves under the list. desktop is untouched. */
+@media(max-width:640px){
+  .wrap:has(#setfilter)>.sub,.wrap:has(#setfilter)>[data-more],
+  .wrap:has(.ivtabs)>.sub,.wrap:has(.ivtabs)>[data-more],
+  .wrap:has(.ur-tabs)>.sub,.wrap:has(.ur-tabs)>.legend,.wrap:has(.ur-tabs) .ur-pn,
+  .wrap:has(>nav.jump)>.sub,.wrap:has(>nav.jump)>.legend,
+  .wrap:has(a.drow[href^="/labels/"]) .mast .lede{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;margin:0;padding:0}
+  .wrap:has(#setfilter),.wrap:has(.ivtabs),.wrap:has(.ur-tabs),.wrap:has(>nav.jump){padding-top:22px}
+  .wrap:has(#setfilter)>.back,.wrap:has(.ivtabs)>.back,.wrap:has(.ur-tabs)>.back,.wrap:has(>nav.jump)>.back{margin-bottom:14px}
+  .wrap:has(#setfilter)>.kicker,.wrap:has(.ivtabs)>.kicker,.wrap:has(.ur-tabs)>.kicker,.wrap:has(>nav.jump)>.kicker{margin-bottom:8px;font-size:10.5px}
+  .wrap:has(#setfilter)>h1,.wrap:has(.ivtabs)>h1,.wrap:has(.ur-tabs)>h1,.wrap:has(>nav.jump)>h1{font-size:28px}
+  .wrap:has(#setfilter)>.count,.wrap:has(.ivtabs)>.count{font-size:10.5px;margin-top:6px}
+  .wrap:has(#setfilter) .tools,.wrap:has(.ivtabs) .tools{margin:12px 0 8px}
+  .wrap:has(#setfilter) .lanes{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:0 -16px 10px;padding:0 16px}
+  .wrap:has(#setfilter) .lanes>*{flex:0 0 auto}
+  .wrap:has(>nav.jump)>nav.jump{margin-top:10px}
+  .wrap:has(>nav.jump)>.calcard{margin:10px 0 18px;padding:10px 14px}
+  .wrap:has(>nav.jump)>.calcard .s{display:none}
+  .wrap:has(a.drow[href^="/labels/"]){display:flex;flex-direction:column}
+  .wrap:has(a.drow[href^="/labels/"])>.mast{display:contents}
+  .wrap:has(a.drow[href^="/labels/"]) .mast .eyebrow{margin-top:14px}
+  .wrap:has(a.drow[href^="/labels/"]) .mast h1{font-size:1.7rem;margin-bottom:10px}
+  .wrap:has(a.drow[href^="/labels/"]) .mast .wip{order:5;margin-top:22px}
+  .wrap:has(a.drow[href^="/labels/"])>footer{order:6}
+  .wrap:has(#setfilter)>.gmx-more-btn,.wrap:has(.ivtabs)>.gmx-more-btn{display:none}
+}
