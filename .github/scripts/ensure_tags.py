@@ -44,6 +44,8 @@ T = {
     'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
     # the labels list with pictures (2026-12-16): stills of each label's roster behind its row
     'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
+    # the denver venues with pictures (2026-12-16): a still from each room on top of its card
+    'venues_art_js': '<script src="/gmx-venues-art.js?v=1" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
@@ -137,7 +139,7 @@ for f in sorted(files('tracklists/*.html')):
 # the tracklists hub: the shared tab bar since the five tab shell (it has no bar of its own), and the hearts
 # and "…" menus on every row (owner's call, 2026-10-12). tracklistpage.py writes the hub without them.
 n += ensure('tracklists/index.html', ['nav_css'], [], ['nav_js', 'follow_js', 'crate_js', 'related_js', 'hub_art_js'])
-n += ensure('events.html', ['nav_css'], [], ['nav_js', 'related_js'])
+n += ensure('events.html', ['nav_css'], [], ['nav_js', 'related_js', 'venues_art_js'])
 # an older gmx-upcoming.js tag is swapped for the current one where it stands, so the page never runs two of
 # them and the script order (crate before upcoming) survives every ?v= bump
 _u = open('upcoming.html', encoding='utf-8').read()
