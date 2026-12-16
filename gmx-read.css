@@ -274,3 +274,12 @@ html .tag.badge.ss .via,html .tag.badge.vb .via,html .vb-lines .via{font-size:.7
 :root body .top>a.back{display:inline-block;padding:13px 0;margin:-13px 0}
 /* the store links in a tracklist row (cr-a11y-css-4, 2026-11-09): a taller hit area, the heart and the "..." carry their own */
 :root body td.x .get a{display:inline-flex;align-items:center;min-height:36px}
+
+/* ---------- tracklist pages open on the set itself (2026-12-16, G-MO: pictures and video first) ----------
+   the player moves above the title, so the first thing on the page is the set, not a paragraph about it.
+   the markup keeps its order: title, then player. only the drawing order changes. */
+.wrap:has(>.embed){display:flex;flex-direction:column}
+.wrap:has(>.embed)>.top{order:-3}
+.wrap:has(>.embed)>.embed{order:-2;margin-top:6px}
+.wrap:has(>.embed)>.mast{order:-1;padding-top:14px}
+.wrap:has(>.embed)>.embed+.rule{display:none}
