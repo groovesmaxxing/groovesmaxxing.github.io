@@ -26,7 +26,7 @@ urls += ['/' + f.replace(os.sep, '/') for f in sorted(glob.glob('media/covers/mo
 # the font css only: the 5 latin files the site draws are in the sw.js SHELL, other subsets are saved when a page first uses one
 urls += ['/gmx-fonts.css?v=3']
 urls += ['/gmx-home.js?v=3']   # the home page script (home v2, 2026-12-10)
-urls += ['/gmx-hub-art.js?v=3', '/tracklist-art.json']   # the tracklists hub picture cards and the stills map (2026-12-16)
+urls += ['/gmx-hub-art.js?v=3', '/tracklist-art.json', '/gmx-artists-art.js?v=1']   # the tracklists hub picture cards and the stills map (2026-12-16)
 # what the precached pages load that was missing (web review 2026-11-09): the events radar's tour list, the
 # october overlay on the home page, the spanish words for a visitor who picked es
 urls += ['/radar-events.json', '/gmx-spooky.js?v=6', '/gmx-lang-es.js?v=25']
