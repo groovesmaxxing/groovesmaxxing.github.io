@@ -329,3 +329,18 @@ html body .gmxa-eye{max-width:calc(100% - 180px);font-size:.75rem;white-space:no
 @media (min-width:641px){
   html body .gmxa-glance{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
 }
+/* at a glance: list facts read as pills on their own full row, sources sit on a small 'via' line (2026-12-15) */
+html body section.artist.gmxa-on .gmxa-glance .gmxa-list{grid-column:1/-1}
+html body section.artist.gmxa-on .gmxa-glance .gmxa-swap>.v:not(.gmxa-v2){display:none}
+section.artist .gmxa-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center}
+section.artist .gmxa-chip{display:inline-flex;align-items:center;min-height:28px;padding:3px 11px;border:1px solid var(--line,#26262b);border-radius:999px;background:rgba(255,255,255,.025);font-size:.8rem;line-height:1.25;color:#a9a9a4;text-decoration:none;max-width:100%;overflow-wrap:anywhere}
+section.artist a.gmxa-chip-on{color:var(--day,#F2F2EF);border-color:#3b3b42;background:rgba(255,255,255,.05)}
+section.artist a.gmxa-chip-on:hover{border-color:var(--racing,#ff1c02);color:var(--day,#F2F2EF)}
+section.artist a.gmxa-chip:focus-visible,section.artist .gmxa-chip-more:focus-visible{outline:2px solid var(--racing,#ff1c02);outline-offset:2px}
+section.artist .gmxa-chip[hidden]{display:none}
+section.artist .gmxa-chip-more{cursor:pointer;font:inherit;font-size:.8rem;color:var(--racing,#ff1c02);border-color:var(--racing,#ff1c02);background:transparent}
+section.artist .gmxa-src{display:block;margin-top:6px;font:400 .75rem 'Space Mono',monospace;letter-spacing:.04em;color:var(--steel,#8A8A93)}
+section.artist .gmxa-src-row{display:inline-block;margin:0 0 0 4px}
+html body section.artist.gmxa-on .gmxa-glance .gmxa-list~.fact:not(.gmxa-list){grid-column:1/-1;display:flex;align-items:baseline;gap:14px;padding:10px 12px}
+html body section.artist.gmxa-on .gmxa-glance .gmxa-list~.fact:not(.gmxa-list) .k{flex:0 0 120px}
+html body section.artist.gmxa-on .gmxa-glance .gmxa-list~.fact:not(.gmxa-list) .v{margin-top:0}

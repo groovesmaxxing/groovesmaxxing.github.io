@@ -66,6 +66,50 @@ function linesOf(nodes){
   var s='';nodes.forEach(function(k){var c=k.cloneNode(true);arr(c.querySelectorAll?c.querySelectorAll('br'):[]).forEach(function(b){b.parentNode.replaceChild(D.createTextNode('\n'),b);});s+='\n'+(c.textContent||'');});
   return s.split(/\n|\s{2,}/).map(function(l){return l.replace(/\s+/g,' ').trim();}).filter(Boolean);
 }
+/* ---- at a glance: a fact that lists names (labels, collaborators, aliases) reads as a row of pills, the names with a
+   page here bright and linked, the rest muted, eight open and the rest behind +n. a trailing (source) leaves the value
+   for a small 'via' line. the original value stays in the page, hidden by a class, so the undo log puts it back ---- */
+var GLANCE_LIST=/releases on|work(ed|s) with|^labels?$|^(his|her|their) labels$|label(s)? (run|owned)|also records as|alias|collaborat|^remixed( by| for)?$|^also on$|^genres?$|played (by|alongside)|supported by|b2b/i;
+var GLANCE_SRC=/\s*\(((?:deezer|musicbrainz|last\.fm|discogs|beatport|spotify|viberate|songstats|resident advisor|ra|wikipedia|bandcamp)[^)]*)\)\s*$/i;
+function via(c,s){var e=el('span',c,null);e.textContent='via '+s.toLowerCase();return e;}
+function glanceSrc(f,v){
+  if(!v||v.querySelector('.gmxa-src'))return;var last=v.lastChild;
+  if(!last||last.nodeType!==3)return;var m=GLANCE_SRC.exec(last.nodeValue);if(!m)return;
+  var c=make('div','v gmxa-v2');arr(v.childNodes).forEach(function(n){c.appendChild(n.cloneNode(true));});
+  var lc=c.lastChild;lc.nodeValue=lc.nodeValue.replace(GLANCE_SRC,'');
+  c.appendChild(via('gmxa-src',m[1]));v.parentNode.insertBefore(c,v.nextSibling);cls(f,'gmxa-swap');
+}
+function glanceList(f,v){
+  if(!v||!GLANCE_LIST.test(text(f.querySelector('.k'))))return false;
+  var items=[],cur=[],src='';
+  function push(){var t=cur.map(function(n){return n.nodeType===3?n.nodeValue:n.textContent;}).join('').replace(/\s+/g,' ').trim();
+    if(t){var a=cur.filter(function(n){return n.nodeType===1&&n.tagName==='A';})[0];items.push({t:t,a:cur.length===1&&a?a:null,href:a&&cur.length<=2&&t===text(a)?a.getAttribute('href'):null});}cur=[];}
+  var depth=0;
+  arr(v.childNodes).forEach(function(n){
+    if(n.nodeType!==3){cur.push(n);return;}
+    /* split on commas and a list's closing 'and', never inside brackets: '(deezer, 2024 to 2026)' stays one name */
+    var s=n.nodeValue,buf='',i=0;
+    while(i<s.length){var ch=s.charAt(i);
+      if(ch==='('||ch==='[')depth++;else if((ch===')'||ch===']')&&depth>0)depth--;
+      var andHit=!depth&&items.length>0&&/^and\s+[A-Z0-9]/.test(s.slice(i))&&(i===0||/\s/.test(s.charAt(i-1)))&&s.indexOf(',',i)<0&&!/\band\s/.test(s.slice(i+4));
+      if(!depth&&(ch===','||andHit)){if(buf)cur.push(D.createTextNode(buf));buf='';push();i+=ch===','?1:3;continue;}
+      buf+=ch;i++;}
+    if(buf)cur.push(D.createTextNode(buf));});
+  push();
+  if(items.length){var lt=items[items.length-1],m=GLANCE_SRC.exec(lt.t);if(m){src=m[1].toLowerCase();lt.t=lt.t.replace(GLANCE_SRC,'');if(!lt.t)items.pop();}}
+  if(items.length<3)return false;
+  var box=make('div','gmxa-chips'),OPEN=8;
+  items.forEach(function(it,i){var c;
+    if(it.href){c=el('a','gmxa-chip gmxa-chip-on',null);c.setAttribute('href',it.href);}else c=el('span','gmxa-chip',null);
+    c.textContent=it.t;if(i>=OPEN)c.hidden=true;box.appendChild(c);});
+  if(items.length>OPEN){var b=el('button','gmxa-chip gmxa-chip-more',null);b.type='button';b.textContent='+'+(items.length-OPEN);
+    b.setAttribute('aria-label','show '+(items.length-OPEN)+' more');
+    b.addEventListener('click',function(){arr(box.querySelectorAll('.gmxa-chip[hidden]')).forEach(function(c){c.hidden=false;});b.parentNode.removeChild(b);});
+    box.appendChild(b);}
+  if(src)box.appendChild(via('gmxa-src gmxa-src-row',src));
+  v.parentNode.insertBefore(box,v.nextSibling);cls(f,'gmxa-list');cls(f,'gmxa-swap');
+  return true;
+}
 var REDUCE=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ---- the undo log: every move, every class, every wrapper, so an error can put the page back ---- */
@@ -629,7 +673,14 @@ function run(){
     carry(b,b.tagName==='IFRAME'?b:b.querySelector('iframe'),colB);if(l)move(l,colB);});
   var facts=sec.querySelector('.facts');
   if(facts&&facts.querySelector('.fact')){move(facts,A);cls(facts,'gmxa-glance');attr(facts,'data-more','items');attr(facts,'data-more-items','4');
-    arr(facts.querySelectorAll('.fact')).forEach(function(f){var v=f.querySelector('.v');if(text(v).length>70)cls(f,'gmxa-wide');if(/dropping soon|next|verdict/i.test(text(f.querySelector('.k'))))cls(f,'gmxa-hot');});}
+    var shorts=[],lists=[];
+    arr(facts.querySelectorAll('.fact')).forEach(function(f){var v=f.querySelector('.v');
+      if(/dropping soon|next|verdict/i.test(text(f.querySelector('.k'))))cls(f,'gmxa-hot');
+      if(glanceList(f,v))lists.push(f);else{if(text(v).length>70)cls(f,'gmxa-wide');glanceSrc(f,v);shorts.push(f);}});
+    /* the short facts lead (four at most stay open), every list row stays open under them, any other short fact folds */
+    if(lists.length){var lead=shorts.slice(0,4),rest=shorts.slice(4);
+      lead.concat(lists,rest).forEach(function(f){move(f,facts);});
+      attr(facts,'data-more-items',String(lead.length+lists.length));}}
   var aboutTail=make('div','gmxa-tail'),dest=[];
   var tl=false,tls=false,scSecs=H.sc.concat(H.prof&&!H.gone?[H.prof]:[]).map(function(it){return it.sec;}).filter(Boolean);
   /* loose quotes join the bio: inside the whole fold, or the rest of it */
