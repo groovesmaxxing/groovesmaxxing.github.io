@@ -161,6 +161,16 @@ details.guess[open]>summary::after{content:' \2212'}
 .msg.ok{color:var(--racing)}
 
 /* recent */
+/* this phone, the switch the android app shows (2026-12-16) */
+.srcsw{display:flex;flex-direction:column;align-items:center;margin:2px 0 14px}
+.srcsw[hidden]{display:none}
+.srcsw .seg{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+.srcsw .seg button{display:inline-flex;align-items:center;gap:8px;font:600 .86rem 'Poppins',sans-serif;color:#c9c9c4;background:none;border:0;border-radius:999px;padding:9px 16px;min-height:44px;cursor:pointer}
+.srcsw .seg button.on{background:var(--racing);color:#fff}
+.srcsw .live{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.1em;margin:16px 0 4px}
+.srcsw .live i{width:11px;height:11px;border-radius:50%;background:var(--racing);box-shadow:0 0 12px var(--racing)}
+.srcsw .sub{font-family:'Space Mono',monospace;font-size:.75rem;color:var(--steel);line-height:1.6;text-align:center;margin:8px 0 0}
+.srcsw .btn{margin-top:12px}
 .autobar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:-6px 0 14px;min-height:0}
 .autobar .btn.on{border-color:var(--racing);color:var(--racing)}
 .autobar .next{font-family:'Space Mono',monospace;font-size:.75rem;letter-spacing:.06em;color:var(--steel)}
@@ -305,7 +315,7 @@ details.guess[open]>summary::after{content:' \2212'}
 <script src="/gmx-clips.js"></script>
 <script src="/gmx-account.js?v=23"></script>
 <script src="/gmx-crate.js?v=1"></script>
-<script src="/gmx-scan.js?v=12"></script>
+<script src="/gmx-scan.js?v=13"></script>
 <script src="/gmx-install.js" defer></script>
 <script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-refresh.js?v=1" defer></script>
