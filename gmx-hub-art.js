@@ -1,5 +1,5 @@
 /* the tracklists hub, picture first (2026-12-16). every set row becomes a card with the set's own
-   video still on top. a set with no video shows its share card. the page markup is untouched, so the
+   video still on top. a set with no video shows a still from the artist's own page, else its share card. the page markup is untouched, so the
    laptop render, the platform filter and the builders that read the rows keep working.
    data: /tracklist-art.json from build_tracklist_art.py. */
 (function(){
@@ -22,11 +22,11 @@
     +'table.tl.art .nm i{font-size:.78rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}'
     +'table.tl.art td.ct{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:4px 12px 11px;font-size:.72rem;text-align:left}'
     +'table.tl.art td.ct .dt{display:inline;margin:0;color:var(--racing);font-size:.72rem}';
-  function build(yt){
+  function build(yt,ar){
     var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
     var rows=tb.querySelectorAll('a.hrow');
     for(var i=0;i<rows.length;i++){
-      var a=rows[i],slug=(a.getAttribute('href')||'').replace(/^.*\//,''),id=yt[slug];
+      var a=rows[i],slug=(a.getAttribute('href')||'').replace(/^.*\//,''),id=yt[slug]||ar[slug];
       var ph=document.createElement('span');ph.className='ph';ph.setAttribute('aria-hidden','true');
       var im=document.createElement('img');im.alt='';im.decoding='async';im.width=320;im.height=180;
       if(i>5)im.loading='lazy';
@@ -37,5 +37,5 @@
     }
     tb.classList.add('art');
   }
-  fetch('/tracklist-art.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){build(j.yt||{})}).catch(function(){build({})});
+  fetch('/tracklist-art.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){build(j.yt||{},j.artist||{})}).catch(function(){build({},{})});
 })();
