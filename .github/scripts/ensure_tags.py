@@ -40,6 +40,8 @@ T = {
     'more_js': '<script src="/gmx-more.js?v=3" defer></script>',
     # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
     'hub_art_js': '<script src="/gmx-hub-art.js?v=3" defer></script>',
+    # the artists list with faces (2026-12-16): a still from each artist's own page in the row's disc
+    'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
@@ -469,6 +471,10 @@ def artists_dir(path='artists.html'):
         ch = name[:1] or '#'
         return m.group(1) + '<span class="dav" aria-hidden="true">' + _html.escape(ch.upper()) + '</span>' + m.group(0)[len(m.group(1)):]
     s = re.sub(r'(<a class="drow"[^>]*>)(?!<span class="dav")(?:<span class="dlane">[^<]*</span>)?<span class="dn">(.*?)</span>', disc, s)
+    # faces in the discs (2026-12-16): the script that swaps a letter for a still from the artist's own page
+    if T['artists_art_js'] not in s and '</body>' in s:
+        s = re.sub(r'\n?<script src="/gmx-artists-art\.js[^"]*" defer></script>', '', s)
+        s = s.replace('</body>', T['artists_art_js'] + '\n</body>', 1)
     if s != o: open(path, 'w', encoding='utf-8').write(s)
     return s != o
 # the shared footer link run (2026-11-05, seo P1-6a): crawlers and fetchers that do not run the tab bar
