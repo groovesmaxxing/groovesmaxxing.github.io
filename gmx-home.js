@@ -7,6 +7,13 @@ var M=['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
 function el(tag,cls,txt){var n=document.createElement(tag);if(cls)n.className=cls;if(txt!=null)n.textContent=txt;return n}
 function day(d){var p=String(d||'').split('-');return p.length===3?(+p[2])+' '+M[(+p[1]||1)-1]:''}
 function json(u){return fetch(u).then(function(r){if(!r.ok)throw r.status;return r.json()})}
+/* a set picture behind a row (2026-12-16): the still sits under a dark fade so the name stays readable.
+   a still that fails to load takes itself out and the row reads as before */
+function pic(a,id){if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;
+  var im=new Image();im.alt='';im.loading='lazy';im.decoding='async';im.className='bg';
+  im.onerror=function(){if(im.parentNode)im.parentNode.removeChild(im);a.classList.remove('pic')};
+  im.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';a.classList.add('pic');a.insertBefore(im,a.firstChild)}
+var artP=null;function art(){return artP||(artP=json('/tracklist-art.json').catch(function(){return {}}))}
 function soon(sec,fn){if(!sec)return;if(!('IntersectionObserver' in window))return fn();
   var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();fn()}},{rootMargin:'400px 0px'});io.observe(sec)}
 
@@ -68,6 +75,7 @@ soon(ids,function(){json('/open-ids.json').then(function(j){
     var b=el('b','',s.h1||'');b.setAttribute('translate','no');w.appendChild(b);
     w.appendChild(el('span','wh',[s.where,s.when].filter(Boolean).join(', ')));
     a.appendChild(w);a.appendChild(el('span','n',s.open.length+' open'));li.appendChild(a);list.appendChild(li);
+    pic(a,s.still);
     return ++n===3;
   });
   if(n)list.hidden=false;
@@ -102,6 +110,13 @@ json('/news/news.json').then(function(a){
     var li=el('li'),lk=el('a');lk.href='/news#'+r.id;
     lk.appendChild(el('b','',r.head));lk.appendChild(el('span','s',[r.source,day(r.date)].filter(Boolean).join(', ')));
     li.appendChild(lk);list.appendChild(li);
+    /* the story's own still when it has one, else a still from the page of an artist the headline names */
+    var m=/^https:\/\/i\.ytimg\.com\/vi\/([A-Za-z0-9_-]{11})\//.exec(r.image||'');
+    if(m)pic(lk,m[1]);else (function(lk,head){art().then(function(t){
+      var pg=(t&&t.page)||{},h=' '+String(head).toLowerCase().replace(/[^a-z0-9]+/g,' ')+' ',best='';
+      Object.keys(pg).forEach(function(k){var nm=k.replace(/-/g,' ');
+        if(nm.length>=5&&nm.length>best.length&&h.indexOf(' '+nm+' ')>-1)best=k});
+      if(best)pic(lk,pg[best])})})(lk,r.head);
     return ++n===5;
   });
   if(n)ns.hidden=false;
