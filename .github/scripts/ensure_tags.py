@@ -39,7 +39,7 @@ T = {
     # the "more" expander (2026-10-14): any element with data-more collapses behind one button
     'more_js': '<script src="/gmx-more.js?v=3" defer></script>',
     # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
-    'hub_art_js': '<script src="/gmx-hub-art.js?v=1" defer></script>',
+    'hub_art_js': '<script src="/gmx-hub-art.js?v=2" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
