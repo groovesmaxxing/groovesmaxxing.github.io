@@ -44,6 +44,7 @@ T = {
     'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
     # the labels list with pictures (2026-12-16): stills of each label's roster behind its row
     'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
+    'label_art_js': '<script src="/gmx-label-art.js?v=1" defer></script>',
     # the denver venues with pictures (2026-12-16): a still from each room on top of its card
     'venues_art_js': '<script src="/gmx-venues-art.js?v=2" defer></script>',
     # the name reels on the home page (2026-10-14)
@@ -103,10 +104,19 @@ def ensure_read(path):
     if s != o: open(path, 'w', encoding='utf-8').write(s)
     return s != o
 
+# a label page opens on its roster's pictures (2026-12-16): one small script, added after every render
+def label_art(path):
+    s = open(path, encoding='utf-8', newline='').read()
+    if T['label_art_js'] in s or '</body>' not in s or 'class="artist label"' not in s: return False
+    s = s.replace('</body>', T['label_art_js'] + ('\r\n' if '\r\n' in s else '\n') + '</body>', 1)
+    open(path, 'w', encoding='utf-8', newline='').write(s)
+    return True
+
 n = 0
 for f in sorted(files('artists/*.html') + files('labels/*.html')):
     art = f.startswith('artists/')
     n += ensure(f, ['player_css', 'nav_css', 'account_css'] + (['artist_css'] if art else []), ['player_js'] + (['artist_js'] if art else []), ['nav_js', 'crate_js', 'related_js', 'account_js'])
+    if not art: n += label_art(f)
 
 # the two scripts an artist profile waits on (2026-11-10): asked for from the head, right after the font preloads, so
 # on a slow line they download while the rest of the page is still arriving instead of after its last byte (the
