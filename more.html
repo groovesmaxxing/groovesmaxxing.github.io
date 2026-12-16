@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-yAM8MAmJYzlnHPGDJkYjHHJ4GyNnez9M/0IBJmBmfCY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-yAM8MAmJYzlnHPGDJkYjHHJ4GyNnez9M/0IBJmBmfCY=' 'sha256-ye+765wPiVDd0wC9ic88vjOsGiiFtGytJMfxRegA51k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>more · groovesMAXXING</title>
@@ -115,6 +115,24 @@ form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep
 /* my claims and the team, filled by gmx-account.js under "for artists" */
 #gmx-claims h4,#gmx-team h4{font-family:'Space Mono',monospace;font-size:.8rem;letter-spacing:.06em;color:var(--steel);text-transform:lowercase;font-weight:400;margin:22px 0 10px}
 #gmx-claims:empty,#gmx-team:empty{display:none}
+/* the rest of the site as picture tiles, first on the page (2026-12-16, G-MO: pictures everywhere). a tile with no
+   picture of its own is a name card on the red grooves. the settings rows below stay rows. */
+.wrap .list.tiles{border:0;border-radius:0;background:none;padding:0;overflow:visible}
+.wrap .list.tiles a{padding:12px}
+.list.tiles{border-top:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:26px}
+.list.tiles li{border-bottom:0}
+.list.tiles a{position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:flex-end;aspect-ratio:16/10;padding:12px;border-radius:14px;background:#121215 radial-gradient(circle at 78% 34%,rgba(255,28,2,.85) 0 5px,transparent 6px 15px,rgba(255,28,2,.5) 16px 18px,transparent 19px 30px,rgba(255,28,2,.34) 31px 33px,transparent 34px 46px,rgba(255,28,2,.2) 47px 49px,transparent 50px);font-weight:800;font-size:1rem;line-height:1.15}
+.list.tiles a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .3s}
+.list.tiles a:hover img{transform:scale(1.04)}
+.list.tiles a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,11,13,.1) 0%,rgba(11,11,13,.45) 45%,rgba(11,11,13,.92) 100%)}
+.list.tiles .tx{text-shadow:0 1px 8px rgba(0,0,0,.8)}
+.list.tiles .tx small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.list.tiles .go{display:none}
+.list.tiles a.out-only{display:flex}
+.signed-in .list.tiles li:has(a.out-only){display:none}
+h2.tilesh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(min-width:760px){.list.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:640px){.mast .lede{display:none}.mast h1{font-size:1.7rem}.mast{padding-bottom:6px}}
 </style>
 <link rel="canonical" href="https://groovesmaxxing.com/more">
 <link rel="alternate" type="application/rss+xml" title="fresh grooves friday" href="/feed.xml">
@@ -124,7 +142,7 @@ form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep
 <link rel="stylesheet" href="/gmx-account.css?v=2">
 <meta property="og:image" content="https://groovesmaxxing.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/gmx-read.css?v=10">
+<link rel="stylesheet" href="/gmx-read.css?v=11">
 </head>
 <body>
 <div class="wrap">
@@ -136,12 +154,32 @@ form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep
 <h1>the rest of it,<br><span class="rd">one tap away.</span></h1>
 <p class="lede">your account and settings, then everything else on the site.</p>
 </header>
-
-<h2>the calendar</h2>
-<ul class="list">
+<h2 class="tilesh">the rest of the site</h2>
+<ul class="list tiles" id="tiles">
+<li><a href="/radio"><span class="tx">radio<small>every set, back to back</small></span><span class="go">↗</span></a></li>
+<li><a href="/crate" class="out-only"><span class="tx">my crate<small>the sets and tracks you liked</small></span><span class="go">↗</span></a></li>
+<li><a href="/search"><span class="tx">search the site<small>the whole site, one box</small></span><span class="go">↗</span></a></li>
+<li><a href="/labels"><span class="tx">the labels<small>the imprint radar: the labels that survive the skip test</small></span><span class="go">↗</span></a></li>
+<li><a href="/upcoming"><span class="tx">dropping soon<small>announced releases, dated as they said it</small></span><span class="go">↗</span></a></li>
+<li><a href="/friday"><span class="tx">fresh grooves friday<small>every release that cleared this week</small></span><span class="go">↗</span></a></li>
+<li><a href="/posts/"><span class="tx">our posts<small>every carousel and clip we make, kept here too</small></span><span class="go">↗</span></a></li>
+<li><a href="/news"><span class="tx">in the news<small>dance music news we pass on, linked to who reported it</small></span><span class="go">↗</span></a></li>
+<li><a href="/picks"><span class="tx">the picks scoreboard<small>how our picks did a month on</small></span><span class="go">↗</span></a></li>
+<li><a href="/dj-support"><span class="tx">gaining dj support<small>who the djs are playing</small></span><span class="go">↗</span></a></li>
+<li><a href="/events"><span class="tx">events radar<small>festivals, club rooms, who is on tour</small></span><span class="go">↗</span></a></li>
+<li><a href="/playlists"><span class="tx">press play<small>the playlists, playable here</small></span><span class="go">↗</span></a></li>
+<li><a href="/about"><span class="tx">about groovesMAXXING<small>the story, the sound and the series</small></span><span class="go">↗</span></a></li>
+<li><a href="/moods"><span class="tx">the mood picker<small>pick a mood, get 30 tracks from our playlists</small></span><span class="go">↗</span></a></li>
+<li><a href="/sets"><span class="tx">sets and tracklists<small>every set, and every one we tagged</small></span><span class="go">↗</span></a></li>
+<li><a href="/interviews"><span class="tx">talks<small>interviews and podcasts</small></span><span class="go">↗</span></a></li>
+<li><a href="/open-ids"><span class="tx">the open IDs<small>the tracks we could not name yet</small></span><span class="go">↗</span></a></li>
+<li><a href="/"><span class="tx">the whole site<small>the home page</small></span><span class="go">↗</span></a></li>
+<li><a href="/studio"><span class="tx">the studio 🤝<small>cover art, reels and set tracklists for artists and labels</small></span><span class="go">↗</span></a></li>
+<li><a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener"><span class="tx">buy us a juice 🧃<small>the site is free with no ads. your support keeps the grooves comin'.</small></span><span class="go">↗</span></a></li>
 <li><a href="/calendar"><span class="tx">the festival calendar<small>the dance music year on a world map. coachella to tomorrowland, the burns, the tulum jungle</small></span><span class="go">↗</span></a></li>
 <li><a href="/coachella"><span class="tx">coachella 2027: the house guide<small>our picks from the bill, day by day, with their sets and tracklists</small></span><span class="go">↗</span></a></li>
 </ul>
+
 
 <section class="acct" id="account" aria-labelledby="accth">
 <h2 id="accth">you</h2>
@@ -202,29 +240,6 @@ form.nl button[type=submit]:hover{background:var(--deep);border-color:var(--deep
 <li class="soon acct-only"><span class="tx">sign out everywhere<small>every phone and laptop at once</small></span><span class="go">soon</span></li>
 </ul>
 
-<h2>the rest of the site</h2>
-<ul class="list">
-<li><a href="/radio"><span class="tx">radio<small>every set, back to back</small></span><span class="go">↗</span></a></li>
-<li><a href="/crate" class="out-only"><span class="tx">my crate<small>the sets and tracks you liked</small></span><span class="go">↗</span></a></li>
-<li><a href="/search"><span class="tx">search the site<small>the whole site, one box</small></span><span class="go">↗</span></a></li>
-<li><a href="/labels"><span class="tx">the labels<small>the imprint radar: the labels that survive the skip test</small></span><span class="go">↗</span></a></li>
-<li><a href="/upcoming"><span class="tx">dropping soon<small>announced releases, dated as they said it</small></span><span class="go">↗</span></a></li>
-<li><a href="/friday"><span class="tx">fresh grooves friday<small>every release that cleared this week</small></span><span class="go">↗</span></a></li>
-<li><a href="/posts/"><span class="tx">our posts<small>every carousel and clip we make, kept here too</small></span><span class="go">↗</span></a></li>
-<li><a href="/news"><span class="tx">in the news<small>dance music news we pass on, linked to who reported it</small></span><span class="go">↗</span></a></li>
-<li><a href="/picks"><span class="tx">the picks scoreboard<small>how our picks did a month on</small></span><span class="go">↗</span></a></li>
-<li><a href="/dj-support"><span class="tx">gaining dj support<small>who the djs are playing</small></span><span class="go">↗</span></a></li>
-<li><a href="/events"><span class="tx">events radar<small>festivals, club rooms, who is on tour</small></span><span class="go">↗</span></a></li>
-<li><a href="/playlists"><span class="tx">press play<small>the playlists, playable here</small></span><span class="go">↗</span></a></li>
-<li><a href="/about"><span class="tx">about groovesMAXXING<small>the story, the sound and the series</small></span><span class="go">↗</span></a></li>
-<li><a href="/moods"><span class="tx">the mood picker<small>pick a mood, get 30 tracks from our playlists</small></span><span class="go">↗</span></a></li>
-<li><a href="/sets"><span class="tx">sets and tracklists<small>every set, and every one we tagged</small></span><span class="go">↗</span></a></li>
-<li><a href="/interviews"><span class="tx">talks<small>interviews and podcasts</small></span><span class="go">↗</span></a></li>
-<li><a href="/open-ids"><span class="tx">the open IDs<small>the tracks we could not name yet</small></span><span class="go">↗</span></a></li>
-<li><a href="/"><span class="tx">the whole site<small>the home page</small></span><span class="go">↗</span></a></li>
-<li><a href="/studio"><span class="tx">the studio 🤝<small>cover art, reels and set tracklists for artists and labels</small></span><span class="go">↗</span></a></li>
-<li><a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener"><span class="tx">buy us a juice 🧃<small>the site is free with no ads. your support keeps the grooves comin'.</small></span><span class="go">↗</span></a></li>
-</ul>
 
 <h2>the newsletter</h2>
 <p class="note">fresh grooves friday in your inbox: the releases that survived the week, an artist worth knowing, where they're playing next. free, leave whenever.</p>
@@ -411,5 +426,28 @@ A.on(function(w){if(w!=='session')return;var inNow=document.body.classList.conta
 <script src="/gmx-refresh.js?v=1" defer></script>
 <script src="/gmx-nav.js?v=54" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>
+<script>
+/* pictures for the tiles: our own covers where we have one, the newest of each kind where a data file knows it */
+(function(){
+  var ul=document.getElementById('tiles');if(!ul)return;
+  var YT='https://i.ytimg.com/vi/',C='/media/covers/';
+  var PIC={'/radio':C+'radio-sets.jpg','/sets':C+'dj-sets.jpg','/friday':C+'new-releases.jpg','/playlists':C+'good-vibe-juice.jpg','/moods':C+'moods/vibes.jpg','/upcoming':C+'moods/fresh.jpg','/events':YT+'Z7Mr3_CfSqg/mqdefault.jpg','/interviews':YT+'wclvrIBnkyk/mqdefault.jpg'};
+  function put(href,src){
+    var a=ul.querySelector('a[href="'+href+'"]');if(!a||!src)return;
+    var old=a.querySelector('img'),im=new Image();
+    im.alt='';im.loading='lazy';im.decoding='async';
+    im.onerror=function(){if(im.parentNode)im.parentNode.removeChild(im)};
+    im.onload=function(){if(/ytimg/.test(src)&&im.naturalWidth<=120){im.onerror();return}if(old&&old.parentNode)old.parentNode.removeChild(old)};
+    im.src=src;a.insertBefore(im,a.firstChild);
+  }
+  for(var k in PIC)put(k,PIC[k]);
+  function get(u,f){if(!window.fetch)return;fetch(u).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)f(j)}).catch(function(){})}
+  function ok(i){return /^[A-Za-z0-9_-]{11}$/.test(i||'')}
+  get('/open-ids.json',function(j){var l=(j.list||[]).filter(function(e){return ok(e.still)});if(l[0])put('/open-ids',YT+l[0].still+'/mqdefault.jpg')});
+  get('/news/news.json',function(j){var l=Array.isArray(j)?j:(j.items||j.rows||j.news||[]);for(var i=0;i<l.length;i++){var m=/^https:\/\/i\.ytimg\.com\/vi\/[A-Za-z0-9_-]{11}\/[a-z0-9]+\.jpg$/.exec(l[i].image||'');if(m){put('/news',m[0]);break}}});
+  get('/posts/index.json',function(j){var l=Array.isArray(j)?j:[];if(l[0]&&/^\/posts\/[A-Za-z0-9._\/-]+\.(webp|jpg|png)$/.test(l[0].cover||''))put('/posts/',l[0].cover)});
+  get('/tracklist-art.json',function(j){var lb=j.label||{},k=Object.keys(lb)[0];if(k&&ok(lb[k][0]))put('/labels',YT+lb[k][0]+'/mqdefault.jpg')});
+})();
+</script>
 </body>
 </html>
