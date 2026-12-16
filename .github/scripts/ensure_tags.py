@@ -38,6 +38,8 @@ T = {
     'account_js': '<script src="/gmx-account.js?v=23" defer></script>',
     # the "more" expander (2026-10-14): any element with data-more collapses behind one button
     'more_js': '<script src="/gmx-more.js?v=3" defer></script>',
+    # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
+    'hub_art_js': '<script src="/gmx-hub-art.js?v=1" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
@@ -130,7 +132,7 @@ for f in sorted(files('tracklists/*.html')):
     n += ensure(f, ['nav_css', 'account_css'], [], ['nav_js', 'follow_js', 'crate_js', 'related_js', 'account_js'])
 # the tracklists hub: the shared tab bar since the five tab shell (it has no bar of its own), and the hearts
 # and "…" menus on every row (owner's call, 2026-10-12). tracklistpage.py writes the hub without them.
-n += ensure('tracklists/index.html', ['nav_css'], [], ['nav_js', 'follow_js', 'crate_js', 'related_js'])
+n += ensure('tracklists/index.html', ['nav_css'], [], ['nav_js', 'follow_js', 'crate_js', 'related_js', 'hub_art_js'])
 n += ensure('events.html', ['nav_css'], [], ['nav_js', 'related_js'])
 # an older gmx-upcoming.js tag is swapped for the current one where it stands, so the page never runs two of
 # them and the script order (crate before upcoming) survives every ?v= bump
