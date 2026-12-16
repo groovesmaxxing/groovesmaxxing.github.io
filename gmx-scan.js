@@ -1595,6 +1595,8 @@ function answeredLine(a){
   return '<small>'+(a.v==='confirm'?'you said that’s right':'you answered this one')+'</small>';
 }
 function historyRow(rid){var h=loadHistory();for(var i=0;i<h.length;i++){if(h[i].rid===rid)return h[i]}return null}
+/* the phone mark, for the source switch and for a row "this phone" found. up here because the list is drawn before the switch is */
+var IC_PHONE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.2 13.5v-3M12 15v-6M13.8 13.5v-3"/></svg>';
 function renderHistory(){
   var h=loadHistory();
   var mn=$('micnote');if(mn)mn.hidden=!!h.length;   /* the mic line shows until the first scan lands */
@@ -1615,7 +1617,8 @@ function renderHistory(){
     /* a named match finds its way back the next day (2026-11-09 review): a search for it, and the crate heart below */
     if(r.kind==='match'&&r.title)btns+='<a class="btn ghost" href="/search?q='+encodeURIComponent(foldT((r.artist?r.artist+' ':'')+r.title)||r.title)+'">find it</a>';
     if(btns||(r.kind==='match'&&r.title))acts='<span class="acts"'+(r.kind==='match'&&r.title?' data-hi="'+i+'"':'')+'>'+btns+'<span class="msg" role="status"></span></span>';
-    return '<li'+(r.rid?' data-rid="'+esc(r.rid)+'"':'')+'><span class="who">'+who+'</span><span class="when">'+when(r.t)+'</span>'+acts+'</li>';
+    var ph=r.src==='phone'?'<span class="ph" role="img" aria-label="heard on this phone">'+IC_PHONE+'</span>':'';
+    return '<li'+(r.rid?' data-rid="'+esc(r.rid)+'"':'')+'><span class="who">'+who+'</span><span class="when">'+ph+when(r.t)+'</span>'+acts+'</li>';
   }).join('');
   heartHistory(h);
   linkHistoryArtists();
@@ -1791,7 +1794,6 @@ autobar.addEventListener('click',function(e){
 /* this phone (2026-12-16). inside the android app the page can ask the app to name what the phone itself plays. the app listens natively and answers with notifications. the page only draws the switch and shows what the app says is true. outside the app there is no GMXApp, and none of this shows. */
 var appBridge=(window.GMXApp&&typeof window.GMXApp.postMessage==='function')?window.GMXApp:null, appState={supported:false,listening:false,note:''}, appBusy=false, appBusyTimer=null, srcsw=null;
 var IC_ROOM='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
-var IC_PHONE='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.2 13.5v-3M12 15v-6M13.8 13.5v-3"/></svg>';
 function appSend(o){try{appBridge.postMessage(JSON.stringify(o))}catch(e){}}
 function appWait(on){appBusy=on;clearTimeout(appBusyTimer);appBusyTimer=on?setTimeout(function(){appBusy=false;renderSource()},60000):null}
 function renderSource(){
@@ -1812,6 +1814,29 @@ function onSource(e){
   else if(appState.listening){appWait(true);appSend({t:'phone-stop'})}
 }
 window.gmxAppState=function(s){appWait(false);appState={supported:!!(s&&s.supported),listening:!!(s&&s.listening),note:(s&&typeof s.note==='string')?s.note.slice(0,160):''};renderSource()};
+/* what "this phone" named while the app was out of sight (2026-12-16). the app hands the rows over, each lands
+   in recent scans once, marked with the phone, and the page says how far it has read so the app can let go of
+   them. a row is rebuilt field by field: nothing the app sends is kept as it came. */
+function phoneRow(x){
+  if(!x||typeof x.t!=='number'||!(x.t>0)||x.t>Date.now()+60000)return null;
+  function str(v,n){return typeof v==='string'?v.slice(0,n):''}
+  var rid=str(x.rid,80);if(rid&&!/^[A-Za-z0-9_-]+$/.test(rid))rid='';
+  var row={t:x.t,kind:'match',artist:str(x.artist,120),title:str(x.title,160),score:null,status:'',src:'phone'};
+  if(rid)row.rid=rid;
+  if(x.tier==='LIKELY'||x.tier==='CONFIRMED')row.tier=x.tier;
+  if(x.fp)row.fp=1;if(x.unnamed)row.unnamed=1;if(x.unreleased)row.unreleased=true;
+  return row;
+}
+window.gmxAppFound=function(list){
+  if(!appBridge||!Array.isArray(list))return;
+  var h=loadHistory(),seen={},upto=0,added=0;
+  h.forEach(function(r){if(r&&r.src==='phone')seen[r.t]=1});
+  list.slice(-30).forEach(function(x){var r=phoneRow(x);if(!r)return;if(r.t>upto)upto=r.t;if(seen[r.t])return;seen[r.t]=1;h.push(r);added++});
+  if(added){h.sort(function(a,b){return b.t-a.t});h=h.slice(0,HISTORY_MAX);
+    try{localStorage.setItem('gmx_history',JSON.stringify(h))}catch(e){return}
+    renderHistory()}
+  if(upto)appSend({t:'found-ack',upto:upto});
+};
 if(appBridge)appSend({t:'hello'});
 /* tonight: every result while a session is open, with its offset from the start. a repeat of the last row counts up instead of repeating. */
 /* ---- tell me when it drops (the follow control, reworded by DECISION 11 on 2026-10-28), and the account (2026-10-11) ---- */
