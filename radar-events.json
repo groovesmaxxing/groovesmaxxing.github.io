@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-16T19:31:38+00:00",
+"generated": "2026-12-17T15:53:32+00:00",
 "artist_count": 705,
 "artists_with_events": 121,
 "events": [
@@ -1831,15 +1831,6 @@
 "artist": "Matroda"
 },
 {
-"date": "2027-03-17",
-"event": "JONATHAN",
-"venue": "VEGA - Musikkens Hus, Store VEGA",
-"city": "København V",
-"region": "DK",
-"url": "https://www.ticketmaster.dk/event/jonathan-tickets/526340871?language=en-us",
-"artist": "Jonathan"
-},
-{
 "date": "2027-03-18",
 "event": "Elderbrook - Heart On A Wire Tour",
 "venue": "History Ottawa",
@@ -3110,7 +3101,7 @@
 },
 {
 "date": "2027-11-28",
-"event": "Pete Tong presents Ibiza Classics",
+"event": "Pete Tong Presents Ibiza Classics",
 "venue": "Leeds First Direct Bank Arena",
 "city": "Leeds",
 "region": "GB",
@@ -3119,12 +3110,30 @@
 },
 {
 "date": "2027-12-04",
-"event": "Pete Tong presents Ibiza Classics",
+"event": "Pete Tong Presents Ibiza Classics",
 "venue": "The O2",
 "city": "London",
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/pete-tong-presents-ibiza-classics-london-04-12-2027/event/35006589EF43E571",
 "artist": "Pete Tong"
+},
+{
+"date": "2027-12-05",
+"event": "Pete Tong Presents Ibiza Classics",
+"venue": "Bournemouth International Centre",
+"city": "Bournemouth",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/pete-tong-presents-ibiza-classics-bournemouth-05-12-2027/event/36006589EF119C5B",
+"artist": "Pete Tong"
+},
+{
+"date": "2027-12-08",
+"event": "JONATHAN",
+"venue": "VEGA - Musikkens Hus, Store VEGA",
+"city": "København V",
+"region": "DK",
+"url": "https://www.ticketmaster.dk/event/jonathan-tickets/526340871?language=en-us",
+"artist": "Jonathan"
 }
 ]
 }
