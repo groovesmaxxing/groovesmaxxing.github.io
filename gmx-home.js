@@ -36,33 +36,43 @@ if(ul)fetch('/tracklists/').then(function(r){return r.ok?r.text():''}).then(func
   [].slice.call(ul.querySelectorAll('.skel')).forEach(function(n){n.parentNode.removeChild(n)});
   var fb=ul.querySelector('.fallback');fb=fb&&fb.parentNode;
   rows.forEach(function(x){
-    var li=el('li'),a=el('a','tlc'),ph=el('span','ph'),img=new Image(),meta=el('span','meta'),ct=el('span','ct');
+    var li=el('li'),a=el('a','tlc'),ph=el('span','ph nm'),img=el('span','nmt',x.artist),meta=el('span','meta'),ct=el('span','ct');
     var ar=el('span','ar',x.artist),evn=el('span','ev',x.ev);
     a.href='/tracklists/'+x.slug;a.setAttribute('aria-label',x.artist+(x.ev?', '+x.ev:''));
-    img.alt='';img.width=1200;img.height=630;img.decoding='async';img.loading='lazy';x.img=img;x.ph=ph;img.src='/og/tracklists/'+x.slug+'.jpg';
+    /* until its still loads the card is the artist's name on the red grooves (2026-12-17). the share card it used
+       to show was cropped to fit and cut long names */
+    img.setAttribute('translate','no');img.setAttribute('aria-hidden','true');x.img=img;x.ph=ph;
     ar.setAttribute('translate','no');evn.setAttribute('translate','no');
     ct.appendChild(el('span','',x.cnt));ct.appendChild(el('b','',x.when));
     ph.appendChild(img);meta.appendChild(ar);meta.appendChild(evn);meta.appendChild(ct);a.appendChild(ph);a.appendChild(meta);li.appendChild(a);
     ul.insertBefore(li,fb);
   });
   if(fb)fb.parentNode.removeChild(fb);
-  /* the set's own video still in place of the type-only share card, when the page has a video (tracklist-art.json,
-     built from the pages). a set with no video, or a still that will not load, keeps the share card */
-  fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).then(function(j){
+  /* the set's own video still, when the page has a video. the id comes from tracklist-art.json (built from the
+     pages). a phone on a slow link can be handed a saved copy of that list from before a new set existed, so a set
+     the list does not know is asked for its own page, which always names its video (2026-12-17). a set with no
+     video, or a still that will not load, keeps the name card */
+  fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(j){
     var yt=(j&&j.yt)||{};
     rows.forEach(function(x){
-      var id=yt[x.slug];if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return;
+      var known=yt[x.slug];
+      (known?Promise.resolve(known):fetch('/tracklists/'+x.slug).then(function(r){return r.ok?r.text():''}).then(function(t){
+        var m=/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/.exec(t);return m?m[1]:'';
+      }).catch(function(){return ''})).then(function(id){still(x,id)});
+    });
+  }).catch(function(){});
+  function still(x,id){
+      if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return;
       var pic=new Image(),base='https://i.ytimg.com/vi/'+id+'/',small=false;
       pic.alt='';pic.decoding='async';pic.width=1280;pic.height=720;
       pic.onload=function(){
         /* youtube answers a missing big still with a 120px grey card: take the small one that always exists */
         if(pic.naturalWidth<=120&&!small){small=true;pic.src=base+'mqdefault.jpg';return}
         if(pic.naturalWidth<=120)return;
-        x.ph.classList.add('still');x.ph.replaceChild(pic,x.img);
+        x.ph.classList.remove('nm');x.ph.classList.add('still');x.ph.replaceChild(pic,x.img);
       };
       pic.src=base+'maxresdefault.jpg';
-    });
-  }).catch(function(){});
+  }
 }).catch(function(){if(tl)tl.classList.add('failed')});
 
 /* open ids: the three newest sets with rows still unnamed, from open-ids.json (big, so only when the block nears the screen) */
