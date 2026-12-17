@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-16T20:01:09Z",
- "pages": 1209,
+ "generated": "2026-12-17T16:53:56Z",
+ "pages": 1211,
  "links": {
-  "checkable": 17762,
+  "checkable": 17837,
   "by_kind": {
-   "other": 8412,
-   "spotify": 6421,
-   "soundcloud": 1552,
-   "youtube": 1377
+   "other": 8449,
+   "spotify": 6449,
+   "soundcloud": 1560,
+   "youtube": 1379
   },
-  "checked_within_recheck": 6997,
+  "checked_within_recheck": 7696,
   "asked_this_run": 700,
-  "unknown": 8647,
+  "unknown": 8621,
   "budget": 700,
   "recheck_days": 10
  },
@@ -556,6 +556,22 @@
    "first_seen": "2026-11-19T19:08:14Z"
   },
   {
+   "url": "https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "One More Time",
+   "pages": [
+    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
+    "/tracklists/grossomoddo-la-cabane-des-amis-marseille-2026",
+    "/tracklists/gudfella-the-concourse-project-austin-2026",
+    "/tracklists/patrick-topping-msu-zagreb-panic-room-croatia-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-10-31T15:51:03Z"
+  },
+  {
    "url": "https://open.spotify.com/track/0lJhaNv0sqOCqIs5HFbkbu",
    "kind": "spotify",
    "code": 200,
@@ -732,6 +748,22 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
+   "url": "https://open.spotify.com/track/6in4bdFdA9PDRc8OKM0X4f",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "The Story Continues",
+   "pages": [
+    "/tracklists/bakermat-hof-van-twente-livestream-2020",
+    "/tracklists/grossomoddo-la-cabane-des-amis-marseille-2026",
+    "/tracklists/marco-lys-il-muretto-jesolo-2025",
+    "/tracklists/pedroz-the-terrace-club-space-miami"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
    "url": "https://open.spotify.com/track/6jtVPskUWZSDBtotyrfzzX",
    "kind": "spotify",
    "code": 200,
@@ -826,6 +858,22 @@
    "page_count": 4,
    "checked": "2026-12-08T22:03:03Z",
    "first_seen": "2026-10-30T16:48:35Z"
+  },
+  {
+   "url": "https://soundcloud.com/daftpunkofficialmusic/one-more-time-2",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "One More Time by Daft Punk",
+   "pages": [
+    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
+    "/tracklists/grossomoddo-la-cabane-des-amis-marseille-2026",
+    "/tracklists/gudfella-the-concourse-project-austin-2026",
+    "/tracklists/patrick-topping-msu-zagreb-panic-room-croatia-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-11T03:47:54Z"
   },
   {
    "url": "https://soundcloud.com/djnicodeandrea/kingston-groove-cassimm-remix",
@@ -940,6 +988,22 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
+   "url": "https://soundcloud.com/marcolys/marco-lys-the-story-continues",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "The Story Continues by Marco Lys",
+   "pages": [
+    "/tracklists/bakermat-hof-van-twente-livestream-2020",
+    "/tracklists/grossomoddo-la-cabane-des-amis-marseille-2026",
+    "/tracklists/marco-lys-il-muretto-jesolo-2025",
+    "/tracklists/pedroz-the-terrace-club-space-miami"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
    "url": "https://soundcloud.com/maxstyler/freaky-1",
    "kind": "soundcloud",
    "code": 200,
@@ -1035,21 +1099,6 @@
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
-   "url": "https://open.spotify.com/track/0DiWol3AO6WpXZgp0goxAV",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "One More Time",
-   "pages": [
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/gudfella-the-concourse-project-austin-2026",
-    "/tracklists/patrick-topping-msu-zagreb-panic-room-croatia-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-11T03:47:54Z",
-   "first_seen": "2026-10-31T15:51:03Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0SLedTMdKihqLsR6CGPAfD",
    "kind": "spotify",
    "code": 200,
@@ -1093,21 +1142,6 @@
    "page_count": 3,
    "checked": "2026-11-23T22:12:25Z",
    "first_seen": "2026-11-23T22:12:25Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0oz5HfryxH2aVdGbIwzU9O",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Inferno",
-   "pages": [
-    "/tracklists/dom-dolla-creamfields-steel-yard-2025",
-    "/tracklists/hayden-james-crssd-festival-san-diego-2025",
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
-   "first_seen": "2026-11-21T17:45:35Z"
   },
   {
    "url": "https://open.spotify.com/track/1DFzUEFhOXRiYQcArxEEsk",
@@ -1181,7 +1215,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
@@ -1391,7 +1425,7 @@
     "/tracklists/mochakk-coachella-sahara-stage-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -1500,19 +1534,19 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/3zPfyVThoCzQ6IB5CSGDTz",
+   "url": "https://open.spotify.com/track/40fHcs9WzWosKvLO0dq3O8",
    "kind": "spotify",
    "code": 200,
    "note": "page says: listen on spotify",
-   "title": "You've Done Enough",
+   "title": "Doin' It All For The Culture",
    "pages": [
-    "/tracklists/drama-platonic-romance-tour-2026",
-    "/tracklists/gorgon-city-brooklyn-storehouse-2025",
-    "/tracklists/gorgon-city-reframe-studios-outdoors-los-angeles-2026"
+    "/tracklists/lee-burridge-robot-heart-burning-man-2026",
+    "/tracklists/luch-solomun-1-pacha-ibiza-2026",
+    "/tracklists/reznik-samm-wecandance-beachfestival"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
-   "first_seen": "2026-11-21T17:45:35Z"
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-12-17T16:53:56Z"
   },
   {
    "url": "https://open.spotify.com/track/4DbMsA1xfyIJ1aDeoaw0fa",
@@ -1766,7 +1800,7 @@
     "/tracklists/pawsa-pawsa-in-the-park-gunnersbury-park-london-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-20T18:47:00Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-20T18:47:00Z"
   },
   {
@@ -1812,21 +1846,6 @@
    ],
    "page_count": 3,
    "checked": "2026-11-29T18:50:49Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/6in4bdFdA9PDRc8OKM0X4f",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "The Story Continues",
-   "pages": [
-    "/tracklists/bakermat-hof-van-twente-livestream-2020",
-    "/tracklists/marco-lys-il-muretto-jesolo-2025",
-    "/tracklists/pedroz-the-terrace-club-space-miami"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-10T01:04:14Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -1946,7 +1965,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
@@ -2112,21 +2131,6 @@
    ],
    "page_count": 3,
    "checked": "2026-12-10T01:04:14Z",
-   "first_seen": "2026-12-11T03:47:54Z"
-  },
-  {
-   "url": "https://soundcloud.com/daftpunkofficialmusic/one-more-time-2",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "One More Time by Daft Punk",
-   "pages": [
-    "/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
-    "/tracklists/gudfella-the-concourse-project-austin-2026",
-    "/tracklists/patrick-topping-msu-zagreb-panic-room-croatia-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-11T03:47:54Z",
    "first_seen": "2026-12-11T03:47:54Z"
   },
   {
@@ -2321,7 +2325,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
@@ -2400,21 +2404,6 @@
    "first_seen": "2026-12-11T03:47:54Z"
   },
   {
-   "url": "https://soundcloud.com/marcolys/marco-lys-the-story-continues",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "The Story Continues by Marco Lys",
-   "pages": [
-    "/tracklists/bakermat-hof-van-twente-livestream-2020",
-    "/tracklists/marco-lys-il-muretto-jesolo-2025",
-    "/tracklists/pedroz-the-terrace-club-space-miami"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://soundcloud.com/maxstyler/inferno",
    "kind": "soundcloud",
    "code": 200,
@@ -2426,7 +2415,7 @@
     "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-12-03T12:51:01Z"
   },
   {
@@ -2486,7 +2475,7 @@
     "/tracklists/pawsa-pawsa-in-the-park-gunnersbury-park-london-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-20T18:47:00Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-20T18:47:00Z"
   },
   {
@@ -2637,6 +2626,20 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
+   "url": "https://open.spotify.com/track/06OnDDNAHbto5c5aUn6bW9",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Last Nite",
+   "pages": [
+    "/tracklists/cloonee-edc-orlando-neon-garden-2025",
+    "/tracklists/franky-rizardo-flow-superclub-peru-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-17T16:53:56Z",
+   "first_seen": "2026-12-17T16:53:56Z"
+  },
+  {
    "url": "https://open.spotify.com/track/06PtUjF9NsdCYLaYag104S",
    "kind": "spotify",
    "code": 200,
@@ -2691,6 +2694,20 @@
    "page_count": 2,
    "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-30T23:38:44Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/0FHAn2bSMVa6PRaAGgTB1R",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Feel Me (Don't Stop) - Extended",
+   "pages": [
+    "/tracklists/chris-stussy-bbc-radio-1-essential-mix-2024",
+    "/tracklists/solardo-creamfields-halo-stage-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-17T16:53:56Z",
+   "first_seen": "2026-12-17T16:53:56Z"
   },
   {
    "url": "https://open.spotify.com/track/0J4akD95yVlI5NTEUtUsWg",
@@ -2831,6 +2848,20 @@
    "page_count": 2,
    "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-11-30T23:38:44Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/0fZ19tHX4FSslZn8EeKCpo",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Blinding Lights - Joris Voorn Remix",
+   "pages": [
+    "/tracklists/brunello-lightning-in-a-bottle-2026",
+    "/tracklists/lee-burridge-robot-heart-burning-man-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-16T20:01:09Z",
+   "first_seen": "2026-12-17T16:53:56Z"
   },
   {
    "url": "https://open.spotify.com/track/0gbFEO8EcSzbGIf4SJR47P",
@@ -3039,7 +3070,7 @@
     "/tracklists/sammy-virji-boiler-room-denver-2024"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-12-12T03:40:44Z"
   },
   {
@@ -3123,7 +3154,7 @@
     "/tracklists/dom-dolla-creamfields-steel-yard-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-12-15T07:55:03Z"
   },
   {
@@ -3153,6 +3184,20 @@
    "page_count": 2,
    "checked": "2026-12-13T02:15:19Z",
    "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1TyVon4cY1g8APEvI0QNBF",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "This Is House",
+   "pages": [
+    "/tracklists/claptone-thuishaven-amsterdam-2026",
+    "/tracklists/roger-sanchez-tcts-kiss-dance-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-17T16:53:56Z",
+   "first_seen": "2026-12-17T16:53:56Z"
   },
   {
    "url": "https://open.spotify.com/track/1YwMy0WJxhByh2AlWin53z",
@@ -3223,50 +3268,8 @@
    "page_count": 2,
    "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-12-15T07:55:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1l4Zm4eLyXdLQxiTXRAx4z",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Loco",
-   "pages": [
-    "/friday",
-    "/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-05T18:55:34Z",
-   "first_seen": "2026-12-15T07:55:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Victory Lap",
-   "pages": [
-    "/tracklists/sammy-virji-asia-tour-zerotokyo-2025",
-    "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-25T20:08:22Z",
-   "first_seen": "2026-12-15T07:55:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1mWfO6Uc1yMiX1VENDNVRt",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Party All The Time - Tocadisco's Bombenalarm Remix",
-   "pages": [
-    "/tracklists/josh-baker-awakenings-festival-hilvarenbeek-2026",
-    "/tracklists/prospa-b2b-josh-baker-you-me-parc-del-forum-barcelona-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-23T22:12:25Z",
-   "first_seen": "2026-12-15T07:55:03Z"
   }
  ],
  "anchors_broken": [],
- "summary": "12 broken, 5 moved, 3036 read differently, 0 broken anchors, 6997 of 17762 links checked in the last 10 days"
+ "summary": "12 broken, 5 moved, 3131 read differently, 0 broken anchors, 7696 of 17837 links checked in the last 10 days"
 }
