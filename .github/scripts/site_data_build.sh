@@ -12,6 +12,7 @@ python3 .github/scripts/related_slots.py
 python3 .github/scripts/build_tracks.py
 python3 .github/scripts/build_tracklist_art.py   # before build_open_ids.py, which reads the stills map
 python3 .github/scripts/build_open_ids.py
+python3 .github/scripts/build_chart_art.py   # covers for friday, dj-support and picks. never fails the build
 python3 .github/scripts/build_upcoming.py
 python3 .github/scripts/build_event_schema.py
 python3 .github/scripts/build_reels.py
