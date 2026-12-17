@@ -5,7 +5,8 @@ every row on those pages already links its track on spotify. this asks spotify's
 each track's cover once, and keeps the answers in chart-art.json so a run only looks up tracks it has not seen.
 a lookup that fails is skipped and tried again next run. this never fails the build.
 
-  chart-art.json  {"cover": {track id: image id}, "pick": {"artist|title": track id}}
+  chart-art.json  {"cover": {track id: image id}, "pick": {"artist|title": track id},
+                   "issue": {newsletter issue: its first four cover image ids}}
 
 the page script (gmx-chart-art.js) turns an image id into https://i.scdn.co/image/<image id>.
 usage: build_chart_art.py [--max N]   look up at most N new tracks this run (default 300)
@@ -46,6 +47,19 @@ def picks(friday):
     return out
 
 
+def issues():
+    """the first four covers each newsletter issue already shows, for the issue list."""
+    import glob
+    out = {}
+    for f in sorted(glob.glob('newsletter/fgf-*.html')):
+        ids = []
+        for m in re.findall(r'/image/([A-Za-z0-9]{40})', open(f, encoding='utf-8').read()):
+            if m not in ids: ids.append(m)
+            if len(ids) == 4: break
+        if ids: out[os.path.basename(f)[:-5]] = ids
+    return out
+
+
 def main():
     most = 300
     if '--max' in sys.argv: most = int(sys.argv[sys.argv.index('--max') + 1])
@@ -72,7 +86,7 @@ def main():
                 print('chart art: stopping early, %s' % e); break
         time.sleep(0.12)
     keep = {t: cover[t] for t in ids if t in cover}
-    out = {'cover': keep, 'pick': picks(friday)}
+    out = {'cover': keep, 'pick': picks(friday), 'issue': issues()}
     if out != old:
         json.dump(out, open(OUT, 'w', encoding='utf-8', newline='\n'), separators=(',', ':'), sort_keys=True)
     print('chart art: %d of %d tracks have a cover (%d new, %d failed), %d picks matched' % (len(keep), len(ids), got, bad, len(out['pick'])))
