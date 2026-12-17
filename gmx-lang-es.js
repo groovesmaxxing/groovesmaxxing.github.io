@@ -988,6 +988,17 @@ scoped:[
 ['.gmx-sheet-sub',{'label':'disquera','artist':'artista'}],
 ['#tap',{'scan':'escanear','stop':'detener'}],
 ['#srcsw',{'stop':'detener'}],
+/* the home screen card (gmx-install.js). its sentence is cut into pieces by the red words and the share icon, so each
+   piece is listed, and only inside the card: a bare "put" or "then" means other things elsewhere (2026-12-17) */
+['#gmx-install',{'put':'pon',
+'on your home screen, it opens straight to scan. tap':'en tu pantalla de inicio, abre directo en escanear. toca',
+'share (on newer iphones it sits under':'compartir (en iphones nuevos está bajo',
+'), then':'), luego','then':'luego',
+'on your home screen, it opens straight to scan. no app store, one tap.':'en tu pantalla de inicio, abre directo en escanear. sin tienda de apps, un toque.',
+'this page lives better on your home screen. open it in safari first (tap':'esta página vive mejor en tu pantalla de inicio. ábrela primero en safari (toca',
+'this page lives better on your home screen. open it in your browser first (tap':'esta página vive mejor en tu pantalla de inicio. ábrela primero en tu navegador (toca',
+'open in browser':'abrir en el navegador','), then add it from there.':'), luego agrégala desde ahí.',
+'install':'instalar','not now':'ahora no'}],
 ['h2',{'the scan':'el escaneo','"help us find it?"':'"¿nos ayudas a encontrarla?"','"where are you hearing this?"':'"¿dónde la estás escuchando?"','your phone':'tu celular','alerts':'alertas','your account':'tu cuenta','corrections':'correcciones','what we don\'t do':'lo que no hacemos','players, covers and links':'reproductores, portadas y enlaces','the server':'el servidor','kids':'menores','you':'tú','the deal':'el trato','what you agree to':'a lo que te comprometes','what we promise':'lo que prometemos','what we don\'t promise':'lo que no prometemos','rights':'derechos','the boring part':'la parte aburrida'}],
 /* dropping soon (2026-11-04): the calendar chip beside each date, weekday and month short */
 ['.ur-cal',{mon:'lun',tue:'mar',wed:'mié',thu:'jue',fri:'vie',sat:'sáb',sun:'dom','in':'en',
