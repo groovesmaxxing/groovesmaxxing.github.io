@@ -65,6 +65,9 @@
   }
   function get(u,f){fetch(u).then(function(r){return r.ok?r.json():null}).then(function(j){if(j)f(j)}).catch(function(){})}
 
+  /* a festival with no artist of ours on its bill: one still picked by eye per festival (2026-12-16),
+     from the festival's own channel where it has one */
+  var CALPICK={"Art Basel Miami Beach":"W4_664NtTm0","Wonderfruit":"Yvi47TCyJY4","Tomorrowland Thailand":"k5yQBhDnrvM","Zamna Lima":"4xo2yJk4oyY","Cardume NYE":"-uiMqJTBzbU","Papaya Playa Project NYE":"WmZeV5AxcyY","Sin Censura NYE Festival":"UvldP64WTxw","Day Zero":"tEwJsB2akAQ","Groove Cruise Miami":"sji-ha0DmWA","Dreamsea Sonica":"KVl7JG42JUE","Kiwiburn":"ub6jZxEPV6c","Zamna Phuket":"4xo2yJk4oyY","Bahidorá":"uAhA4EGQ0R8","Baum Festival":"YvL3BWUXBWA","EDC Mexico":"cBhMOhrojUM","Fairyland Music Festival":"8BqPJ8374Gc","Tomorrowland Winter":"1zcTFxuG-II","Ultra Music Festival":"caYdSWljo1g","CRSSD Festival":"z1OL3k7SpGk","Time Warp":"i3AI6eE6rfI","Coachella":"4RaIrrSnL2k","Gop Tun Festival":"g7JR1HxP0m8","Rainbow Disco Club":"c_86RyGHF28","International Music Summit":"UbdhFUzyXYQ","Tomorrowland Brasil":"JCf3cx9edOI","AfrikaBurn":"YXw_7vi7wpM","Equation Festival":"fM5JLgheepI","Ibiza opening parties":"YGqDwW7Ga6M","Organik Festival":"jEpr80LKgfc","EDC Las Vegas":"JaU7FNpCrlo","Awakenings UpClose":"tD6kPymFuJc","Lentekabinet":"o_OqnCWJ1cs","Zamna Colombia":"4xo2yJk4oyY","Zamna Giza":"fCubxmPW8Zs","Lightning in a Bottle":"T2dUXOVez1M","Field Day":"2umD-15wIfo","Movement":"8eztOUoo45A","Sandbox":"G_DB1xAaOmE","The Air House":"cmBGGLgp_C4","Primavera Sound":"xb-D6MUPpFA","Glastonbury":"SvCd6HQN-eg","Dreaming Festival":"JpQ8T4WAMwU","Hideout":"dlrLljzuqrM","Day Trip":"XX409Ct1HC8","Kappa FuturFestival":"wd9Vplf7cVc","Awakenings Festival":"331IJ0yGp7M","Dirtybird Campout x Northern Nights":"zGJEq1ACOyM","Tomorrowland":"UWb5Qc-fBvk","Dekmantel Festival":"3vYqzVXB5r8","EXIT":"MFd18sF8CNU","Elsewhere":"BsVoyDvsOOg","Junction 2":"sR7aV32bp_0","rural":"c8kSQRj_15Q","Houghton":"m-JMGsTyko4","Dekmantel Selectors":"NePFeulCSVE","MUTEK Montréal":"tg5Qw6inoio","Lost Village":"4DFYKqdfy0k","Burning Man":"DDy7FrYbCrE","Splash House":"UBs_Pr2IRhQ","Time Warp Brasil":"BtJFdyMF_jA","Portola":"eA0nj5kQZ6g","Amsterdam Dance Event":"YvAwBvbYkS8","III Points":"ZRY9VjCkk_8","Ibiza closing parties":"3BCBUcbBKLM","The Labyrinth":"SxWTmi7ELFk","EDC Orlando":"3P2362Zqzy4","Harbourlife":"nfxLALj_AhU","Strawberry Fields":"_T7E1s0E3Jg","MDLBEAST Soundstorm":"ZJ_alXf_qxI","Proper NYE / NYD":"VwaxGSHauYQ"};
   if(badges.length||acts.length||cal.length)get('/tracklist-art.json',function(j){
     var page=j.page||{},label=j.label||{};
     [].forEach.call(badges,function(r){onStill(r,page[slugOf(r)],true)});
@@ -77,7 +80,8 @@
     [].forEach.call(cal,function(c){
       var links=c.querySelectorAll('a[href^="/artists/"]'),id='';
       for(var i=0;i<links.length&&!id;i++){var v=page[slugOf(links[i])];if(ytok(v))id=v}
-      if(id)banner(c,YT+id+'/mqdefault.jpg');
+      if(!id)id=CALPICK[c.getAttribute('data-n')]||'';
+      if(ytok(id))banner(c,YT+id+'/mqdefault.jpg');
     });
   });
 
