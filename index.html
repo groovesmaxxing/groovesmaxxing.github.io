@@ -206,6 +206,8 @@ html body:has(>header.hero)>#nextup,html body:has(>header.hero)>#tonight{order:9
 .tlc .ph{display:block;position:relative;aspect-ratio:2.4/1;background:#0b0b0d;overflow:hidden}
 .tlc .ph img{width:100%;height:100%;object-fit:cover;object-position:0 88%;transform:scale(1.45);transform-origin:0 85%;display:block}
 .tlc .ph.still{aspect-ratio:16/9}
+.tlc .ph.nm{aspect-ratio:16/9;display:flex;align-items:flex-end;padding:0 14px 12px;background:#121215 radial-gradient(circle at 78% 46%,rgba(255,28,2,.8) 0 5px,transparent 6px 20px,rgba(255,28,2,.5) 21px 24px,transparent 25px 42px,rgba(255,28,2,.34) 43px 46px,transparent 47px 66px,rgba(255,28,2,.2) 67px 70px,transparent 71px)}
+.tlc .ph.nm .nmt{font-weight:900;font-size:clamp(1.15rem,5.4vw,1.7rem);line-height:1.08;letter-spacing:-.01em;color:#f2f2ef;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 2px 12px #0b0b0d}
 .tlc .ph.still img{object-position:50% 30%;transform:none}
 .tlc .ph.still::after{content:"";position:absolute;inset:auto 0 0 0;height:45%;background:linear-gradient(transparent,rgba(11,11,13,.75));pointer-events:none}
 .tlc .meta{display:block;padding:12px 14px 14px;border-top:1px solid var(--line)}
@@ -723,7 +725,7 @@ fetch('/radar-denver.json').then(function(r){if(!r.ok)throw new Error(r.status);
 <script src="/gmx-nextup.js?v=1" defer></script>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 <script src="/gmx-refresh.js?v=1" defer></script>
-<script src="/gmx-home.js?v=3" defer></script>
+<script src="/gmx-home.js?v=4" defer></script>
 <script>
 (() => {
   const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -1044,7 +1046,7 @@ void main(){
   if (RM) draw(4); else kick();
 })();
 </script>
-<script src="/gmx-nav.js?v=54" defer></script>
+<script src="/gmx-nav.js?v=55" defer></script>
 <script src="/gmx-more.js?v=3" defer></script>
 <script src="/gmx-reel.js?v=1" defer></script>
 </body>
