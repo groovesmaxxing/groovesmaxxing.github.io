@@ -46,6 +46,7 @@ T = {
     'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
     'label_art_js': '<script src="/gmx-label-art.js?v=1" defer></script>',
     'chart_art_js': '<script src="/gmx-chart-art.js?v=1" defer></script>',
+    'page_art_js': '<script src="/gmx-page-art.js?v=1" defer></script>',
     # the denver venues with pictures (2026-12-16): a still from each room on top of its card
     'venues_art_js': '<script src="/gmx-venues-art.js?v=2" defer></script>',
     # the name reels on the home page (2026-10-14)
@@ -151,6 +152,14 @@ for f in sorted(files('tracklists/*.html')):
 # and "…" menus on every row (owner's call, 2026-10-12). tracklistpage.py writes the hub without them.
 n += ensure('tracklists/index.html', ['nav_css'], [], ['nav_js', 'follow_js', 'crate_js', 'related_js', 'hub_art_js'])
 n += ensure('events.html', ['nav_css'], [], ['nav_js', 'related_js', 'venues_art_js'])
+# pictures on the last text-first pages (2026-12-16): one small script, added after every render
+for _f in ['badges.html', 'coachella.html', 'calendar.html', 'newsletter.html', 'studio.html', 'about.html']:
+    if not glob.glob(_f): continue
+    _s = open(_f, encoding='utf-8', newline='').read()
+    if T['page_art_js'] in _s or '</body>' not in _s: continue
+    _s = _s.replace('</body>', T['page_art_js'] + ('\r\n' if '\r\n' in _s else '\n') + '</body>', 1)
+    open(_f, 'w', encoding='utf-8', newline='').write(_s); n += 1
+
 # cover art on the chart pages (2026-12-16): one small script, added after every render
 for _f in ['friday.html', 'dj-support.html', 'picks.html']:
     if not glob.glob(_f): continue
