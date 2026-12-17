@@ -46,7 +46,7 @@ T = {
     'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
     'label_art_js': '<script src="/gmx-label-art.js?v=1" defer></script>',
     'chart_art_js': '<script src="/gmx-chart-art.js?v=1" defer></script>',
-    'page_art_js': '<script src="/gmx-page-art.js?v=1" defer></script>',
+    'page_art_js': '<script src="/gmx-page-art.js?v=2" defer></script>',
     # the denver venues with pictures (2026-12-16): a still from each room on top of its card
     'venues_art_js': '<script src="/gmx-venues-art.js?v=2" defer></script>',
     # the name reels on the home page (2026-10-14)
