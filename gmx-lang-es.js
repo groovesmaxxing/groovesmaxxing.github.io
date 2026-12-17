@@ -379,6 +379,12 @@ words:{
 'hearing a set? under the result, tell us which one. we send the clip once more to find the spot in it, then delete it.':'¿estás oyendo un set? abajo del resultado dinos cuál. mandamos el clip una vez más para encontrar el momento exacto y luego lo borramos.',
 'at a set, turn on auto. the phone scans on its own every eight minutes, keeps the screen awake, and builds tonight\'s list as it goes. auto checks our own library only, a tap checks the big catalogs too. tap the rings or the auto button to stop.':'en un set, prende auto. el celular escanea solo cada ocho minutos, deja la pantalla prendida y arma la lista de esta noche sobre la marcha. auto solo revisa nuestra biblioteca, un toque también revisa los catálogos grandes. toca los anillos o el botón auto para parar.',
 'no signal? the clip stays on this phone and gets matched the moment you are back online.':'¿sin señal? el clip se queda en este celular y se busca en cuanto vuelvas a tener conexión.',
+/* this phone, the switch the android app shows on the scan page (2026-12-17) */
+'the room':'el lugar','this phone':'este celular','what to listen to':'qué escuchar',
+'listening to this phone':'escuchando este celular',
+'open any app. a name arrives as a notification.':'abre cualquier app. el nombre te llega como notificación.',
+'android asks to share your screen. we only read the sound.':'android te pide compartir la pantalla. solo leemos el sonido.',
+'heard on this phone':'se escuchó en este celular','no signal. try again.':'sin señal. inténtalo de nuevo.',
 'auto · for a set':'auto · para un set',
 'auto on · tap to stop':'auto prendido · toca para parar',
 'resume auto':'seguir con auto',
@@ -981,6 +987,7 @@ scoped:[
 /* web review 2026-11-09: the sheet subtitle (A3), the scan button (A4a), the privacy and terms h2 headings (A7) */
 ['.gmx-sheet-sub',{'label':'disquera','artist':'artista'}],
 ['#tap',{'scan':'escanear','stop':'detener'}],
+['#srcsw',{'stop':'detener'}],
 ['h2',{'the scan':'el escaneo','"help us find it?"':'"¿nos ayudas a encontrarla?"','"where are you hearing this?"':'"¿dónde la estás escuchando?"','your phone':'tu celular','alerts':'alertas','your account':'tu cuenta','corrections':'correcciones','what we don\'t do':'lo que no hacemos','players, covers and links':'reproductores, portadas y enlaces','the server':'el servidor','kids':'menores','you':'tú','the deal':'el trato','what you agree to':'a lo que te comprometes','what we promise':'lo que prometemos','what we don\'t promise':'lo que no prometemos','rights':'derechos','the boring part':'la parte aburrida'}],
 /* dropping soon (2026-11-04): the calendar chip beside each date, weekday and month short */
 ['.ur-cal',{mon:'lun',tue:'mar',wed:'mié',thu:'jue',fri:'vie',sat:'sáb',sun:'dom','in':'en',
