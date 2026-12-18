@@ -1,107 +1,103 @@
 {
- "generated": "2026-12-18T20:28:07Z",
+ "generated": "2026-12-18T23:51:39Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 229,
+   "ms": 149,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 188,
+   "ms": 139,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 175,
+   "ms": 92,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 165,
+   "ms": 175,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 168,
+   "ms": 141,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 241,
+   "ms": 156,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 257,
+   "ms": 129,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 226,
+   "ms": 132,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 211,
+   "ms": 151,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 167,
+   "ms": 145,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 176,
+   "ms": 116,
    "state": "ok",
    "note": "generated 2026-12-18T15:51:20"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 180,
+   "ms": 145,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 133,
+   "ms": 79,
    "state": "ok",
    "note": null
   }
  ],
  "recognizer": {
-  "state": "up",
-  "code": 200,
-  "ms": 596,
-  "health": {
-   "status": "ok",
-   "version": "0.1.2",
-   "mail": true
-  }
+  "state": "down",
+  "code": 0,
+  "ms": 134,
+  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
   "state": "failed",
@@ -156,8 +152,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-18T19:30:08Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50371866677",
+    "at": "2026-12-18T23:03:30Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50406918146",
     "state": "ok"
    },
    {
@@ -242,6 +238,6 @@
    }
   ]
  },
- "state": "wrong",
- "summary": "recognizer up; failed workflows: site check, site data; freshness warn"
+ "state": "down",
+ "summary": "recognizer down; failed workflows: site check, site data; freshness warn"
 }
