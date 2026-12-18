@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-17T16:53:56Z",
- "pages": 1211,
+ "generated": "2026-12-18T16:28:45Z",
+ "pages": 1212,
  "links": {
-  "checkable": 17837,
+  "checkable": 17865,
   "by_kind": {
-   "other": 8449,
-   "spotify": 6449,
-   "soundcloud": 1560,
-   "youtube": 1379
+   "other": 8465,
+   "spotify": 6461,
+   "soundcloud": 1559,
+   "youtube": 1380
   },
-  "checked_within_recheck": 7696,
+  "checked_within_recheck": 7695,
   "asked_this_run": 700,
-  "unknown": 8621,
+  "unknown": 8695,
   "budget": 700,
   "recheck_days": 10
  },
@@ -616,7 +616,7 @@
     "/tracklists/sammy-virji-boiler-room-denver-2024"
    ],
    "page_count": 4,
-   "checked": "2026-11-22T18:00:13Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-22T18:00:13Z"
   },
   {
@@ -1159,21 +1159,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/1DdpxHPTsrivn3X0KumOQz",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Renegade - Adam Ten & Mita Gami Remix",
-   "pages": [
-    "/tracklists/keinemusik-exit-festival-mts-dance-arena-novi-sad-2023",
-    "/tracklists/rafael-cheetah-print-showcase-lost-beach-club-montanita-2026",
-    "/tracklists/rafael-norish-fm"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-10T01:04:14Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1I1J5PKyYma6QjBQTpQnNM",
    "kind": "spotify",
    "code": 200,
@@ -1260,7 +1245,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-22T18:00:13Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-22T18:00:13Z"
   },
   {
@@ -1740,7 +1725,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-12-11T03:47:54Z"
   },
   {
@@ -1875,7 +1860,7 @@
     "/tracklists/marco-lys-il-muretto-jesolo-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
@@ -2117,21 +2102,6 @@
    "page_count": 3,
    "checked": "2026-12-16T20:01:09Z",
    "first_seen": "2026-11-20T18:47:00Z"
-  },
-  {
-   "url": "https://soundcloud.com/crosstownrebels/nicolas-masseyeff-parallelle-renegade-adam-ten-mita-gami-remix",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "Nicolas Masseyeff & Parallelle - Renegade (Adam Ten & Mita Gami Remix) by Crosstown Rebels",
-   "pages": [
-    "/tracklists/keinemusik-exit-festival-mts-dance-arena-novi-sad-2023",
-    "/tracklists/rafael-cheetah-print-showcase-lost-beach-club-montanita-2026",
-    "/tracklists/rafael-norish-fm"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-10T01:04:14Z",
-   "first_seen": "2026-12-11T03:47:54Z"
   },
   {
    "url": "https://soundcloud.com/devaultmusic/cloonee-x-rated-devault-remix",
@@ -2550,7 +2520,7 @@
     "/tracklists/lp-giobbi-solomun-warm-up-los-angeles-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-12-07T23:59:41Z"
   },
   {
@@ -2790,7 +2760,7 @@
     "/tracklists/kevin-mckay-beyond-fire-london-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
@@ -2972,7 +2942,7 @@
     "/tracklists/sidney-charles-ade-crane-sessions-faralda-crane-hotel-2026"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -3014,8 +2984,22 @@
     "/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-12-08T22:03:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1DdpxHPTsrivn3X0KumOQz",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Renegade - Adam Ten & Mita Gami Remix",
+   "pages": [
+    "/tracklists/keinemusik-exit-festival-mts-dance-arena-novi-sad-2023",
+    "/tracklists/rafael-norish-fm"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-11-18T19:00:26Z"
   },
   {
    "url": "https://open.spotify.com/track/1DeLIV2cLiRS0vxdEdXcdA",
@@ -3102,20 +3086,6 @@
    "first_seen": "2026-12-12T03:40:44Z"
   },
   {
-   "url": "https://open.spotify.com/track/1LxrKtCCee1Fie7dlEv0Iw",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Raving - Original Mix",
-   "pages": [
-    "/tracklists/green-velvet-defected-malta-the-ditch-valletta-2024",
-    "/tracklists/marco-lys-il-muretto-jesolo-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-22T18:00:13Z",
-   "first_seen": "2026-12-12T03:40:44Z"
-  },
-  {
    "url": "https://open.spotify.com/track/1NUIuPjVHeH3jsLQAZ58ee",
    "kind": "spotify",
    "code": 200,
@@ -3140,7 +3110,7 @@
     "/tracklists/franky-rizardo-flow-superclub-peru-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-21T17:45:35Z",
+   "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-12-15T07:55:03Z"
   },
   {
@@ -3268,8 +3238,36 @@
    "page_count": 2,
    "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-12-15T07:55:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1l4Zm4eLyXdLQxiTXRAx4z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Loco",
+   "pages": [
+    "/friday",
+    "/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-05T18:55:34Z",
+   "first_seen": "2026-12-18T16:28:45Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1lbNgoJ5iMrMluCyhI4OQP",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Victory Lap",
+   "pages": [
+    "/tracklists/sammy-virji-asia-tour-zerotokyo-2025",
+    "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-25T20:08:22Z",
+   "first_seen": "2026-12-18T16:28:45Z"
   }
  ],
  "anchors_broken": [],
- "summary": "12 broken, 5 moved, 3131 read differently, 0 broken anchors, 7696 of 17837 links checked in the last 10 days"
+ "summary": "12 broken, 5 moved, 3078 read differently, 0 broken anchors, 7695 of 17865 links checked in the last 10 days"
 }
