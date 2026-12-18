@@ -1,5 +1,5 @@
 {
-"generated": "2026-12-17T15:53:32+00:00",
+"generated": "2026-12-18T15:51:20+00:00",
 "events": [
 {
 "date": "2026-12-19",
@@ -7,6 +7,13 @@
 "venue": "ReelWorks Denver",
 "city": "Denver",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P-4I"
+},
+{
+"date": "2027-01-15",
+"artist": "Nala",
+"venue": "Club Vinyl",
+"city": "Denver",
+"url": "https://www.ticketweb.com/event/nala-club-vinyl-tickets/15121643"
 },
 {
 "date": "2027-02-13",

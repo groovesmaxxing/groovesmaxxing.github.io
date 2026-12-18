@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-17T15:53:32+00:00",
+"generated": "2026-12-18T15:51:20+00:00",
 "artist_count": 705,
-"artists_with_events": 121,
+"artists_with_events": 123,
 "events": [
 {
 "date": "2026-12-18",
@@ -787,6 +787,15 @@
 "artist": "Infected Mushroom"
 },
 {
+"date": "2027-01-15",
+"event": "Nala",
+"venue": "Club Vinyl",
+"city": "Denver",
+"region": "CO",
+"url": "https://www.ticketweb.com/event/nala-club-vinyl-tickets/15121643",
+"artist": "Nala"
+},
+{
 "date": "2027-01-16",
 "event": "AYYBO",
 "venue": "History Toronto",
@@ -1136,6 +1145,15 @@
 "region": "VIC",
 "url": "https://www.moshtix.com.au/v2/event/drama-usa-/200689",
 "artist": "DRAMA"
+},
+{
+"date": "2027-02-05",
+"event": "Modern Funktion",
+"venue": "NX",
+"city": "Newcastle Upon Tyne",
+"region": "GB",
+"url": "https://www.universe.com/events/modern-funktion-tickets-CPNZBV?ref=ticketmaster",
+"artist": "Dennis Quin"
 },
 {
 "date": "2027-02-05",
@@ -2587,6 +2605,15 @@
 "artist": "Midnight Generation"
 },
 {
+"date": "2027-05-28",
+"event": "Solomun (21+ Event)",
+"venue": "Under the 'K' Bridge Park",
+"city": "Brooklyn",
+"region": "NY",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkaJ4",
+"artist": "Solomun"
+},
+{
 "date": "2027-05-29",
 "event": "Adriatique",
 "venue": "Festival Hall At Navy Pier",
@@ -2621,6 +2648,15 @@
 "region": "NY",
 "url": "https://www.ticketmaster.com/odd-mob-new-york-new-york-05-29-2027/event/00006436DE90D883",
 "artist": "San Pacho"
+},
+{
+"date": "2027-05-29",
+"event": "Solomun (21+ Event)",
+"venue": "Under the 'K' Bridge Park",
+"city": "Brooklyn",
+"region": "NY",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkabo",
+"artist": "Solomun"
 },
 {
 "date": "2027-06-04",
@@ -3092,6 +3128,15 @@
 },
 {
 "date": "2027-11-26",
+"event": "Pete Tong presents Ibiza Classics",
+"venue": "OVO Hydro",
+"city": "Glasgow",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/pete-tong-presents-ibiza-classics-glasgow-26-11-2027/event/36006589EB1C965B",
+"artist": "Pete Tong"
+},
+{
+"date": "2027-11-26",
 "event": "Purple Disco Machine",
 "venue": "Vorst Nationaal/Forest National",
 "city": "Forest (Brussels)",
@@ -3100,12 +3145,30 @@
 "artist": "Purple Disco Machine"
 },
 {
+"date": "2027-11-27",
+"event": "Pete Tong - Venue Premium Tickets",
+"venue": "AO Arena",
+"city": "Manchester",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/pete-tong-venue-premium-tickets-manchester-27-11-2027/event/1F00658ECFFA3C55",
+"artist": "Pete Tong"
+},
+{
 "date": "2027-11-28",
 "event": "Pete Tong Presents Ibiza Classics",
 "venue": "Leeds First Direct Bank Arena",
 "city": "Leeds",
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/pete-tong-presents-ibiza-classics-leeds-28-11-2027/event/1F006589EED960B7",
+"artist": "Pete Tong"
+},
+{
+"date": "2027-12-03",
+"event": "Pete Tong Presents Ibiza Classics",
+"venue": "Motorpoint Arena Nottingham",
+"city": "Nottingham",
+"region": "GB",
+"url": "https://www.ticketmaster.co.uk/pete-tong-presents-ibiza-classics-nottingham-03-12-2027/event/35006588393B8551",
 "artist": "Pete Tong"
 },
 {
