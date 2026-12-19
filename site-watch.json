@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-19T10:39:47Z",
+ "generated": "2026-12-19T19:45:28Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 103,
+   "ms": 113,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 56,
+   "ms": 92,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 60,
+   "ms": 73,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 76,
+   "ms": 81,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 77,
+   "ms": 79,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 73,
+   "ms": 85,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 104,
+   "ms": 95,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 189,
+   "ms": 82,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 106,
+   "ms": 113,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 70,
+   "ms": 80,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 54,
+   "ms": 117,
    "state": "ok",
-   "note": "generated 2026-12-18T15:51:20"
+   "note": "generated 2026-12-19T15:03:32"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 96,
+   "ms": 99,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 60,
+   "ms": 174,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 115,
+  "ms": 1,
   "note": "no answer: <urlopen error [Errno -2] Name or service not known>"
  },
  "workflows": {
@@ -113,8 +113,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-18T15:52:03Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50330665607",
+    "at": "2026-12-19T15:04:02Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50502152167",
     "state": "ok"
    },
    {
@@ -123,8 +123,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-18T18:49:00Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50364502123",
+    "at": "2026-12-19T18:19:32Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50522716817",
     "state": "ok"
    },
    {
@@ -133,8 +133,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-18T16:29:07Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50338332348",
+    "at": "2026-12-19T15:35:31Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50505656190",
     "state": "ok"
    },
    {
@@ -143,8 +143,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-18T17:15:52Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50347160429",
+    "at": "2026-12-19T15:05:03Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50502487967",
     "state": "ok"
    },
    {
@@ -153,8 +153,8 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-19T08:09:17Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50463569861",
+    "at": "2026-12-19T18:37:14Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50524596625",
     "state": "failed"
    },
    {
@@ -200,12 +200,12 @@
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-18, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-19, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-18, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-19, 0 days old"
    },
    {
     "state": "ok",
