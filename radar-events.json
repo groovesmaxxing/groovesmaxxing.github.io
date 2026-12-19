@@ -1,62 +1,8 @@
 {
-"generated": "2026-12-18T15:51:20+00:00",
+"generated": "2026-12-19T15:03:32+00:00",
 "artist_count": 705,
-"artists_with_events": 123,
+"artists_with_events": 124,
 "events": [
-{
-"date": "2026-12-18",
-"event": "Fcukers",
-"venue": "Brooklyn Paramount",
-"city": "Brooklyn",
-"region": "NY",
-"url": "https://www.ticketmaster.com/fcukers-brooklyn-new-york-12-18-2026/event/000065450681D65F",
-"artist": "Fcukers"
-},
-{
-"date": "2026-12-18",
-"event": "GENESI (21+)",
-"venue": "1015 Folsom",
-"city": "San Francisco",
-"region": "CA",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAAC9",
-"artist": "GENESI"
-},
-{
-"date": "2026-12-18",
-"event": "SnowRow Festival Arosa | Weekend Pass (18.-20.12.2026)",
-"venue": "Arosa",
-"city": "Switzerland",
-"region": "CH",
-"url": "https://www.ticketmaster.ch/event/snowrow-festival-arosa-%7C-weekend-pass-18-20122026--tickets/1982622580?language=en-us",
-"artist": "Jansons"
-},
-{
-"date": "2026-12-18",
-"event": "Lee Burridge: Extended Set",
-"venue": "Joshua Brooks",
-"city": "Manchester",
-"region": "GB",
-"url": "https://www.universe.com/events/lee-burridge-extended-set-tickets-KMP2WN?ref=ticketmaster",
-"artist": "Lee Burridge"
-},
-{
-"date": "2026-12-18",
-"event": "Twin Diplomacy | 4AM License",
-"venue": "CODA",
-"city": "Toronto",
-"region": "ON",
-"url": "https://www.ticketweb.ca/event/twin-diplomacy-4am-license-coda-tickets/14193774",
-"artist": "Twin Diplomacy"
-},
-{
-"date": "2026-12-18",
-"event": "SnowRow Festival Arosa | Weekend Pass (18.-20.12.2026)",
-"venue": "Arosa",
-"city": "Switzerland",
-"region": "CH",
-"url": "https://www.ticketmaster.ch/event/snowrow-festival-arosa-%7C-weekend-pass-18-20122026--tickets/1982622580?language=en-us",
-"artist": "Us Two"
-},
 {
 "date": "2026-12-19",
 "event": "Bohemia Presents Avangart Tabldot",
@@ -68,11 +14,11 @@
 },
 {
 "date": "2026-12-19",
-"event": "Chinese Laundry Invites CLUB SWEAT FT JACKIE HOLLANDER [USA] + MORE TBA",
+"event": "Chinese Laundry Invites CLUB SWEAT FT JACKIE HOLLANDER [USA] + STACIE FIELDS + MORE TBA",
 "venue": "Chinese Laundry",
 "city": "Sydney",
 "region": "NSW",
-"url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-club-sweat-ft-jackie-hollander-usa-more-tba/202645",
+"url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-club-sweat-ft-jackie-hollander-usa-stacie-fields-more-tba/202645",
 "artist": "Jackie Hollander"
 },
 {
@@ -815,6 +761,15 @@
 },
 {
 "date": "2027-01-16",
+"event": "Hills - Ages 18+",
+"venue": "Decca Live",
+"city": "Jacksonville",
+"region": "FL",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVFd",
+"artist": "HILLS"
+},
+{
+"date": "2027-01-16",
 "event": "Infected Mushroom",
 "venue": "Kemistry Nightclub",
 "city": "Fort Lauderdale",
@@ -1067,6 +1022,15 @@
 },
 {
 "date": "2027-01-30",
+"event": "Layton Giordani (18 and Over)",
+"venue": "ReelWorks Denver",
+"city": "Denver",
+"region": "CO",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7FfN",
+"artist": "Layton Giordani"
+},
+{
+"date": "2027-01-30",
 "event": "Houseology pres. Marsolo",
 "venue": "The Rechabite",
 "city": "Perth",
@@ -1172,6 +1136,15 @@
 "region": "AE",
 "url": "https://www.ticketmaster.ae/event/marco-carola-presents-music-on-%7C-pacha-icons-tickets/712951549",
 "artist": "Marco Carola"
+},
+{
+"date": "2027-02-05",
+"event": "Tobiahs - Ages 16+",
+"venue": "Bluebird Theatre",
+"city": "Denver",
+"region": "CO",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANb6",
+"artist": "Tobiahs"
 },
 {
 "date": "2027-02-05",
@@ -1400,12 +1373,30 @@
 },
 {
 "date": "2027-02-19",
+"event": "Layton Giordani",
+"venue": "Rebel - ON",
+"city": "Toronto",
+"region": "ON",
+"url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAvM3_",
+"artist": "Layton Giordani"
+},
+{
+"date": "2027-02-19",
 "event": "LAYTON GIORDANI",
 "venue": "REBEL",
 "city": "Toronto",
 "region": "ON",
 "url": "https://www.ticketweb.ca/event/layton-giordani-rebel-tickets/14316154",
 "artist": "Layton Giordani"
+},
+{
+"date": "2027-02-19",
+"event": "Max Styler - Ages 18+",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAyqJ",
+"artist": "Max Styler"
 },
 {
 "date": "2027-02-19",
@@ -1598,6 +1589,15 @@
 },
 {
 "date": "2027-02-26",
+"event": "Layton Giordani - Ages 18+",
+"venue": "Rockwell at The Complex - UT",
+"city": "Salt Lake City",
+"region": "UT",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Ffx",
+"artist": "Layton Giordani"
+},
+{
+"date": "2027-02-26",
 "event": "Westend - Ages 21+",
 "venue": "Brooklyn Steel",
 "city": "Brooklyn",
@@ -1640,6 +1640,15 @@
 "region": "GB",
 "url": "https://www.universe.com/events/julian-fijma-tickets-ZY1KS9?ref=ticketmaster",
 "artist": "Julian Fijma"
+},
+{
+"date": "2027-02-27",
+"event": "Layton Giordani (18+ Event)",
+"venue": "SILO",
+"city": "Dallas",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAs_p",
+"artist": "Layton Giordani"
 },
 {
 "date": "2027-02-27",
@@ -2297,6 +2306,96 @@
 "region": "VIC",
 "url": "https://www.moshtix.com.au/v2/event/whomadewho-dnk-australia-2027/203201",
 "artist": "WhoMadeWho"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "ALISHA"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "AYYBO"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Ahmed Spins"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Chris Lake"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Devault"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Josh Baker"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Odd Mob"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Ranger Trucco"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Sammy Virji"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Willo"
 },
 {
 "date": "2027-04-17",
