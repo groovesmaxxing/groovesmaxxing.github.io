@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-18T23:51:39Z",
+ "generated": "2026-12-19T10:39:47Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 149,
+   "ms": 103,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 139,
+   "ms": 56,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 92,
+   "ms": 60,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 175,
+   "ms": 76,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 141,
+   "ms": 77,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 156,
+   "ms": 73,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 129,
+   "ms": 104,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 132,
+   "ms": 189,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 151,
+   "ms": 106,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 145,
+   "ms": 70,
    "state": "ok",
    "note": "generated 2026-12-18"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 116,
+   "ms": 54,
    "state": "ok",
    "note": "generated 2026-12-18T15:51:20"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 145,
+   "ms": 96,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 79,
+   "ms": 60,
    "state": "ok",
    "note": null
   }
@@ -96,12 +96,13 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 134,
-  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+  "ms": 115,
+  "note": "no answer: <urlopen error [Errno -2] Name or service not known>"
  },
  "workflows": {
   "state": "failed",
   "failed": [
+   "recognizer uptime",
    "site check",
    "site data"
   ],
@@ -149,12 +150,12 @@
    {
     "name": "recognizer uptime",
     "status": "completed",
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-18T23:03:30Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50406918146",
-    "state": "ok"
+    "at": "2026-12-19T08:09:17Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50463569861",
+    "state": "failed"
    },
    {
     "name": "site check",
@@ -184,52 +185,52 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-11, 7 days old"
+    "text": "friday.html carries the newest week: 2026-12-11, 8 days old"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-17, 1 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-17, 2 days old"
    },
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-11, 7 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-11, 8 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-18, 0 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-18, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-18, 0 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-18, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-18, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-18, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-18, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-18, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-18, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-18, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-18, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-18, 1 days old"
    },
    {
     "state": "warn",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 15 days old"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 16 days old"
    },
    {
     "state": "ok",
@@ -239,5 +240,5 @@
   ]
  },
  "state": "down",
- "summary": "recognizer down; failed workflows: site check, site data; freshness warn"
+ "summary": "recognizer down; failed workflows: recognizer uptime, site check, site data; freshness warn"
 }
