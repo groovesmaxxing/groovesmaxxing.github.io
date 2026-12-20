@@ -1,62 +1,8 @@
 {
-"generated": "2026-12-19T15:03:32+00:00",
+"generated": "2026-12-20T15:19:02+00:00",
 "artist_count": 705,
-"artists_with_events": 124,
+"artists_with_events": 121,
 "events": [
-{
-"date": "2026-12-19",
-"event": "Bohemia Presents Avangart Tabldot",
-"venue": "Bohemia Beach Club | FIVE Palm",
-"city": "Dubai",
-"region": "AE",
-"url": "https://www.ticketmaster.ae/event/bohemia-presents-avangart-tabldot-tickets/236386214",
-"artist": "Avangart Tabldot"
-},
-{
-"date": "2026-12-19",
-"event": "Chinese Laundry Invites CLUB SWEAT FT JACKIE HOLLANDER [USA] + STACIE FIELDS + MORE TBA",
-"venue": "Chinese Laundry",
-"city": "Sydney",
-"region": "NSW",
-"url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-club-sweat-ft-jackie-hollander-usa-stacie-fields-more-tba/202645",
-"artist": "Jackie Hollander"
-},
-{
-"date": "2026-12-19",
-"event": "LOS 40DANCE",
-"venue": "Live Las Ventas",
-"city": "Madrid",
-"region": "ES",
-"url": "https://www.ticketmaster.es/event/los-40dance-tickets/1850100541?language=en-us",
-"artist": "Jonas Blue"
-},
-{
-"date": "2026-12-19",
-"event": "WHP presents: 20 Years of The Warehouse Project Pt 2",
-"venue": "Depot Mayfield",
-"city": "Manchester",
-"region": "GB",
-"url": "https://www.ticketmaster.co.uk/whp-presents-20-years-of-the-manchester-19-12-2026/event/35006545C82A5505",
-"artist": "Seth Troxler"
-},
-{
-"date": "2026-12-19",
-"event": "Spilt Milk Geelong | 2026",
-"venue": "GMHBA Stadium",
-"city": "South Geelong",
-"region": "VIC",
-"url": "https://www.moshtix.com.au/v2/event/spilt-milk-geelong-2026/198094",
-"artist": "Tobiahs"
-},
-{
-"date": "2026-12-19",
-"event": "Twin Diplomacy - Ages 18+",
-"venue": "ReelWorks Denver",
-"city": "Denver",
-"region": "CO",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7P-4I",
-"artist": "Twin Diplomacy"
-},
 {
 "date": "2026-12-20",
 "event": "Spilt Milk Perth | 2026",
