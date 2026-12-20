@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-19T19:45:28Z",
+ "generated": "2026-12-20T01:49:28Z",
  "events": [
+  {
+   "at": "2026-12-20T01:49:28Z",
+   "what": "recognizer",
+   "from": "down",
+   "to": "up",
+   "detail": "709 ms"
+  },
+  {
+   "at": "2026-12-20T01:49:28Z",
+   "what": "freshness F-18",
+   "from": "ok",
+   "to": "warn",
+   "detail": "friday.html carries the newest week: 2026-12-11, 9 days old"
+  },
+  {
+   "at": "2026-12-20T01:49:28Z",
+   "what": "site watch",
+   "from": "down",
+   "to": "wrong",
+   "detail": "recognizer up; failed workflows: recognizer uptime, site check, site data; freshness warn"
+  },
   {
    "at": "2026-12-19T10:39:47Z",
    "what": "workflow recognizer uptime",
