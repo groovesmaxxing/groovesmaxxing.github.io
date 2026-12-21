@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-20T15:47:56Z",
+ "generated": "2026-12-21T19:55:45Z",
  "pages": 1214,
  "links": {
-  "checkable": 17918,
+  "checkable": 17911,
   "by_kind": {
-   "other": 8489,
+   "other": 8482,
    "spotify": 6479,
    "soundcloud": 1568,
    "youtube": 1382
   },
-  "checked_within_recheck": 7698,
+  "checked_within_recheck": 7694,
   "asked_this_run": 700,
-  "unknown": 8796,
+  "unknown": 8793,
   "budget": 700,
   "recheck_days": 10
  },
@@ -1158,7 +1158,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
@@ -1190,6 +1190,21 @@
    "page_count": 3,
    "checked": "2026-12-20T15:47:56Z",
    "first_seen": "2026-11-23T22:12:25Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/13vrW50V6AW0Tk9BADcJmI",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "La Pista",
+   "pages": [
+    "/index",
+    "/tracklists/grossomoddo-mtgd-on-the-beach-art-basel-miami-beach-2026",
+    "/upcoming"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-18T16:28:45Z",
+   "first_seen": "2026-12-21T19:55:45Z"
   },
   {
    "url": "https://open.spotify.com/track/1DFzUEFhOXRiYQcArxEEsk",
@@ -1293,7 +1308,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
@@ -1398,7 +1413,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
@@ -1458,7 +1473,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
@@ -1582,21 +1597,6 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
-   "url": "https://open.spotify.com/track/4NhDe4ruxNVqbXPrSaU7en",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Rebolando",
-   "pages": [
-    "/friday",
-    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
-    "/upcoming"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-06T18:50:46Z",
-   "first_seen": "2026-10-31T15:51:03Z"
-  },
-  {
    "url": "https://open.spotify.com/track/4O6Bf5SaAY5afetkGYgwwj",
    "kind": "spotify",
    "code": 200,
@@ -1638,7 +1638,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-11-25T20:08:22Z"
   },
   {
@@ -3239,7 +3239,7 @@
     "/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025"
    ],
    "page_count": 2,
-   "checked": "2026-11-25T20:08:22Z",
+   "checked": "2026-12-21T19:55:45Z",
    "first_seen": "2026-12-18T16:28:45Z"
   },
   {
@@ -3272,5 +3272,5 @@
   }
  ],
  "anchors_broken": [],
- "summary": "12 broken, 5 moved, 3028 read differently, 0 broken anchors, 7698 of 17918 links checked in the last 10 days"
+ "summary": "12 broken, 5 moved, 3022 read differently, 0 broken anchors, 7694 of 17911 links checked in the last 10 days"
 }
