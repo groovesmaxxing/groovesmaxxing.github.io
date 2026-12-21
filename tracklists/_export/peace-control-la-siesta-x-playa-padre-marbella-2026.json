@@ -5,12 +5,39 @@
  "set_title": "Peace Control @ LA SIESTA x Playa Padre, Marbella 2026",
  "set_slug": "peace-control-la-siesta-x-playa-padre-marbella-2026",
  "page_url": "https://groovesmaxxing.com/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026",
- "rows": [],
+ "rows": [
+  {
+   "seconds": 1180,
+   "at": "19:40",
+   "artist": null,
+   "title": null,
+   "name": "ID - ID",
+   "named": false,
+   "track_id": null,
+   "people": 1,
+   "sources": [
+    "placement"
+   ]
+  },
+  {
+   "seconds": 2080,
+   "at": "34:40",
+   "artist": null,
+   "title": null,
+   "name": "ID - ID",
+   "named": false,
+   "track_id": null,
+   "people": 1,
+   "sources": [
+    "placement"
+   ]
+  }
+ ],
  "diff": {
-  "agree": 0,
+  "agree": 2,
   "names_an_id_row": [],
   "differs": [],
   "new": [],
-  "page_only": 26
+  "page_only": 24
  }
 }

@@ -1,0 +1,24 @@
+{
+ "set_key": "youtube:tVkIquevWIg",
+ "platform": "youtube",
+ "source_url": "https://www.youtube.com/watch?v=tVkIquevWIg",
+ "set_title": "NO STATIC @ Knockdown Center, New York",
+ "set_slug": null,
+ "page_url": null,
+ "rows": [
+  {
+   "seconds": 3695,
+   "at": "1:01:35",
+   "artist": null,
+   "title": null,
+   "name": "ID - ID",
+   "named": false,
+   "track_id": null,
+   "people": 1,
+   "sources": [
+    "placement"
+   ]
+  }
+ ],
+ "diff": null
+}
