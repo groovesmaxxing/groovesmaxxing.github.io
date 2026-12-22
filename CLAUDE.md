@@ -53,6 +53,7 @@ A static website. Every page is a `.html` file in this repo, written by hand or 
 | `privacy.html`, `terms.html` | Legal pages for the scan feature |
 | `404.html` | Page shown for missing URLs |
 | `google04d31c35e73795cf.html` | Google Search Console ownership check. Do not delete |
+| `4b239fddcd008b1cba215717557efe2a.txt` | IndexNow key file: lets the laptop tell Bing and the other IndexNow engines which pages changed. Do not delete |
 
 ### Shared files
 
