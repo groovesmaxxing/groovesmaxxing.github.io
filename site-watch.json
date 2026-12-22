@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-22T06:59:16Z",
+ "generated": "2026-12-22T14:55:45Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 152,
+   "ms": 181,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 134,
+   "ms": 93,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 84,
+   "ms": 144,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 98,
+   "ms": 179,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 82,
+   "ms": 99,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 103,
+   "ms": 251,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 144,
+   "ms": 112,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 103,
+   "ms": 90,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 88,
+   "ms": 135,
    "state": "ok",
    "note": "generated 2026-12-22"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 60,
+   "ms": 83,
    "state": "ok",
    "note": "generated 2026-12-22"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 88,
+   "ms": 143,
    "state": "ok",
    "note": "generated 2026-12-21T19:09:56"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 89,
+   "ms": 94,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 76,
+   "ms": 75,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 7315,
+  "ms": 1043,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -153,8 +153,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-22T02:37:47Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50955645943",
+    "at": "2026-12-22T09:33:01Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51023212876",
     "state": "ok"
    },
    {
