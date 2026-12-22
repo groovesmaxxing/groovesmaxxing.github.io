@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-22T14:55:45Z",
+ "generated": "2026-12-22T20:47:32Z",
  "events": [
+  {
+   "at": "2026-12-22T20:47:32Z",
+   "what": "freshness F-18",
+   "from": "fail",
+   "to": "ok",
+   "detail": "friday.html carries the newest week: 2026-12-18, 4 days old"
+  },
+  {
+   "at": "2026-12-22T20:47:32Z",
+   "what": "freshness F-24",
+   "from": "warn",
+   "to": "ok",
+   "detail": "the newsletter hub carries the newest issue: 2026-12-18, 4 days old"
+  },
+  {
+   "at": "2026-12-22T20:47:32Z",
+   "what": "site watch",
+   "from": "wrong",
+   "to": "warn",
+   "detail": "recognizer up; freshness warn"
+  },
   {
    "at": "2026-12-22T06:59:16Z",
    "what": "workflow pages build and deployment",
