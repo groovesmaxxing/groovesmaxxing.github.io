@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-21T17:50:34Z",
+ "generated": "2026-12-22T00:24:33Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 192,
+   "ms": 195,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 111,
+   "ms": 223,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 78,
+   "ms": 164,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 105,
+   "ms": 144,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 90,
+   "ms": 119,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 125,
+   "ms": 342,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 126,
+   "ms": 158,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 223,
+   "ms": 382,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 265,
+   "ms": 447,
    "state": "ok",
-   "note": "generated 2026-12-21"
+   "note": "generated 2026-12-22"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 240,
+   "ms": 277,
    "state": "ok",
-   "note": "generated 2026-12-21"
+   "note": "generated 2026-12-22"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 116,
+   "ms": 73,
    "state": "ok",
-   "note": "generated 2026-12-20T15:19:02"
+   "note": "generated 2026-12-21T19:09:56"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 294,
+   "ms": 298,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 98,
+   "ms": 83,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 1139,
+  "ms": 1577,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -106,7 +106,8 @@
  "workflows": {
   "state": "failed",
   "failed": [
-   "site check"
+   "pages build and deployment",
+   "site data"
   ],
   "runs": [
    {
@@ -115,8 +116,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-20T15:19:50Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50642637061",
+    "at": "2026-12-21T19:10:37Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50876658965",
     "state": "ok"
    },
    {
@@ -125,8 +126,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-20T18:16:28Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50661933719",
+    "at": "2026-12-21T22:01:34Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50909550809",
     "state": "ok"
    },
    {
@@ -135,19 +136,19 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-20T15:48:19Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50646013047",
+    "at": "2026-12-21T19:56:02Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50885717490",
     "state": "ok"
    },
    {
     "name": "pages build and deployment",
-    "status": "completed",
-    "conclusion": "success",
+    "status": "pending",
+    "conclusion": null,
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-21T17:16:53Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50855711388",
-    "state": "ok"
+    "at": "2026-12-22T00:24:35Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50934667274",
+    "state": "failed"
    },
    {
     "name": "recognizer uptime",
@@ -155,92 +156,92 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-21T11:58:24Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50795457614",
+    "at": "2026-12-21T20:59:07Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50897584716",
     "state": "ok"
    },
    {
     "name": "site check",
-    "status": "completed",
-    "conclusion": "failure",
+    "status": "in_progress",
+    "conclusion": null,
     "event": "push",
     "branch": "main",
-    "at": "2026-12-21T17:14:35Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50855398617",
-    "state": "failed"
+    "at": "2026-12-22T00:24:37Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50934669742",
+    "state": "running"
    },
    {
     "name": "site data",
-    "status": "completed",
-    "conclusion": "success",
+    "status": "pending",
+    "conclusion": null,
     "event": "push",
     "branch": "main",
-    "at": "2026-12-21T17:17:32Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50855398627",
-    "state": "ok"
+    "at": "2026-12-22T00:24:35Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/50934669975",
+    "state": "failed"
    }
   ]
  },
  "freshness": {
-  "state": "warn",
+  "state": "fail",
   "rows": [
    {
-    "state": "warn",
+    "state": "fail",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-11, 10 days old"
+    "text": "friday.html carries the newest week: 2026-12-11, 11 days old (limit 10)"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-21, 0 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-21, 1 days old"
    },
    {
     "state": "warn",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-11, 10 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-11, 11 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-20, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-21, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-20, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-21, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-21, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-22, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-21, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-22, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-21, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-22, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-21, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-22, 0 days old"
    },
    {
     "state": "warn",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 18 days old"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 19 days old"
    },
    {
     "state": "ok",
     "id": "F-40",
-    "text": "the artist count on the home page and in artists-index.json equals the number of profiles: 787 everywhere"
+    "text": "the artist count on the home page and in artists-index.json equals the number of profiles: 789 everywhere"
    }
   ]
  },
  "state": "wrong",
- "summary": "recognizer up; failed workflows: site check; freshness warn"
+ "summary": "recognizer up; failed workflows: pages build and deployment, site data; freshness fail"
 }
