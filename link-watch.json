@@ -1,21 +1,34 @@
 {
- "generated": "2026-12-22T17:39:23Z",
- "pages": 1216,
+ "generated": "2026-12-23T17:31:32Z",
+ "pages": 1217,
  "links": {
-  "checkable": 18467,
+  "checkable": 18739,
   "by_kind": {
-   "other": 8708,
-   "spotify": 6773,
-   "soundcloud": 1598,
-   "youtube": 1388
+   "other": 8846,
+   "spotify": 6881,
+   "soundcloud": 1623,
+   "youtube": 1389
   },
-  "checked_within_recheck": 7692,
+  "checked_within_recheck": 7690,
   "asked_this_run": 700,
-  "unknown": 9159,
+  "unknown": 9315,
   "budget": 700,
   "recheck_days": 10
  },
  "broken": [
+  {
+   "url": "https://soundcloud.com/bautistamx/bautista-gam",
+   "kind": "soundcloud",
+   "code": 404,
+   "note": null,
+   "title": null,
+   "pages": [
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026"
+   ],
+   "page_count": 1,
+   "checked": "2026-12-23T17:31:32Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
   {
    "url": "https://soundcloud.com/brandonsounds/bountyhunter-dimitri-vegas-junkie-kid-woops-brandon-remix",
    "kind": "soundcloud",
@@ -507,6 +520,23 @@
    "first_seen": "2026-12-08T22:03:03Z"
   },
   {
+   "url": "https://open.spotify.com/track/5QuiMSE8sWvGQ60RxUSvET",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Pacha",
+   "pages": [
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza",
+    "/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026",
+    "/tracklists/samm-be-shelter-amsterdam-2026",
+    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
+   ],
+   "page_count": 5,
+   "checked": "2026-11-29T18:50:49Z",
+   "first_seen": "2026-12-08T22:03:03Z"
+  },
+  {
    "url": "https://soundcloud.com/brunellobeats/ghost-dance",
    "kind": "soundcloud",
    "code": 200,
@@ -522,6 +552,23 @@
    "page_count": 5,
    "checked": "2026-11-27T19:37:55Z",
    "first_seen": "2026-10-30T16:48:35Z"
+  },
+  {
+   "url": "https://soundcloud.com/camelphat/landlords-nightmare",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Landlords Nightmare by CAMELPHAT",
+   "pages": [
+    "/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
+    "/tracklists/camelphat-mixmag-lab-london",
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/no-static-experts-only-festival-nyc-2026",
+    "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
+   ],
+   "page_count": 5,
+   "checked": "2026-12-14T02:10:08Z",
+   "first_seen": "2026-11-06T17:39:48Z"
   },
   {
    "url": "https://soundcloud.com/luchmusicc/pwf",
@@ -751,6 +798,38 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
+   "url": "https://open.spotify.com/track/3sCdCkVglGCFx5ZtOjS4wC",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Cardio",
+   "pages": [
+    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/tobehonest-splash-house-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/4DbMsA1xfyIJ1aDeoaw0fa",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Panteras",
+   "pages": [
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026",
+    "/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026",
+    "/tracklists/yamagucci-friends-la-2026-strange-house"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-10-17T13:53:46Z"
+  },
+  {
    "url": "https://open.spotify.com/track/4ZJjOEQLYmIPgsMBhl9a1l",
    "kind": "spotify",
    "code": 200,
@@ -781,22 +860,6 @@
    "page_count": 4,
    "checked": "2026-11-27T19:37:55Z",
    "first_seen": "2026-11-10T18:11:51Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/5QuiMSE8sWvGQ60RxUSvET",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Pacha",
-   "pages": [
-    "/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza",
-    "/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026",
-    "/tracklists/samm-be-shelter-amsterdam-2026",
-    "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-11-29T18:50:49Z",
-   "first_seen": "2026-12-08T22:03:03Z"
   },
   {
    "url": "https://open.spotify.com/track/5mV3SAs5u4pBxVU7dyFoXp",
@@ -925,22 +988,6 @@
    "page_count": 4,
    "checked": "2026-11-26T19:47:56Z",
    "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://soundcloud.com/camelphat/landlords-nightmare",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "Landlords Nightmare by CAMELPHAT",
-   "pages": [
-    "/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
-    "/tracklists/camelphat-mixmag-lab-london",
-    "/tracklists/no-static-experts-only-festival-nyc-2026",
-    "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
-   ],
-   "page_count": 4,
-   "checked": "2026-12-14T02:10:08Z",
-   "first_seen": "2026-11-06T17:39:48Z"
   },
   {
    "url": "https://soundcloud.com/chrislake/chris-lake-turn-off-the-lights-ft-alexis-roberts-1",
@@ -1231,6 +1278,22 @@
    "first_seen": "2026-10-21T15:34:18Z"
   },
   {
+   "url": "https://soundcloud.com/viotmusic/cardio",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Cardio by Viot",
+   "pages": [
+    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/tobehonest-splash-house-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-03T12:51:01Z"
+  },
+  {
    "url": "https://soundcloud.com/volkoder/move-baby",
    "kind": "soundcloud",
    "code": 200,
@@ -1307,6 +1370,21 @@
    "first_seen": "2026-10-28T16:48:23Z"
   },
   {
+   "url": "https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Flexion",
+   "pages": [
+    "/friday",
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/samm-be-shelter-amsterdam-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-04T19:25:38Z",
+   "first_seen": "2026-12-06T18:50:46Z"
+  },
+  {
    "url": "https://open.spotify.com/track/0ovWLJ2gMOZMg5P2tus8Qx",
    "kind": "spotify",
    "code": 200,
@@ -1350,6 +1428,21 @@
    "page_count": 3,
    "checked": "2026-12-08T22:03:03Z",
    "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/1FA0Adwe8FnRNpja1KYyT5",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Back To Life",
+   "pages": [
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/reznik-samm-wecandance-beachfestival",
+    "/tracklists/samm-be-shelter-amsterdam-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-12T03:40:44Z"
   },
   {
    "url": "https://open.spotify.com/track/1I1J5PKyYma6QjBQTpQnNM",
@@ -1455,6 +1548,21 @@
    "page_count": 3,
    "checked": "2026-12-08T22:03:03Z",
    "first_seen": "2026-12-08T22:03:03Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/2AYebbKenqjmq5pOsn7L2o",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Italian Job",
+   "pages": [
+    "/tracklists/chasewest-crssd-festival-fall-san-diego-2026",
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/pedroz-the-terrace-club-space-miami"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-10T01:04:14Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://open.spotify.com/track/2PCu3SAbFOR3xf05PIvla4",
@@ -1667,21 +1775,6 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://open.spotify.com/track/3sCdCkVglGCFx5ZtOjS4wC",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Cardio",
-   "pages": [
-    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
-    "/tracklists/tobehonest-splash-house-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-11T03:47:54Z",
-   "first_seen": "2026-12-03T12:51:01Z"
-  },
-  {
    "url": "https://open.spotify.com/track/3vF5tKs2uDgmFd3TzwrJ17",
    "kind": "spotify",
    "code": 200,
@@ -1725,21 +1818,6 @@
    "page_count": 3,
    "checked": "2026-12-10T01:04:14Z",
    "first_seen": "2026-12-17T16:53:56Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/4DbMsA1xfyIJ1aDeoaw0fa",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Panteras",
-   "pages": [
-    "/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026",
-    "/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026",
-    "/tracklists/yamagucci-friends-la-2026-strange-house"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-10T01:04:14Z",
-   "first_seen": "2026-10-17T13:53:46Z"
   },
   {
    "url": "https://open.spotify.com/track/4N8Qj5PbJfZg3hKthJtelW",
@@ -1937,6 +2015,21 @@
    "first_seen": "2026-10-14T15:26:28Z"
   },
   {
+   "url": "https://open.spotify.com/track/6HTDX4qgjY6usYjtx18eWf",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "How Ya Feelin’",
+   "pages": [
+    "/tracklists/beave-love-to-be-arts-club-liverpool-2026",
+    "/tracklists/chasewest-crssd-festival-fall-san-diego-2026",
+    "/tracklists/toman-flow-club-space-miami-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
+  {
    "url": "https://open.spotify.com/track/6KqM3xmPIDonsTjCSGrrr5",
    "kind": "spotify",
    "code": 200,
@@ -1997,6 +2090,21 @@
    "first_seen": "2026-12-20T15:47:56Z"
   },
   {
+   "url": "https://open.spotify.com/track/6vLKVWEuOCQAWEaHv2yknm",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Like I Like It",
+   "pages": [
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/michael-bibi-nyc-block-party-brooklyn-navy-yard-2025",
+    "/tracklists/the-doorman-odd-mob-support-the-rechabite-perth-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
+  {
    "url": "https://open.spotify.com/track/725qN8zkQD5CvY46LNlYOb",
    "kind": "spotify",
    "code": 200,
@@ -2010,6 +2118,21 @@
    "page_count": 3,
    "checked": "2026-12-13T02:15:19Z",
    "first_seen": "2026-12-22T17:39:23Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/75EaT3OH1MdJxKT1ZUsNK0",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "I Am Somebody",
+   "pages": [
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/sterium-laroc-guaruja-sao-paulo-2025",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-08T22:03:03Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://open.spotify.com/track/76Lq3l4TEzt2javAjXezAr",
@@ -2057,21 +2180,6 @@
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
-   "url": "https://open.spotify.com/track/7KLsZrIzZc4S3sy3dYiX1g",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Bassline",
-   "pages": [
-    "/friday",
-    "/tracklists/layton-giordani-electric-island-toronto-2026",
-    "/upcoming"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-12-07T23:59:41Z"
-  },
-  {
    "url": "https://open.spotify.com/track/7MtmQJPiZiyNbp8Pnjv5e5",
    "kind": "spotify",
    "code": 200,
@@ -2085,6 +2193,21 @@
    "page_count": 3,
    "checked": "2026-12-16T04:50:45Z",
    "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/7hOwCb0vcnpNRBQUoI5smE",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "One More (feat. Ad-Apt) - Solomun Remix",
+   "pages": [
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/max-styler-portola-music-festival-2026",
+    "/tracklists/solomun-alexandra-palace-london-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-21T19:55:45Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://open.spotify.com/track/7nN1Cc3hgEfv1StKH7FaKt",
@@ -2130,6 +2253,21 @@
    "page_count": 3,
    "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-21T17:45:35Z"
+  },
+  {
+   "url": "https://soundcloud.com/adriatique/back-to-life",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Back To Life by Adriatique",
+   "pages": [
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/reznik-samm-wecandance-beachfestival",
+    "/tracklists/samm-be-shelter-amsterdam-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://soundcloud.com/anotr/how-you-feel-feat-leven-kali",
@@ -2220,6 +2358,21 @@
    "page_count": 3,
    "checked": "2026-12-10T01:04:14Z",
    "first_seen": "2026-11-06T17:39:48Z"
+  },
+  {
+   "url": "https://soundcloud.com/chris-lorenzo-1/londons-on-fire",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "London's On Fire by Chris Lorenzo",
+   "pages": [
+    "/tracklists/adam-sellouk-abstract-festival-2025",
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/max-styler-portola-music-festival-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-15T07:55:03Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://soundcloud.com/chrislake/5-chris-lake-x-amber-mark-in-my-head",
@@ -2355,6 +2508,21 @@
    "page_count": 3,
    "checked": "2026-12-15T07:55:03Z",
    "first_seen": "2026-11-18T19:00:26Z"
+  },
+  {
+   "url": "https://soundcloud.com/diynamic-music/notre-dame-troublemakers-2",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Notre Dame - Troublemakers by Diynamic Music",
+   "pages": [
+    "/tracklists/layton-giordani-la-fabrica-cordoba-2026",
+    "/tracklists/notre-dame-paranormal-la-clairiere-paris-2026",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://soundcloud.com/frankyrizardo/storm-queen-look-right-through-franky-rizardo-remix",
@@ -2567,6 +2735,21 @@
    "first_seen": "2026-12-03T12:51:01Z"
   },
   {
+   "url": "https://soundcloud.com/maxstyler/one-more-feat-ad-apt-sm-remix",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "One More (feat. Ad-Apt) [Solomun Remix] by Max Styler",
+   "pages": [
+    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
+    "/tracklists/max-styler-portola-music-festival-2026",
+    "/tracklists/solomun-alexandra-palace-london-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-21T19:55:45Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
+  {
    "url": "https://soundcloud.com/mochakkmusic/da-fonk-feat-joni",
    "kind": "soundcloud",
    "code": 200,
@@ -2625,6 +2808,21 @@
    "page_count": 3,
    "checked": "2026-12-17T16:53:56Z",
    "first_seen": "2026-11-20T18:47:00Z"
+  },
+  {
+   "url": "https://soundcloud.com/realmaup/like-i-like-it",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Like I Like It by Mau P",
+   "pages": [
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/michael-bibi-nyc-block-party-brooklyn-navy-yard-2025",
+    "/tracklists/the-doorman-odd-mob-support-the-rechabite-perth-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-23T17:31:32Z"
   },
   {
    "url": "https://soundcloud.com/rsquareddj/rockin-the-place-extended-mix",
@@ -2715,21 +2913,6 @@
    "page_count": 3,
    "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-12-07T23:59:41Z"
-  },
-  {
-   "url": "https://soundcloud.com/viotmusic/cardio",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "Cardio by Viot",
-   "pages": [
-    "/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026",
-    "/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026",
-    "/tracklists/tobehonest-splash-house-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-11T03:47:54Z",
-   "first_seen": "2026-12-03T12:51:01Z"
   },
   {
    "url": "https://soundcloud.com/volkoder/great",
@@ -2971,6 +3154,20 @@
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
+   "url": "https://open.spotify.com/track/0UdXQ7G3LnMqEjrIXWSSpN",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Can't Get Enough",
+   "pages": [
+    "/tracklists/mau-p-baddest-behaviour-brooklyn-army-terminal-new-york-2026",
+    "/tracklists/mau-p-xxx-radio-204"
+   ],
+   "page_count": 2,
+   "checked": "2026-12-11T03:47:54Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
+  {
    "url": "https://open.spotify.com/track/0ZnPwJf5MAd4gfLrc4Lztz",
    "kind": "spotify",
    "code": 200,
@@ -3055,20 +3252,6 @@
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
-   "url": "https://open.spotify.com/track/0jAw9jqDRPjnOuhTxMZAB5",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Flexion",
-   "pages": [
-    "/friday",
-    "/tracklists/samm-be-shelter-amsterdam-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-04T19:25:38Z",
-   "first_seen": "2026-12-06T18:50:46Z"
-  },
-  {
    "url": "https://open.spotify.com/track/0ko0sZ5hNieT3LRq2lOGl3",
    "kind": "spotify",
    "code": 200,
@@ -3097,6 +3280,20 @@
    "first_seen": "2026-11-23T22:12:25Z"
   },
   {
+   "url": "https://open.spotify.com/track/0tcNM9PPdMYv9S3tjuZSyV",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Desire",
+   "pages": [
+    "/tracklists/bob-moses-live-at-red-rocks",
+    "/tracklists/zhu-grace-tour-palacio-de-los-deportes-mexico-city-2024"
+   ],
+   "page_count": 2,
+   "checked": "2026-11-26T19:47:56Z",
+   "first_seen": "2026-12-23T17:31:32Z"
+  },
+  {
    "url": "https://open.spotify.com/track/0v6S9HPCQPylz0JbDGD4mN",
    "kind": "spotify",
    "code": 200,
@@ -3123,176 +3320,8 @@
    "page_count": 2,
    "checked": "2026-12-18T16:28:45Z",
    "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0yW3TTESj6QlwDKuZKbJF0",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Cigarette",
-   "pages": [
-    "/friday",
-    "/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-12-22T17:39:23Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/13hAF508C16rubwkXF0iBe",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Heart Moves",
-   "pages": [
-    "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026",
-    "/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-12-22T17:39:23Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1BBJd8Q3MFNCsExmWAcB71",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Waiting For You",
-   "pages": [
-    "/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026",
-    "/tracklists/volkoder-tomorrowland-weekend-2-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-26T19:47:56Z",
-   "first_seen": "2026-12-22T17:39:23Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1CM0kiqrtCSHClFjTccTOb",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Trippy Yeah",
-   "pages": [
-    "/tracklists/bedouin-teksupport-greenpoint-brooklyn-2025",
-    "/tracklists/black-coffee-mayan-warrior-burning-man-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-16T04:50:45Z",
-   "first_seen": "2026-11-19T19:08:14Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1D7N5b7U65usrIs7AQKStd",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Maybe",
-   "pages": [
-    "/tracklists/insct-z-files-34",
-    "/tracklists/pawsa-pawsa-in-the-park-gunnersbury-park-london-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-20T15:47:56Z",
-   "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1DSzKpOXZjYjLal49RcvRx",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "El House",
-   "pages": [
-    "/tracklists/franky-rizardo-flow-superclub-peru-2025",
-    "/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-18T16:28:45Z",
-   "first_seen": "2026-12-08T22:03:03Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1DdpxHPTsrivn3X0KumOQz",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Renegade - Adam Ten & Mita Gami Remix",
-   "pages": [
-    "/tracklists/keinemusik-exit-festival-mts-dance-arena-novi-sad-2023",
-    "/tracklists/rafael-norish-fm"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-10T01:04:14Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1DeLIV2cLiRS0vxdEdXcdA",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Cowboy Killer",
-   "pages": [
-    "/tracklists/franky-rizardo-coachella-2026",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-08T22:03:03Z",
-   "first_seen": "2026-11-18T19:00:26Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1Dld6bXk0APdXdZYlq9Bj2",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Electric Bongo",
-   "pages": [
-    "/tracklists/sidepiece-daytrip-la-in-the-park-2025",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-08T22:03:03Z",
-   "first_seen": "2026-12-12T03:40:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1FA0Adwe8FnRNpja1KYyT5",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Back To Life",
-   "pages": [
-    "/tracklists/reznik-samm-wecandance-beachfestival",
-    "/tracklists/samm-be-shelter-amsterdam-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-11T03:47:54Z",
-   "first_seen": "2026-12-12T03:40:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1GjwboGNxJlQ65BQRjtyNm",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Bogeyman",
-   "pages": [
-    "/tracklists/disclosure-kindred-radio-london-2024",
-    "/tracklists/sammy-virji-boiler-room-denver-2024"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-17T16:53:56Z",
-   "first_seen": "2026-12-12T03:40:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/1HAflwKirsoDsun2cOIBvx",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "People Talk People Sing",
-   "pages": [
-    "/tracklists/anyma-atomium-brussels-2025",
-    "/tracklists/anyma-b2b-solomun-ultra-music-festival-miami-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-16T04:50:45Z",
-   "first_seen": "2026-12-12T03:40:44Z"
   }
  ],
  "anchors_broken": [],
- "summary": "12 broken, 5 moved, 3039 read differently, 0 broken anchors, 7692 of 18467 links checked in the last 10 days"
+ "summary": "13 broken, 5 moved, 3176 read differently, 0 broken anchors, 7690 of 18739 links checked in the last 10 days"
 }
