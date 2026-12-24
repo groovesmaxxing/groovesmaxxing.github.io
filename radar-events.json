@@ -1,7 +1,7 @@
 {
-"generated": "2026-12-23T16:44:07+00:00",
+"generated": "2026-12-24T16:37:16+00:00",
 "artist_count": 705,
-"artists_with_events": 121,
+"artists_with_events": 122,
 "events": [
 {
 "date": "2026-12-26",
@@ -776,6 +776,15 @@
 "region": "NSW",
 "url": "https://www.moshtix.com.au/v2/event/claptone-with-torren-foot-liza/200903",
 "artist": "CLAPTONE"
+},
+{
+"date": "2027-01-22",
+"event": "Bohemia Presents Carlita",
+"venue": "Bohemia Beach Club | FIVE Palm",
+"city": "Dubai",
+"region": "AE",
+"url": "https://www.ticketmaster.ae/event/bohemia-presents-carlita-tickets/964517500",
+"artist": "Carlita"
 },
 {
 "date": "2027-01-22",
