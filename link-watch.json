@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-23T17:31:32Z",
- "pages": 1217,
+ "generated": "2026-12-24T17:25:39Z",
+ "pages": 1218,
  "links": {
-  "checkable": 18739,
+  "checkable": 18758,
   "by_kind": {
-   "other": 8846,
-   "spotify": 6881,
-   "soundcloud": 1623,
-   "youtube": 1389
+   "other": 8854,
+   "spotify": 6889,
+   "soundcloud": 1625,
+   "youtube": 1390
   },
   "checked_within_recheck": 7690,
   "asked_this_run": 700,
-  "unknown": 9315,
+  "unknown": 9303,
   "budget": 700,
   "recheck_days": 10
  },
@@ -750,6 +750,22 @@
    "first_seen": "2026-12-07T23:59:41Z"
   },
   {
+   "url": "https://open.spotify.com/track/2PfHWYV43Tq5M2PDw2qb0Z",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Shepard's Tone",
+   "pages": [
+    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/luch-magic-room-aia-vitality-park-hong-kong-2026",
+    "/tracklists/luch-solomun-1-pacha-ibiza-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-08T22:03:03Z",
+   "first_seen": "2026-12-08T22:03:03Z"
+  },
+  {
    "url": "https://open.spotify.com/track/2fJFjRgFpfdkbSoyRKUuf7",
    "kind": "spotify",
    "code": 200,
@@ -762,7 +778,7 @@
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-26T19:47:56Z",
+   "checked": "2026-12-24T17:25:39Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -860,6 +876,22 @@
    "page_count": 4,
    "checked": "2026-11-27T19:37:55Z",
    "first_seen": "2026-11-10T18:11:51Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/50j559mZby4Ma62zxTe4VV",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Debolusa",
+   "pages": [
+    "/friday",
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/luch-magic-room-aia-vitality-park-hong-kong-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-12T03:40:44Z",
+   "first_seen": "2026-12-24T17:25:39Z"
   },
   {
    "url": "https://open.spotify.com/track/5mV3SAs5u4pBxVU7dyFoXp",
@@ -986,7 +1018,7 @@
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-26T19:47:56Z",
+   "checked": "2026-12-24T17:25:39Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -1148,6 +1180,22 @@
    "page_count": 4,
    "checked": "2026-11-29T18:50:49Z",
    "first_seen": "2026-11-07T16:36:19Z"
+  },
+  {
+   "url": "https://soundcloud.com/luchmusicc/shepards-tone",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Shepard's Tone by Luch",
+   "pages": [
+    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/luch-magic-room-aia-vitality-park-hong-kong-2026",
+    "/tracklists/luch-solomun-1-pacha-ibiza-2026"
+   ],
+   "page_count": 4,
+   "checked": "2026-12-12T03:40:44Z",
+   "first_seen": "2026-10-31T15:51:03Z"
   },
   {
    "url": "https://soundcloud.com/maccabihouse/get-messy",
@@ -1578,21 +1626,6 @@
    "page_count": 3,
    "checked": "2026-11-29T18:50:49Z",
    "first_seen": "2026-11-06T17:39:48Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/2PfHWYV43Tq5M2PDw2qb0Z",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Shepard's Tone",
-   "pages": [
-    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
-    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
-    "/tracklists/luch-solomun-1-pacha-ibiza-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-08T22:03:03Z",
-   "first_seen": "2026-12-08T22:03:03Z"
   },
   {
    "url": "https://open.spotify.com/track/2UdCQIDwFvGhslUYZH5tRR",
@@ -2026,7 +2059,7 @@
     "/tracklists/toman-flow-club-space-miami-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-26T19:47:56Z",
+   "checked": "2026-12-24T17:25:39Z",
    "first_seen": "2026-12-23T17:31:32Z"
   },
   {
@@ -2088,6 +2121,21 @@
    "page_count": 3,
    "checked": "2026-12-10T01:04:14Z",
    "first_seen": "2026-12-20T15:47:56Z"
+  },
+  {
+   "url": "https://open.spotify.com/track/6h8FDS08ilsQ9sEO2FW5dW",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "11PM",
+   "pages": [
+    "/friday",
+    "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
+    "/tracklists/luch-magic-room-aia-vitality-park-hong-kong-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-12T03:40:44Z",
+   "first_seen": "2026-12-24T17:25:39Z"
   },
   {
    "url": "https://open.spotify.com/track/6vLKVWEuOCQAWEaHv2yknm",
@@ -2660,19 +2708,19 @@
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
-   "url": "https://soundcloud.com/luchmusicc/shepards-tone",
+   "url": "https://soundcloud.com/luchmusicc/debolusa",
    "kind": "soundcloud",
    "code": 200,
    "note": "page says: listen on soundcloud",
-   "title": "Shepard's Tone by Luch",
+   "title": "Debolusa by Luch",
    "pages": [
-    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
+    "/tracklists/ajna-b2b-samm-voodoo-village-2026",
     "/tracklists/luch-gozar-night-2-polyforum-siqueiros-mexico-city-2026",
-    "/tracklists/luch-solomun-1-pacha-ibiza-2026"
+    "/tracklists/luch-magic-room-aia-vitality-park-hong-kong-2026"
    ],
    "page_count": 3,
-   "checked": "2026-12-12T03:40:44Z",
-   "first_seen": "2026-10-31T15:51:03Z"
+   "checked": "2026-12-23T17:31:32Z",
+   "first_seen": "2026-12-24T17:25:39Z"
   },
   {
    "url": "https://soundcloud.com/luchmusicc/uh-huh",
@@ -2926,7 +2974,7 @@
     "/tracklists/volkoder-tomorrowland-weekend-2-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-26T19:47:56Z",
+   "checked": "2026-12-24T17:25:39Z",
    "first_seen": "2026-12-22T17:39:23Z"
   },
   {
@@ -3278,50 +3326,8 @@
    "page_count": 2,
    "checked": "2026-12-19T15:35:09Z",
    "first_seen": "2026-11-23T22:12:25Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0tcNM9PPdMYv9S3tjuZSyV",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Desire",
-   "pages": [
-    "/tracklists/bob-moses-live-at-red-rocks",
-    "/tracklists/zhu-grace-tour-palacio-de-los-deportes-mexico-city-2024"
-   ],
-   "page_count": 2,
-   "checked": "2026-11-26T19:47:56Z",
-   "first_seen": "2026-12-23T17:31:32Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0v6S9HPCQPylz0JbDGD4mN",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Call of the Void",
-   "pages": [
-    "/tracklists/monolink-the-beauty-of-it-all-live-holzmarkt-berlin-2025",
-    "/tracklists/monolink-uber-eats-music-hall-berlin-2025"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-20T15:47:56Z",
-   "first_seen": "2026-11-30T23:38:44Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0vAlj6dQb6m4FCukvslyRK",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Absolute Scorcher",
-   "pages": [
-    "/tracklists/franky-rizardo-music-on-destino-ibiza-2026",
-    "/tracklists/sidney-charles-ade-crane-sessions-faralda-crane-hotel-2026"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-18T16:28:45Z",
-   "first_seen": "2026-11-30T23:38:44Z"
   }
  ],
  "anchors_broken": [],
- "summary": "13 broken, 5 moved, 3176 read differently, 0 broken anchors, 7690 of 18739 links checked in the last 10 days"
+ "summary": "13 broken, 5 moved, 3159 read differently, 0 broken anchors, 7690 of 18758 links checked in the last 10 days"
 }
