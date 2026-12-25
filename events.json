@@ -1,6 +1,27 @@
 {
- "generated": "2026-12-24T16:23:08Z",
+ "generated": "2026-12-25T01:43:32Z",
  "events": [
+  {
+   "at": "2026-12-25T01:43:32Z",
+   "what": "recognizer",
+   "from": "up",
+   "to": "down",
+   "detail": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+  },
+  {
+   "at": "2026-12-25T01:43:32Z",
+   "what": "freshness F-42",
+   "from": "warn",
+   "to": "fail",
+   "detail": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 22 days old (limit 21)"
+  },
+  {
+   "at": "2026-12-25T01:43:32Z",
+   "what": "site watch",
+   "from": "warn",
+   "to": "down",
+   "detail": "recognizer down; freshness fail"
+  },
   {
    "at": "2026-12-24T01:49:04Z",
    "what": "workflow site check",
