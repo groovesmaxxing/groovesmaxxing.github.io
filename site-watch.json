@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:28:38Z",
+ "generated": "2026-12-25T21:32:19Z",
  "site": [
   {
    "path": "/",
@@ -11,84 +11,84 @@
   {
    "path": "/about",
    "code": 200,
-   "ms": 274,
+   "ms": 62,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 114,
+   "ms": 83,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 181,
+   "ms": 70,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 78,
+   "ms": 68,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 182,
+   "ms": 95,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 105,
+   "ms": 107,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 115,
+   "ms": 142,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 154,
+   "ms": 378,
    "state": "ok",
    "note": "generated 2026-12-25"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 118,
+   "ms": 63,
    "state": "ok",
    "note": "generated 2026-12-25"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 93,
+   "ms": 76,
    "state": "ok",
-   "note": "generated 2026-12-24T16:37:16"
+   "note": "generated 2026-12-25T16:41:00"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 142,
+   "ms": 339,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 90,
+   "ms": 62,
    "state": "ok",
    "note": null
   }
@@ -96,12 +96,13 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 99,
-  "note": "no answer: <urlopen error [Errno -2] Name or service not known>"
+  "ms": 82,
+  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
   "state": "failed",
   "failed": [
+   "freshness",
    "recognizer uptime"
   ],
   "runs": [
@@ -111,19 +112,19 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-24T16:37:54Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51625835481",
+    "at": "2026-12-25T16:41:38Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51815840170",
     "state": "ok"
    },
    {
     "name": "freshness",
     "status": "completed",
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-24T19:56:05Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51656924839",
-    "state": "ok"
+    "at": "2026-12-25T19:45:24Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51838486939",
+    "state": "failed"
    },
    {
     "name": "link watch",
@@ -131,8 +132,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-24T17:26:08Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51634054493",
+    "at": "2026-12-25T17:23:02Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51821178958",
     "state": "ok"
    },
    {
@@ -141,8 +142,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-25T14:39:14Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51800970698",
+    "at": "2026-12-25T21:19:13Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51849406613",
     "state": "ok"
    },
    {
@@ -151,8 +152,8 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-25T15:58:12Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51810777731",
+    "at": "2026-12-25T21:13:48Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51848848048",
     "state": "failed"
    },
    {
@@ -161,8 +162,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-25T14:39:51Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51800834448",
+    "at": "2026-12-25T21:19:05Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51849230345",
     "state": "ok"
    },
    {
@@ -171,8 +172,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-25T14:40:10Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51800834433",
+    "at": "2026-12-25T21:19:57Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51849230318",
     "state": "ok"
    }
   ]
@@ -183,7 +184,7 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-18, 7 days old"
+    "text": "friday.html carries the newest week: 2026-12-25, 0 days old"
    },
    {
     "state": "ok",
@@ -193,17 +194,17 @@
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-18, 7 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-25, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-24, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-25, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-24, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-25, 0 days old"
    },
    {
     "state": "ok",
@@ -238,5 +239,5 @@
   ]
  },
  "state": "down",
- "summary": "recognizer down; failed workflows: recognizer uptime; freshness fail"
+ "summary": "recognizer down; failed workflows: freshness, recognizer uptime; freshness fail"
 }
