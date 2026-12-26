@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-26T08:31:04Z",
+ "generated": "2026-12-26T15:13:32Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 134,
+   "ms": 205,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 85,
+   "ms": 109,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 76,
+   "ms": 91,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 121,
+   "ms": 117,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 103,
+   "ms": 80,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 100,
+   "ms": 101,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 106,
+   "ms": 161,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 92,
+   "ms": 177,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 166,
+   "ms": 127,
    "state": "ok",
    "note": "generated 2026-12-26"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 103,
+   "ms": 91,
    "state": "ok",
    "note": "generated 2026-12-26"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 77,
+   "ms": 80,
    "state": "ok",
    "note": "generated 2026-12-25T16:41:00"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 96,
+   "ms": 114,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 197,
+   "ms": 87,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 100,
+  "ms": 124,
   "note": "no answer: <urlopen error [Errno -2] Name or service not known>"
  },
  "workflows": {
@@ -152,8 +152,8 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-26T07:25:21Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51915230053",
+    "at": "2026-12-26T14:26:57Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51961017043",
     "state": "failed"
    },
    {
