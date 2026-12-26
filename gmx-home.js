@@ -53,14 +53,20 @@ if(ul)fetch('/tracklists/').then(function(r){return r.ok?r.text():''}).then(func
      the list does not know is asked for its own page, which always names its video (2026-12-17). a set with no
      video, or a still that will not load, keeps the name card */
   fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).catch(function(){return {}}).then(function(j){
-    var yt=(j&&j.yt)||{};
+    var yt=(j&&j.yt)||{},pt=(j&&j.photo)||{};
     rows.forEach(function(x){
+      if(pt[x.slug])return photo(x,pt[x.slug]);   /* a photo saved for the set, media/sets/<slug>.jpg */
       var known=yt[x.slug];
       (known?Promise.resolve(known):fetch('/tracklists/'+x.slug).then(function(r){return r.ok?r.text():''}).then(function(t){
         var m=/youtube(?:-nocookie)?\.com\/embed\/([A-Za-z0-9_-]{11})/.exec(t);return m?m[1]:'';
       }).catch(function(){return ''})).then(function(id){still(x,id)});
     });
   }).catch(function(){});
+  function photo(x,src){
+      var pic=new Image();pic.alt='';pic.decoding='async';pic.width=960;pic.height=540;
+      pic.onload=function(){x.ph.classList.remove('nm');x.ph.classList.add('still');x.ph.replaceChild(pic,x.img)};
+      pic.src=src;
+  }
   function still(x,id){
       if(!id||!/^[A-Za-z0-9_-]{11}$/.test(id))return;
       var pic=new Image(),base='https://i.ytimg.com/vi/'+id+'/',small=false;

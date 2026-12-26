@@ -39,7 +39,7 @@ T = {
     # the "more" expander (2026-10-14): any element with data-more collapses behind one button
     'more_js': '<script src="/gmx-more.js?v=3" defer></script>',
     # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
-    'hub_art_js': '<script src="/gmx-hub-art.js?v=3" defer></script>',
+    'hub_art_js': '<script src="/gmx-hub-art.js?v=4" defer></script>',
     # the artists list with faces (2026-12-16): a still from each artist's own page in the row's disc
     'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
     # the labels list with pictures (2026-12-16): stills of each label's roster behind its row

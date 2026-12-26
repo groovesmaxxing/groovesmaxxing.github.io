@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo=' 'sha256-Oaj1OWQugE3LKD57wVi8m1WMuWbTs7p+rG2kXUXQhCY='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-8VhUUIsntI65/n4vLUp4aDMls8yQXPeiWukoDcOPfk4=' 'sha256-Du+OJKJSbdUgz5nrHeWWINvez6XKDDU/tyj/5c2uvwo='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -293,7 +293,8 @@ form.nl button[type=submit]:focus-visible{outline:3px solid var(--racing);outlin
       ph.appendChild(img);meta.appendChild(ar);meta.appendChild(evn);meta.appendChild(ct);a.appendChild(ph);a.appendChild(meta);li.appendChild(a);
       ul.insertBefore(li,fb);
       var card=function(){img.src=share};
-      if(x.src!=='youtube')return card();
+      /* a set with no video: a photo saved for it (media/sets/<slug>.jpg), else its share card */
+      if(x.src!=='youtube'){fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).then(function(j){var p=((j&&j.photo)||{})[x.slug];if(p){img.onerror=function(){img.onerror=null;card()};img.src=p}else card()}).catch(card);return}
       /* the clean address is what the live site serves; a plain static server (the local preview) only knows the .html file */
       fetch(u).then(function(r){return r.ok?r:fetch(u+'.html')}).then(function(r){return r.ok?r.text():''}).then(function(h){
         var m=/youtube-nocookie\.com\/embed\/([A-Za-z0-9_-]{11})/.exec(h)||/i\.ytimg\.com\/vi\/([A-Za-z0-9_-]{11})\//.exec(h);

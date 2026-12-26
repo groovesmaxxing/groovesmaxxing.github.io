@@ -1,5 +1,5 @@
 /* the tracklists hub, picture first (2026-12-16). every set row becomes a card with the set's own
-   video still on top. a set with no video shows a still from the artist's own page, else its share card. the page markup is untouched, so the
+   video still on top. a set with no video shows a still from the artist's own page, else its share card. a photo saved for the set (media/sets/<slug>.jpg) wins over both. the page markup is untouched, so the
    laptop render, the platform filter and the builders that read the rows keep working.
    data: /tracklist-art.json from build_tracklist_art.py.
    v3: the platform filter shows each service as its logo, never its name (G-MO 2026-12-15), and on a phone the
@@ -46,21 +46,21 @@
       if(hs.length){var box=document.createElement('p');box.className='hub-how';for(var j=0;j<hs.length;j++)box.appendChild(hs[j]);tb.parentNode.insertBefore(box,tb.nextSibling)}
     }
   }
-  function build(yt,ar){
+  function build(yt,ar,pt){
     var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
     var rows=tb.querySelectorAll('a.hrow');
     for(var i=0;i<rows.length;i++){
-      var a=rows[i],slug=(a.getAttribute('href')||'').replace(/^.*\//,''),id=yt[slug]||ar[slug];
+      var a=rows[i],slug=(a.getAttribute('href')||'').replace(/^.*\//,''),id=yt[slug]||ar[slug],own=pt[slug];
       var ph=document.createElement('span');ph.className='ph';ph.setAttribute('aria-hidden','true');
       var im=document.createElement('img');im.alt='';im.decoding='async';im.width=320;im.height=180;
       if(i>5)im.loading='lazy';
       var card='/og/tracklists/'+slug+'.jpg';
       im.onerror=(function(im,card,ph){return function(){if(im.getAttribute('src')!==card){im.src=card}else{ph.removeChild(im)}}})(im,card,ph);
-      im.src=id?'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg':card;
+      im.src=own?own:id?'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg':card;
       ph.appendChild(im);a.insertBefore(ph,a.firstChild);
     }
     tb.classList.add('art');
     try{top()}catch(e){}
   }
-  fetch('/tracklist-art.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){build(j.yt||{},j.artist||{})}).catch(function(){build({},{})});
+  fetch('/tracklist-art.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){build(j.yt||{},j.artist||{},j.photo||{})}).catch(function(){build({},{},{})});
 })();

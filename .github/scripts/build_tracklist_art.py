@@ -5,6 +5,7 @@ The id is read from the page itself: the VideoObject thumbnail first, else the f
 page. A page with no video (a substack, soundcloud or spotify set) borrows a still from the artist's own page on
 the site instead, kept apart under "artist" (G-MO 2026-12-16: a picture of the artist at least). The artist is
 the hub row's name, the first name of a b2b. No artist page, or no still on it, and the card keeps the share card.
+A photo saved as media/sets/<page slug>.jpg wins over any still, kept under "photo" (2026-12-26).
 Stdlib only. Rebuilt on every push by the site-data workflow."""
 import glob, html, json, os, re, unicodedata
 from datetime import date
@@ -68,6 +69,16 @@ def artist_stills(have, hub='tracklists/index.html', folder='artists'):
     return out
 
 
+def photo_stills(folder='media/sets', pages='tracklists'):
+    """a photo of the night itself for a set with no video, saved as media/sets/<page slug>.jpg."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(folder, '*.jpg'))):
+        slug = os.path.basename(path)[:-4]
+        if os.path.isfile(os.path.join(pages, slug + '.html')):
+            out[slug] = '/media/sets/' + slug + '.jpg'
+    return out
+
+
 # a still chosen by eye for an artist whose page leads with one that does not show them
 PROFILE_PICK = {
     'lp-giobbi': '7W3RGzD1o_k',
@@ -123,12 +134,13 @@ if __name__ == '__main__':
     borrowed = artist_stills(art)
     profiles = profile_stills()
     labels = label_stills(profiles)
+    photos = photo_stills()
     old = None
     if os.path.isfile('tracklist-art.json'):
         with open('tracklist-art.json', encoding='utf-8') as f:
             old = json.load(f)
-    if not old or old.get('yt') != art or old.get('artist') != borrowed or old.get('page') != profiles or old.get('label') != labels:   # the date only moves when a still does, so a quiet push changes nothing
+    if not old or old.get('yt') != art or old.get('artist') != borrowed or old.get('page') != profiles or old.get('label') != labels or old.get('photo', {}) != photos:   # the date only moves when a still does, so a quiet push changes nothing
         with open('tracklist-art.json', 'w', encoding='utf-8', newline='\n') as f:
-            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles, 'label': labels}, f, ensure_ascii=False, separators=(',', ':'))
+            json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles, 'label': labels, 'photo': photos}, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
     print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a still, %d labels with roster stills' % (len(art), len(borrowed), len(profiles), len(labels)))
