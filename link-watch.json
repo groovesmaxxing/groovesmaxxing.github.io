@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-26T16:37:33Z",
- "pages": 1222,
+ "generated": "2026-12-27T17:04:42Z",
+ "pages": 1223,
  "links": {
-  "checkable": 18920,
+  "checkable": 18937,
   "by_kind": {
-   "other": 8900,
-   "spotify": 6990,
-   "soundcloud": 1636,
+   "other": 8907,
+   "spotify": 6996,
+   "soundcloud": 1640,
    "youtube": 1394
   },
-  "checked_within_recheck": 7694,
+  "checked_within_recheck": 6997,
   "asked_this_run": 700,
-  "unknown": 9357,
+  "unknown": 9292,
   "budget": 700,
   "recheck_days": 10
  },
@@ -39,7 +39,7 @@
     "/tracklists/cloonee-live-at-red-rocks"
    ],
    "page_count": 1,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
@@ -275,6 +275,25 @@
    "first_seen": "2026-12-08T22:03:03Z"
   },
   {
+   "url": "https://open.spotify.com/track/6dL7IcJKZsMk2ClvsW65GX",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Baby Do You Wanna Bump",
+   "pages": [
+    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
+    "/tracklists/dedro-live-potbellys-tallahassee",
+    "/tracklists/dedro-live-sound-nightclub-los-angeles",
+    "/tracklists/jord-club-space-miami-2026",
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 7,
+   "checked": "2026-12-07T23:59:41Z",
+   "first_seen": "2026-11-11T18:01:29Z"
+  },
+  {
    "url": "https://soundcloud.com/frankyrizardo/shinjuku",
    "kind": "soundcloud",
    "code": 200,
@@ -344,7 +363,7 @@
     "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
    ],
    "page_count": 6,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-12-08T22:03:03Z"
   },
   {
@@ -364,24 +383,6 @@
    "page_count": 6,
    "checked": "2026-12-16T20:01:09Z",
    "first_seen": "2026-11-19T19:08:14Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/6dL7IcJKZsMk2ClvsW65GX",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "Baby Do You Wanna Bump",
-   "pages": [
-    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
-    "/tracklists/dedro-live-potbellys-tallahassee",
-    "/tracklists/dedro-live-sound-nightclub-los-angeles",
-    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
-    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
-    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
-   ],
-   "page_count": 6,
-   "checked": "2026-12-07T23:59:41Z",
-   "first_seen": "2026-11-11T18:01:29Z"
   },
   {
    "url": "https://soundcloud.com/anotr/talk-to-you-ft-54-ultra",
@@ -1182,7 +1183,7 @@
     "/tracklists/yamagucci-friends-la-2026-strange-house"
    ],
    "page_count": 4,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
@@ -1198,7 +1199,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-07T16:36:19Z"
   },
   {
@@ -1214,7 +1215,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-07T16:36:19Z"
   },
   {
@@ -1230,7 +1231,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 4,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-07T16:36:19Z"
   },
   {
@@ -1560,6 +1561,21 @@
    "first_seen": "2026-11-21T17:45:35Z"
   },
   {
+   "url": "https://open.spotify.com/track/1RDLnHWvVupqeEHDktyILM",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Whatever",
+   "pages": [
+    "/friday",
+    "/tracklists/jord-club-space-miami-2026",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-22T17:39:23Z",
+   "first_seen": "2026-12-27T17:04:42Z"
+  },
+  {
    "url": "https://open.spotify.com/track/1RMcfaJ3f4a4vLU7veJU5H",
    "kind": "spotify",
    "code": 200,
@@ -1661,7 +1677,7 @@
     "/tracklists/james-hype-get-closer-los-angeles-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
@@ -2066,7 +2082,7 @@
     "/upcoming"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-12-07T23:59:41Z"
   },
   {
@@ -2081,7 +2097,7 @@
     "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2156,7 +2172,7 @@
     "/tracklists/vinter-la-fabrica-cordoba-argentina-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2516,7 +2532,7 @@
     "/tracklists/dom-dolla-allianz-stadium-sydney-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2546,7 +2562,7 @@
     "/tracklists/james-hype-get-closer-los-angeles-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
@@ -2561,7 +2577,7 @@
     "/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-07T16:36:19Z"
   },
   {
@@ -2621,7 +2637,7 @@
     "/tracklists/spacewalk-hard-summer-afterparty-academy-la-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2636,7 +2652,7 @@
     "/tracklists/hugel-tomorrowland-weekend-two-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-12-08T22:03:03Z"
   },
   {
@@ -2651,7 +2667,7 @@
     "/tracklists/hugel-reframe-outdoors-los-angeles-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-12-08T22:03:03Z"
   },
   {
@@ -2666,7 +2682,7 @@
     "/tracklists/sidepiece-daytrip-la-in-the-park-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2741,7 +2757,7 @@
     "/tracklists/layton-giordani-space-miami-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2876,7 +2892,7 @@
     "/tracklists/mochakk-coachella-sahara-stage-2026"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-18T19:00:26Z"
   },
   {
@@ -2891,7 +2907,7 @@
     "/tracklists/monolink-uber-eats-music-hall-berlin-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -2906,7 +2922,7 @@
     "/tracklists/monolink-uber-eats-music-hall-berlin-2025"
    ],
    "page_count": 3,
-   "checked": "2026-11-29T18:50:49Z",
+   "checked": "2026-12-27T17:04:42Z",
    "first_seen": "2026-11-30T23:38:44Z"
   },
   {
@@ -3323,22 +3339,8 @@
    "page_count": 2,
    "checked": "2026-12-13T02:15:19Z",
    "first_seen": "2026-10-21T15:34:18Z"
-  },
-  {
-   "url": "https://open.spotify.com/track/0eB6lLBFCGLBiiNXYKM7iF",
-   "kind": "spotify",
-   "code": 200,
-   "note": "page says: listen on spotify",
-   "title": "The Rhythm",
-   "pages": [
-    "/friday",
-    "/tracklists/kevin-mckay-gu-radio-week-47"
-   ],
-   "page_count": 2,
-   "checked": "2026-12-14T02:10:08Z",
-   "first_seen": "2026-11-30T23:38:44Z"
   }
  ],
  "anchors_broken": [],
- "summary": "13 broken, 5 moved, 3199 read differently, 0 broken anchors, 7694 of 18920 links checked in the last 10 days"
+ "summary": "13 broken, 5 moved, 3208 read differently, 0 broken anchors, 6997 of 18937 links checked in the last 10 days"
 }
