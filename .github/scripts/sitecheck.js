@@ -12,6 +12,12 @@ const NO_TABS=['/sets.html','/interviews.html'];
    uploaded as a workflow artifact, so a push that moved something can be looked at, not just trusted */
 const SHOTS=['/index.html','/scan.html','/upcoming.html','/moods.html','/open-ids.html','/search.html','/artists/adam-ten.html','/tracklists/cloonee-live-at-red-rocks.html'];
 const fs=require('fs');try{fs.mkdirSync('shots',{recursive:true})}catch(e){}
+/* a share card (/og/tracklists/<slug>.jpg) is written by the site-data bot after the push, so a tracklist page added in
+   this push has none yet. its 404 is not a failure while the page itself is in the repo. a card with no page still fails,
+   and so does any missing card in the site data run, which loads the pages after the bot has written them */
+const BOT_RAN=process.env.GITHUB_WORKFLOW==='site data';
+const cardPending=u=>{if(BOT_RAN)return false;const q=u.split('?')[0];const s=q.slice(15,-4);return q.startsWith('/og/tracklists/')&&q.endsWith('.jpg')&&!s.includes('/')&&fs.existsSync('tracklists/'+s+'.html')};
+const pending=new Set();
 (async()=>{
   const b=await chromium.launch();let fails=0;
   const log=(ok,msg)=>{console.log((ok?'  ok  ':'  FAIL')+' '+msg);if(!ok)fails++;};
@@ -28,7 +34,7 @@ const fs=require('fs');try{fs.mkdirSync('shots',{recursive:true})}catch(e){}
       const p=await ctx.newPage();const errs=[];
       p.on('console',m=>{if(m.type()==='error')errs.push(m.text());});
       p.on('pageerror',e=>errs.push('pageerror: '+e.message));
-      p.on('response',r=>{if(r.url().startsWith(BASE)&&r.status()>=400)errs.push('http '+r.status()+' '+r.url().replace(BASE,''));});
+      p.on('response',r=>{if(!r.url().startsWith(BASE)||r.status()<400)return;const u=r.url().replace(BASE,'');if(r.status()===404&&cardPending(u)){pending.add(u.split('?')[0]);return;}errs.push('http '+r.status()+' '+u);});
       try{await p.goto(BASE+path,{waitUntil:'load',timeout:30000});}catch(e){log(false,path+': did not load ('+e.message.split('\n')[0]+')');await p.close();continue;}
       await p.waitForTimeout(500);
       const info=await p.evaluate(()=>({
@@ -174,5 +180,6 @@ const fs=require('fs');try{fs.mkdirSync('shots',{recursive:true})}catch(e){}
     await ctx.close();
   }
   await b.close();
+  if(pending.size)console.log('  note share cards not written yet, the site-data bot writes them after the push: '+[...pending].join(', '));
   console.log(`\n${fails?fails+' FAILURES':'all checks passed'}`);process.exit(fails?1:0);
 })().catch(e=>{console.error(e);process.exit(2)});
