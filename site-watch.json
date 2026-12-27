@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-26T23:35:21Z",
+ "generated": "2026-12-27T10:04:26Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 129,
+   "ms": 143,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 111,
+   "ms": 82,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 120,
+   "ms": 86,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 110,
+   "ms": 76,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 91,
+   "ms": 76,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 105,
+   "ms": 94,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 108,
+   "ms": 99,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 157,
+   "ms": 150,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 293,
+   "ms": 138,
    "state": "ok",
-   "note": "generated 2026-12-26"
+   "note": "generated 2026-12-27"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 83,
+   "ms": 200,
    "state": "ok",
-   "note": "generated 2026-12-26"
+   "note": "generated 2026-12-27"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 105,
+   "ms": 97,
    "state": "ok",
    "note": "generated 2026-12-26T15:46:30"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 223,
+   "ms": 343,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 88,
+   "ms": 78,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "down",
   "code": 0,
-  "ms": 107,
+  "ms": 154,
   "note": "no answer: <urlopen error [Errno -2] Name or service not known>"
  },
  "workflows": {
@@ -142,8 +142,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-26T19:49:42Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51999528756",
+    "at": "2026-12-27T08:22:46Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52080763414",
     "state": "ok"
    },
    {
@@ -152,8 +152,8 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-26T22:51:01Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52020702518",
+    "at": "2026-12-27T08:59:35Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52084819762",
     "state": "failed"
    },
    {
@@ -162,8 +162,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-26T19:50:29Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51999416798",
+    "at": "2026-12-27T08:22:36Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52080574224",
     "state": "ok"
    },
    {
@@ -172,8 +172,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-26T19:50:14Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/51999416849",
+    "at": "2026-12-27T08:23:29Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52080574207",
     "state": "ok"
    }
   ]
@@ -184,52 +184,52 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-25, 1 days old"
+    "text": "friday.html carries the newest week: 2026-12-25, 2 days old"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-24, 2 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-24, 3 days old"
    },
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-25, 1 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-25, 2 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-26, 0 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-26, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-26, 0 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-26, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-26, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-27, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-26, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-27, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-26, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-27, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-26, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-27, 0 days old"
    },
    {
     "state": "fail",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 23 days old (limit 21)"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 24 days old (limit 21)"
    },
    {
     "state": "ok",
