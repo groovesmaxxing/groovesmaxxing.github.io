@@ -1,107 +1,103 @@
 {
- "generated": "2026-12-28T09:40:42Z",
+ "generated": "2026-12-28T20:44:52Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 131,
+   "ms": 250,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 82,
+   "ms": 117,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 115,
+   "ms": 133,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 102,
+   "ms": 147,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 117,
+   "ms": 133,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 107,
+   "ms": 173,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 109,
+   "ms": 238,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 100,
+   "ms": 183,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 94,
+   "ms": 191,
    "state": "ok",
    "note": "generated 2026-12-28"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 60,
+   "ms": 250,
    "state": "ok",
    "note": "generated 2026-12-28"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 51,
+   "ms": 123,
    "state": "ok",
-   "note": "generated 2026-12-27T16:20:24"
+   "note": "generated 2026-12-28T20:09:07"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 107,
+   "ms": 188,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 56,
+   "ms": 85,
    "state": "ok",
    "note": null
   }
  ],
  "recognizer": {
-  "state": "up",
-  "code": 200,
-  "ms": 2007,
-  "health": {
-   "status": "ok",
-   "version": "0.1.2",
-   "mail": true
-  }
+  "state": "down",
+  "code": 0,
+  "ms": 414,
+  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
   "state": "failed",
@@ -115,8 +111,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-27T16:21:03Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52136386016",
+    "at": "2026-12-28T20:09:40Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52375337591",
     "state": "ok"
    },
    {
@@ -145,8 +141,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-28T01:24:17Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52201835663",
+    "at": "2026-12-28T20:10:41Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52375912055",
     "state": "ok"
    },
    {
@@ -155,8 +151,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-28T06:54:49Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52243267812",
+    "at": "2026-12-28T17:30:21Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52347959919",
     "state": "ok"
    },
    {
@@ -165,8 +161,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-28T01:24:21Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52201609263",
+    "at": "2026-12-28T14:03:15Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52310282896",
     "state": "ok"
    },
    {
@@ -175,8 +171,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-28T01:25:12Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52201609261",
+    "at": "2026-12-28T14:06:52Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52310282872",
     "state": "ok"
    }
   ]
@@ -192,7 +188,7 @@
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-24, 4 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-28, 0 days old"
    },
    {
     "state": "ok",
@@ -202,12 +198,12 @@
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-27, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-28, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-27, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-28, 0 days old"
    },
    {
     "state": "ok",
@@ -241,6 +237,6 @@
    }
   ]
  },
- "state": "wrong",
- "summary": "recognizer up; failed workflows: freshness; freshness fail"
+ "state": "down",
+ "summary": "recognizer down; failed workflows: freshness; freshness fail"
 }
