@@ -1,6 +1,20 @@
 {
- "generated_at": "2026-12-21T14:00:11.887254Z",
+ "generated_at": "2026-12-28T14:00:08.089088Z",
  "sets": [
+  {
+   "file": "odd-mob-tomorrowland-weekend-two-2026.json",
+   "set_key": "youtube:2idboK_vTT8",
+   "set_title": "Odd Mob @ Tomorrowland Weekend Two 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/odd-mob-tomorrowland-weekend-two-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 22
+   }
+  },
   {
    "file": "monolink-long-feng-burning-man-2026.json",
    "set_key": "youtube:2J5F6BPofck",
@@ -30,6 +44,20 @@
    }
   },
   {
+   "file": "anotr-no-art-festival-flevopark-amsterdam-2025.json",
+   "set_key": "youtube:3Cn5rZEBYn8",
+   "set_title": "ANOTR @ No Art Festival, Flevopark, Amsterdam 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/anotr-no-art-festival-flevopark-amsterdam-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 35
+   }
+  },
+  {
    "file": "seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026.json",
    "set_key": "youtube:3twSIdhS5yQ",
    "set_title": "Seth Troxler vs Mochakk @ Circoloco, DC-10 Ibiza 2026",
@@ -41,6 +69,48 @@
     "differs": 0,
     "new": 0,
     "page_only": 28
+   }
+  },
+  {
+   "file": "beltran-b2b-ben-sterling-the-terrace-club-space-miami-2025.json",
+   "set_key": "youtube:3ZSyA1VTYrM",
+   "set_title": "Beltran b2b Ben Sterling @ The Terrace, Club Space, Miami 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/beltran-b2b-ben-sterling-the-terrace-club-space-miami-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 42
+   }
+  },
+  {
+   "file": "shimza-cercle-citadelle-de-sisteron-2024.json",
+   "set_key": "youtube:-4FPIL6e4SQ",
+   "set_title": "Shimza @ Cercle, Citadelle de Sisteron 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/shimza-cercle-citadelle-de-sisteron-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 24
+   }
+  },
+  {
+   "file": "carlita-cercle-cinecitta-studios-rome-2022.json",
+   "set_key": "youtube:5DxOwFPT8TI",
+   "set_title": "Carlita @ Cercle, Cinecittà Studios, Rome 2022",
+   "page_url": "https://groovesmaxxing.com/tracklists/carlita-cercle-cinecitta-studios-rome-2022",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 20
    }
   },
   {
@@ -58,6 +128,48 @@
    }
   },
   {
+   "file": "mikey-lion-desert-hearts-festival-flagstaff-2024.json",
+   "set_key": "youtube:6JSyQiHPpW0",
+   "set_title": "Mikey Lion @ Desert Hearts Festival, Flagstaff 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/mikey-lion-desert-hearts-festival-flagstaff-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 31
+   }
+  },
+  {
+   "file": "keinemusik-exit-festival-mts-dance-arena-novi-sad-2023.json",
+   "set_key": "youtube:6L0GMr8FFyc",
+   "set_title": "Keinemusik @ EXIT Festival, mts Dance Arena, Novi Sad 2023",
+   "page_url": "https://groovesmaxxing.com/tracklists/keinemusik-exit-festival-mts-dance-arena-novi-sad-2023",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 27
+   }
+  },
+  {
+   "file": "oppidan-burn-energy-tour-x-antidoto-madrid-2026.json",
+   "set_key": "youtube:6ood9DX_Tqw",
+   "set_title": "Oppidan @ Burn Energy Tour x Antidoto, Madrid 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/oppidan-burn-energy-tour-x-antidoto-madrid-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 31
+   }
+  },
+  {
    "file": "peace-control-la-siesta-x-playa-padre-marbella-2026.json",
    "set_key": "youtube:6WrEcupOizQ",
    "set_title": "Peace Control @ LA SIESTA x Playa Padre, Marbella 2026",
@@ -69,6 +181,20 @@
     "differs": 0,
     "new": 0,
     "page_only": 24
+   }
+  },
+  {
+   "file": "sammy-virji-boiler-room-denver-2024.json",
+   "set_key": "youtube:6zPr1rk0Ans",
+   "set_title": "Sammy Virji @ Boiler Room, Denver 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/sammy-virji-boiler-room-denver-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 43
    }
   },
   {
@@ -86,6 +212,34 @@
    }
   },
   {
+   "file": "will-clarke-armada-in-the-mix-new-york-2024.json",
+   "set_key": "youtube:8pCzv4VsPvc",
+   "set_title": "Will Clarke @ Armada In The Mix, New York 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/will-clarke-armada-in-the-mix-new-york-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 13
+   }
+  },
+  {
+   "file": "yuksek-cercle-palais-de-la-decouverte-paris-2017.json",
+   "set_key": "youtube:8rO25TTrses",
+   "set_title": "Yuksek @ Cercle, Palais de la Découverte, Paris 2017",
+   "page_url": "https://groovesmaxxing.com/tracklists/yuksek-cercle-palais-de-la-decouverte-paris-2017",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 24
+   }
+  },
+  {
    "file": "ayybo-lollapalooza-chicago-2026.json",
    "set_key": "youtube:a1XjSdmrjmA",
    "set_title": "AYYBO @ Lollapalooza Chicago 2026",
@@ -97,6 +251,34 @@
     "differs": 0,
     "new": 0,
     "page_only": 12
+   }
+  },
+  {
+   "file": "cloonee-b2b-adriatique-ade-afterparty-the-loft-2026.json",
+   "set_key": "youtube:AKMX6AfauDY",
+   "set_title": "Cloonee B2B Adriatique @ ADE Afterparty, The Loft 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 64
+   }
+  },
+  {
+   "file": "michael-bibi-nyc-block-party-brooklyn-navy-yard-2025.json",
+   "set_key": "youtube:ApDcQqOoUrE",
+   "set_title": "Michael Bibi @ NYC Block Party, Brooklyn Navy Yard 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/michael-bibi-nyc-block-party-brooklyn-navy-yard-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 37
    }
   },
   {
@@ -114,6 +296,104 @@
    }
   },
   {
+   "file": "brunello-lightning-in-a-bottle-2026.json",
+   "set_key": "youtube:baDz12J2uNo",
+   "set_title": "Brunello @ Lightning In A Bottle 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/brunello-lightning-in-a-bottle-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 26
+   }
+  },
+  {
+   "file": "jay-de-lys-b2b-nacho-scoppa-club-space-terrace-miami-2026.json",
+   "set_key": "youtube:BepmNiJ4buk",
+   "set_title": "JAY DE LYS b2b NACHO SCOPPA @ Club Space Terrace, Miami 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/jay-de-lys-b2b-nacho-scoppa-club-space-terrace-miami-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 28
+   }
+  },
+  {
+   "file": "belters-only-creamfields-arc-stage-2024.json",
+   "set_key": "youtube:blyu2TNkezo",
+   "set_title": "Belters Only @ Creamfields, ARC Stage 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/belters-only-creamfields-arc-stage-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 31
+   }
+  },
+  {
+   "file": "purple-disco-machine-defected-radio-show-2026.json",
+   "set_key": "youtube:BpNWpJBGxyk",
+   "set_title": "Purple Disco Machine @ Defected Radio Show 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/purple-disco-machine-defected-radio-show-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 14
+   }
+  },
+  {
+   "file": "disclosure-cercle-plitvice-lakes-2020.json",
+   "set_key": "youtube:crZfT5qnFdA",
+   "set_title": "Disclosure @ Cercle, Plitvice Lakes 2020",
+   "page_url": "https://groovesmaxxing.com/tracklists/disclosure-cercle-plitvice-lakes-2020",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 21
+   }
+  },
+  {
+   "file": "polo-pan-cercle-serre-monumentale-paris-2018.json",
+   "set_key": "youtube:CsGauHXioos",
+   "set_title": "Polo & Pan @ Cercle, Serre Monumentale, Paris 2018",
+   "page_url": "https://groovesmaxxing.com/tracklists/polo-pan-cercle-serre-monumentale-paris-2018",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 17
+   }
+  },
+  {
+   "file": "anyma-tomorrowland-weekend-two-2025.json",
+   "set_key": "youtube:D0MgHnTcYKc",
+   "set_title": "Anyma @ Tomorrowland Weekend Two 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/anyma-tomorrowland-weekend-two-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 22
+   }
+  },
+  {
    "file": "vintage-culture-the-terrace-club-space-miami-5h-sunrise-set.json",
    "set_key": "youtube:D2JjwYCEMeo",
    "set_title": "Vintage Culture @ The Terrace, Club Space Miami (5h sunrise set)",
@@ -128,6 +408,48 @@
    }
   },
   {
+   "file": "max-dean-creamfields-2025.json",
+   "set_key": "youtube:DfPPCBoagdA",
+   "set_title": "Max Dean @ Creamfields 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/max-dean-creamfields-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 21
+   }
+  },
+  {
+   "file": "golden-features-night-owl-radio-380-2022.json",
+   "set_key": "youtube:DLJMjKVcs94",
+   "set_title": "Golden Features @ Night Owl Radio 380 2022",
+   "page_url": "https://groovesmaxxing.com/tracklists/golden-features-night-owl-radio-380-2022",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 23
+   }
+  },
+  {
+   "file": "james-hype-tomorrowland-weekend-2-2026.json",
+   "set_key": "youtube:dmhUJYEdkKo",
+   "set_title": "James Hype @ Tomorrowland Weekend 2 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/james-hype-tomorrowland-weekend-2-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 24
+   }
+  },
+  {
    "file": "gabbs-the-lot-radio-2025.json",
    "set_key": "youtube:edrYld10A-w",
    "set_title": "Gabbs @ The Lot Radio 2025",
@@ -139,6 +461,48 @@
     "differs": 0,
     "new": 0,
     "page_only": 14
+   }
+  },
+  {
+   "file": "no-static-experts-only-radio-068.json",
+   "set_key": "youtube:EojtIC7XYw4",
+   "set_title": "NO STATIC @ Experts Only Radio 068",
+   "page_url": "https://groovesmaxxing.com/tracklists/no-static-experts-only-radio-068",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 16
+   }
+  },
+  {
+   "file": "axwell-tomorrowland-winter-2026.json",
+   "set_key": "youtube:-etxOvF1ZN0",
+   "set_title": "Axwell @ Tomorrowland Winter 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/axwell-tomorrowland-winter-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 23
+   }
+  },
+  {
+   "file": "black-coffee-mayan-warrior-burning-man-2025.json",
+   "set_key": "youtube:FH7lIOv1s3Q",
+   "set_title": "Black Coffee @ Mayan Warrior, Burning Man 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/black-coffee-mayan-warrior-burning-man-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 45
    }
   },
   {
@@ -170,6 +534,48 @@
    }
   },
   {
+   "file": "ayybo-b2b-odd-mob-tomorrowland-w2-2026.json",
+   "set_key": "youtube:gO03gfI_JF0",
+   "set_title": "AYYBO b2b Odd Mob @ Tomorrowland W2 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/ayybo-b2b-odd-mob-tomorrowland-w2-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 25
+   }
+  },
+  {
+   "file": "solardo-creamfields-halo-stage-2025.json",
+   "set_key": "youtube:Hii2NaEu4ag",
+   "set_title": "Solardo @ Creamfields, HALO Stage 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/solardo-creamfields-halo-stage-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 27
+   }
+  },
+  {
+   "file": "green-velvet-defected-malta-the-ditch-valletta-2024.json",
+   "set_key": "youtube:hlbMcaCYq-Q",
+   "set_title": "Green Velvet @ Defected Malta, The Ditch, Valletta 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/green-velvet-defected-malta-the-ditch-valletta-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 43
+   }
+  },
+  {
    "file": "yamagucci-friends-la-2026-strange-house.json",
    "set_key": "youtube:HYe9WPV8iak",
    "set_title": "Yamagucci + Friends LA 2026 | Strange House",
@@ -184,6 +590,48 @@
    }
   },
   {
+   "file": "sammy-virji-tomorrowland-weekend-1-belgium-2025.json",
+   "set_key": "youtube:i6AzUfSdCQA",
+   "set_title": "Sammy Virji @ Tomorrowland Weekend 1, Belgium 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/sammy-virji-tomorrowland-weekend-1-belgium-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 30
+   }
+  },
+  {
+   "file": "alok-tomorrowland-weekend-one-belgium-2019.json",
+   "set_key": "youtube:iqt4-cJExWE",
+   "set_title": "Alok @ Tomorrowland Weekend One, Belgium 2019",
+   "page_url": "https://groovesmaxxing.com/tracklists/alok-tomorrowland-weekend-one-belgium-2019",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 61
+   }
+  },
+  {
+   "file": "hugel-tomorrowland-weekend-two-2026.json",
+   "set_key": "youtube:JH0tXHFmkS8",
+   "set_title": "HUGEL @ Tomorrowland Weekend Two 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/hugel-tomorrowland-weekend-two-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 27
+   }
+  },
+  {
    "file": "lp-giobbi-at-coachella-2026-quasar-stage.json",
    "set_key": "youtube:kbVq3KRUitc",
    "set_title": "LP Giobbi at Coachella 2026 - Quasar Stage",
@@ -195,6 +643,20 @@
     "differs": 0,
     "new": 0,
     "page_only": 29
+   }
+  },
+  {
+   "file": "pete-tong-creamfields-steel-yard-2025.json",
+   "set_key": "youtube:KnB1lEfBiys",
+   "set_title": "Pete Tong @ Creamfields, Steel Yard 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/pete-tong-creamfields-steel-yard-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 20
    }
   },
   {
@@ -223,6 +685,76 @@
     "differs": 0,
     "new": 0,
     "page_only": 26
+   }
+  },
+  {
+   "file": "brunello-the-terrace-club-space-miami-2025.json",
+   "set_key": "youtube:ndvf_Q-Yz0A",
+   "set_title": "Brunello @ The Terrace, Club Space, Miami 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/brunello-the-terrace-club-space-miami-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 24
+   }
+  },
+  {
+   "file": "joseph-capriati-the-terrace-club-space-miami-2025.json",
+   "set_key": "youtube:nj1vZRkUfWg",
+   "set_title": "Joseph Capriati @ The Terrace, Club Space, Miami 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/joseph-capriati-the-terrace-club-space-miami-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 71
+   }
+  },
+  {
+   "file": "tripolism-beatport-live-norrebro-street-party-copenhagen-2025.json",
+   "set_key": "youtube:Nq528N2kJ-s",
+   "set_title": "Tripolism @ Beatport Live Nørrebro Street Party, Copenhagen 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/tripolism-beatport-live-norrebro-street-party-copenhagen-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 30
+   }
+  },
+  {
+   "file": "volkoder-tomorrowland-weekend-2-2026.json",
+   "set_key": "youtube:nSYt0B-EGwA",
+   "set_title": "Volkoder @ Tomorrowland, Weekend 2 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/volkoder-tomorrowland-weekend-2-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 24
+   }
+  },
+  {
+   "file": "kolter-thuishaven-amsterdam-2025.json",
+   "set_key": "youtube:OpstwHg3FiQ",
+   "set_title": "Kolter @ Thuishaven, Amsterdam 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/kolter-thuishaven-amsterdam-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 42
    }
   },
   {
@@ -282,6 +814,104 @@
    }
   },
   {
+   "file": "solomun-cercle-theatre-antique-d-orange-2018.json",
+   "set_key": "youtube:QHDRRxKlimY",
+   "set_title": "Solomun @ Cercle, Théâtre Antique d'Orange 2018",
+   "page_url": "https://groovesmaxxing.com/tracklists/solomun-cercle-theatre-antique-d-orange-2018",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 21
+   }
+  },
+  {
+   "file": "odd-mob-the-terrace-club-space-miami-2026.json",
+   "set_key": "youtube:qkTgUHTw-Cs",
+   "set_title": "Odd Mob @ The Terrace, Club Space, Miami 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/odd-mob-the-terrace-club-space-miami-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 53
+   }
+  },
+  {
+   "file": "moon-boots-anjunadeep-abgt250-the-gorge-2017.json",
+   "set_key": "youtube:qLgxFnonOF8",
+   "set_title": "Moon Boots @ Anjunadeep, ABGT250, The Gorge 2017",
+   "page_url": "https://groovesmaxxing.com/tracklists/moon-boots-anjunadeep-abgt250-the-gorge-2017",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 21
+   }
+  },
+  {
+   "file": "anotr-no-art-festival-flevopark-amsterdam-2024.json",
+   "set_key": "youtube:rA3nYIY9A9w",
+   "set_title": "ANOTR @ No Art Festival, Flevopark, Amsterdam 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/anotr-no-art-festival-flevopark-amsterdam-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 38
+   }
+  },
+  {
+   "file": "jamie-xx-boiler-room-reykjavik-2017.json",
+   "set_key": "youtube:RHU4nXddLNU",
+   "set_title": "Jamie xx @ Boiler Room, Reykjavík 2017",
+   "page_url": "https://groovesmaxxing.com/tracklists/jamie-xx-boiler-room-reykjavik-2017",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 18
+   }
+  },
+  {
+   "file": "franc-fala-sunset-afro-house-session-amsterdam-canals-2024.json",
+   "set_key": "youtube:RmiF1zrAnDM",
+   "set_title": "Franc Fala @ Sunset Afro House Session, Amsterdam Canals 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/franc-fala-sunset-afro-house-session-amsterdam-canals-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 23
+   }
+  },
+  {
+   "file": "jamie-jones-cercle-pliva-waterfalls-jajce-2022.json",
+   "set_key": "youtube:RWVBoK4idas",
+   "set_title": "Jamie Jones @ Cercle, Pliva Waterfalls, Jajce 2022",
+   "page_url": "https://groovesmaxxing.com/tracklists/jamie-jones-cercle-pliva-waterfalls-jajce-2022",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 22
+   }
+  },
+  {
    "file": "notre-dame-paranormal-la-clairiere-paris-2026.json",
    "set_key": "youtube:SDWj9aWfHrE",
    "set_title": "Notre Dame @ PARANORMAL, La Clairière Paris 2026",
@@ -296,6 +926,48 @@
    }
   },
   {
+   "file": "black-coffee-cercle-salle-wagram-paris-2018.json",
+   "set_key": "youtube:SGqg_ZzThDU",
+   "set_title": "Black Coffee @ Cercle, Salle Wagram, Paris 2018",
+   "page_url": "https://groovesmaxxing.com/tracklists/black-coffee-cercle-salle-wagram-paris-2018",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 14
+   }
+  },
+  {
+   "file": "job-de-jong-b2b-locky-thuishaven-amsterdam-2026.json",
+   "set_key": "youtube:SVNXom_QKQw",
+   "set_title": "Job de Jong b2b Locky @ Thuishaven, Amsterdam 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/job-de-jong-b2b-locky-thuishaven-amsterdam-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 20
+   }
+  },
+  {
+   "file": "ben-sterling-b2b-prospa-raw-cuts-pop-up-nyc-2025.json",
+   "set_key": "youtube:-t_aJL0OKM0",
+   "set_title": "Ben Sterling b2b Prospa @ RAW CUTS Pop Up, NYC 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/ben-sterling-b2b-prospa-raw-cuts-pop-up-nyc-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 34
+   }
+  },
+  {
    "file": "joseph-capriati-3-5-hour-dj-set-live-from-metamorfosi-at-amnesia-ibiza.json",
    "set_key": "youtube:TU7ETT5HQs8",
    "set_title": "Joseph Capriati 3.5-Hour DJ Set Live From Metamorfosi at Amnesia Ibiza 2026",
@@ -306,7 +978,7 @@
     "names_an_id_row": 0,
     "differs": 0,
     "new": 0,
-    "page_only": 32
+    "page_only": 46
    }
   },
   {
@@ -338,6 +1010,20 @@
    }
   },
   {
+   "file": "peggy-gou-cercle-palais-des-beaux-arts-de-lille-2018.json",
+   "set_key": "youtube:-UOMvxh4MYU",
+   "set_title": "Peggy Gou @ Cercle, Palais des Beaux-Arts de Lille 2018",
+   "page_url": "https://groovesmaxxing.com/tracklists/peggy-gou-cercle-palais-des-beaux-arts-de-lille-2018",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 22
+   }
+  },
+  {
    "file": "blond-ish-sunrise-labryinto-jericoacoara-2026.json",
    "set_key": "youtube:_v6goEJ5L3k",
    "set_title": "BLOND:ISH Sunrise @ Labryinto Jericoacoara 2026",
@@ -349,6 +1035,48 @@
     "differs": 0,
     "new": 0,
     "page_only": 28
+   }
+  },
+  {
+   "file": "discip-the-terrace-club-space-miami-2025.json",
+   "set_key": "youtube:vP6FJVisY0I",
+   "set_title": "DISCIP @ The Terrace, Club Space, Miami 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/discip-the-terrace-club-space-miami-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 31
+   }
+  },
+  {
+   "file": "josh-baker-awakenings-festival-hilvarenbeek-2026.json",
+   "set_key": "youtube:wY6CC4I49lM",
+   "set_title": "Josh Baker @ Awakenings Festival, Hilvarenbeek 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/josh-baker-awakenings-festival-hilvarenbeek-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 33
+   }
+  },
+  {
+   "file": "disclosure-b2b-mochakk-cercle-festival-a380-stage-2024.json",
+   "set_key": "youtube:X6ko4cklXjs",
+   "set_title": "Disclosure b2b Mochakk @ Cercle Festival, A380 Stage 2024",
+   "page_url": "https://groovesmaxxing.com/tracklists/disclosure-b2b-mochakk-cercle-festival-a380-stage-2024",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 34
    }
   },
   {
@@ -377,6 +1105,48 @@
     "differs": 0,
     "new": 0,
     "page_only": 39
+   }
+  },
+  {
+   "file": "atfc-toolroom-family-2020.json",
+   "set_key": "youtube:XSP6lOYmdrM",
+   "set_title": "ATFC @ Toolroom Family 2020",
+   "page_url": "https://groovesmaxxing.com/tracklists/atfc-toolroom-family-2020",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 14
+   }
+  },
+  {
+   "file": "ayybo-knockdown-center-nyc-2026.json",
+   "set_key": "youtube:yjHFbsmqpSU",
+   "set_title": "AYYBO @ Knockdown Center, NYC 2026",
+   "page_url": "https://groovesmaxxing.com/tracklists/ayybo-knockdown-center-nyc-2026",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 40
+   }
+  },
+  {
+   "file": "anotr-burning-man-mayan-warrior-2025.json",
+   "set_key": "youtube:yZZnY_mWRrY",
+   "set_title": "ANOTR @ Burning Man, Mayan Warrior 2025",
+   "page_url": "https://groovesmaxxing.com/tracklists/anotr-burning-man-mayan-warrior-2025",
+   "diff": {
+    "rows": 0,
+    "agree": 0,
+    "names_an_id_row": 0,
+    "differs": 0,
+    "new": 0,
+    "page_only": 29
    }
   },
   {
