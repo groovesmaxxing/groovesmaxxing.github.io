@@ -90,7 +90,7 @@ RULES = [
     ('more.html',
      r'<p class="note">we listen to everything\. you get the good stuff\. house, techno and indie dance, curated like a friend texting you bangers\. no label pays for a spot, no promo pool, no pay-to-play\. if it\'s here, it goes\.</p>',
      '<p class="note">we listen to everything. you get the good stuff. house, techno and indie dance, curated like a friend texting you bangers.</p>'
-     + more('<p class="note">', "no label pays for a spot, no promo pool, no pay-to-play. if it's here, it goes.")),
+     + more('<p class="note">', "no label pays for a pick, no promo pool, no pay-to-play. if it's here, it goes.")),
 
     ('newsletter.html',
      r'<p class="lede">every friday: house, techno and indie dance\. the releases that survived the week, an artist worth knowing, where they\'re playing next, and whatever else i\'m deep in\. every issue is readable here, in full, for free\.</p>',

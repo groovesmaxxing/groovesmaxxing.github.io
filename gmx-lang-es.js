@@ -21,7 +21,7 @@ words:{
 'main links':'enlaces principales','social links':'redes sociales','spotify profile':'perfil de spotify',
 'email groovesmaxxing':'escríbele a groovesmaxxing','say hi':'saluda',
 'groovesmaxxing logo: vinyl grooves crossed by a glowing waveform ribbon':'logo de groovesmaxxing: surcos de vinil cruzados por una onda de luz',
-'made with love, zero budget':'hecho con amor, cero presupuesto',
+'made with love, zero budget':'hecho con amor, cero presupuesto','made with love, tiny budget':'hecho con amor, presupuesto chiquito',
 /* the ko-fi links (2026-12-03): the footer run, the homepage foot, /more, the tracklist card, the scan card */
 'buy us a juice':'invítanos un jugo',
 'like our work on here?':'¿te gusta lo que hacemos aquí?',
@@ -272,7 +272,7 @@ words:{
 'in full, no signup. or the':'completos, sin registro. o el',
 'rss feed':'feed rss',
 'we listen to everything. you get the good stuff. house, techno and indie dance, curated like a friend texting you bangers.':'escuchamos todo. a ti te llega lo bueno. house, techno e indie dance, curado como un compa que te manda bangers por whats.',
-'no label pays for a spot, no promo pool, no pay-to-play. if it\'s here, it goes.':'ninguna disquera paga por un lugar, sin promo pool, sin pay-to-play. si está aquí, es porque pega.',
+'no label pays for a pick, no promo pool, no pay-to-play. if it\'s here, it goes.':'ninguna disquera paga por un pick, sin promo pool, sin pay-to-play. si está aquí, es porque pega.',
 'the scan listens for about 15 seconds and looks for the track in our own library of sets first, then in the catalogs. nothing is ever marked confirmed, and every result has a button to tell us we got it wrong.':'el escaneo escucha unos 15 segundos y busca el track primero en nuestra propia biblioteca de sets, luego en los catálogos. nada se marca nunca como confirmado, y cada resultado tiene un botón para decirnos que nos equivocamos.',
 'what to tell me about, by email':'qué avisarme, por correo',
 'share this page':'compartir esta página',
