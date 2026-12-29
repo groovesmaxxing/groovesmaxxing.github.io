@@ -47,6 +47,8 @@ var CSS='.wrap > .top,.gmx-top{display:flex;align-items:center;justify-content:s
  '.gmx-acct-line .lb{border:2px solid #26262b;border-radius:999px;background:none;color:#F2F2EF;padding:10px 16px;min-height:44px;letter-spacing:.06em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+
  '.gmx-acct-line .lb.red{border-color:#FF1C02;background:#FF1C02;color:#0B0B0D}'+
  '.gmx-acct-line p[tabindex]{flex-basis:100%;outline:none}.gmx-acct-line .who{flex:1 1 60%;font-size:.92em}.gmx-acct-line .lrow .lx{margin-left:auto;align-self:center}'+
+ '.gmx-leave{flex:none;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}.gmx-leave button{min-height:44px;padding:0 4px}.gmx-leave .hot{color:#FF1C02}.gmx-you-list li.asks{flex-wrap:wrap}.asks .gmx-leave{flex-basis:100%;justify-content:flex-start;gap:4px 22px}'+
+ '.gmx-leave [data-stay]:hover,.gmx-leave [data-stay]:focus-visible{color:#F2F2EF}.gmx-leave button:focus-visible{outline:2px solid #8A8A93;outline-offset:0;border-radius:6px}'+
  '#gmx-invites:empty{display:none}#gmx-invites{margin:18px 0 6px}#gmx-invites .inv{border:1px solid rgba(255,28,2,.55);border-radius:16px;padding:14px 16px;margin:0 0 10px;overflow-wrap:anywhere}#gmx-invites p{margin:0 0 12px}'+
  '.gmx-acct-line .ln:focus-visible,.gmx-acct-line .lx:focus-visible,.gmx-acct-line .lb:focus-visible{outline:3px solid #FF1C02;outline-offset:2px}'+
  '@media (min-width:720px){.gmx-acct-line{left:auto;right:24px;bottom:24px;width:400px}}'+
@@ -841,14 +843,39 @@ function paintClaims(m){
     if(!rows.length){cl.innerHTML=document.getElementById('gmx-you')?'<h4>for artists</h4><p class="gmx-acct-p small">an artist or a label on here? open your page and tap "this is me".</p>':'';return}
     cl.innerHTML='<h4>my claims</h4><ul class="gmx-you-list">'+rows.map(function(r){
       var st=r.state==='verified'?'verified':r.state==='revoked'?'closed':(r.needs_pipeline?'waiting on your official accounts':(r.match_result||'waiting on your proof'));
-      return '<li><a href="/'+esc(r.entity_kind==='label'?'labels':'artists')+'/'+esc(r.slug)+'"><b>'+esc(r.name||r.slug)+'</b> <small>'+esc(r.kind==='team'?'team seat':r.kind)+' · '+esc(st)+'</small></a></li>';
-    }).join('')+'</ul>';
+      return '<li><a href="/'+esc(r.entity_kind==='label'?'labels':'artists')+'/'+esc(r.slug)+'"><b>'+esc(r.name||r.slug)+'</b> <small>'+esc(r.kind==='team'?'team seat':r.kind)+' · '+esc(st)+'</small></a>'+
+        (r.kind==='team'&&r.state==='verified'?'<span class="gmx-leave"><button type="button" class="gmx-acct-link" data-leave="'+esc(r.role_id)+'">leave</button></span>':'')+'</li>';
+    }).join('')+'</ul><p class="gmx-acct-msg" role="status" data-leavemsg></p>';
+    wireLeave(cl);
     var owned=rows.filter(function(r){return r.state==='verified'&&(r.kind==='artist'||r.kind==='label')});
     if(owned.length)paintTeam(owned);
     /* a team seat acts too, through the entity it sits on */
     var acting=owned.concat(rows.filter(function(r){return r.state==='verified'&&r.kind==='team'}));
     if(acting.length)paintTools(acting);
+    else{var tb=document.getElementById('gmx-tools');if(tb)tb.innerHTML=''}
   }).catch(function(){});
+}
+/* a team seat is left by the person on it (2026-12-29). the first tap asks, the second one leaves. wired once: the list is repainted on every account event */
+function wireLeave(cl){
+  if(cl.dataset.leave)return;cl.dataset.leave='1';
+  cl.addEventListener('click',function(ev){
+    var b=ev.target.closest('[data-leave],[data-leaveyes],[data-stay]');if(!b)return;
+    var w=b.closest('.gmx-leave'),id=w.dataset.id||b.dataset.leave,li=w.closest('li');
+    if(b.hasAttribute('data-leave')){
+      li.classList.add('asks');w.dataset.id=id;w.innerHTML='<button type="button" class="gmx-acct-link hot" data-leaveyes>leave the team</button> <button type="button" class="gmx-acct-link" data-stay>stay</button>';
+      w.querySelector('[data-stay]').focus();return;
+    }
+    if(b.hasAttribute('data-stay')){
+      li.classList.remove('asks');
+      w.innerHTML='<button type="button" class="gmx-acct-link" data-leave="'+esc(id)+'">leave</button>';w.querySelector('button').focus();return;
+    }
+    var bs=w.querySelectorAll('button');bs.forEach(function(x){x.disabled=true});
+    api('/team/'+encodeURIComponent(id),{method:'DELETE'}).then(function(r){
+      if(!r.ok)throw new Error(r.status);
+      toast('you left the team.');
+      return whoami(true).then(paintClaims);
+    }).catch(function(){bs.forEach(function(x){x.disabled=false});note(cl.querySelector('[data-leavemsg]'),'could not confirm that. try again in a minute.')});
+  });
 }
 function paintTeam(owned){
   var t=document.getElementById('gmx-team');if(!t)return;
