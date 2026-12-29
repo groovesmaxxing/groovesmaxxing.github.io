@@ -1,108 +1,113 @@
 {
- "generated": "2026-12-28T20:44:52Z",
+ "generated": "2026-12-29T03:36:51Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 250,
+   "ms": 1685,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 117,
+   "ms": 93,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 133,
+   "ms": 87,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 147,
+   "ms": 80,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 133,
+   "ms": 84,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 173,
+   "ms": 144,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 238,
+   "ms": 134,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 183,
+   "ms": 136,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 191,
+   "ms": 329,
    "state": "ok",
-   "note": "generated 2026-12-28"
+   "note": "generated 2026-12-29"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 250,
+   "ms": 379,
    "state": "ok",
-   "note": "generated 2026-12-28"
+   "note": "generated 2026-12-29"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 123,
+   "ms": 130,
    "state": "ok",
    "note": "generated 2026-12-28T20:09:07"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 188,
+   "ms": 230,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 85,
+   "ms": 75,
    "state": "ok",
    "note": null
   }
  ],
  "recognizer": {
-  "state": "down",
-  "code": 0,
-  "ms": 414,
-  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+  "state": "up",
+  "code": 200,
+  "ms": 813,
+  "health": {
+   "status": "ok",
+   "version": "0.1.2",
+   "mail": true
+  }
  },
  "workflows": {
   "state": "failed",
   "failed": [
-   "freshness"
+   "freshness",
+   "recognizer uptime"
   ],
   "runs": [
    {
@@ -121,9 +126,19 @@
     "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-27T18:49:56Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52155064187",
+    "at": "2026-12-28T23:45:55Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52411014904",
     "state": "failed"
+   },
+   {
+    "name": "github_actions in /. - Update #1832392844",
+    "status": "completed",
+    "conclusion": "success",
+    "event": "dynamic",
+    "branch": "main",
+    "at": "2026-12-29T00:43:40Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52419116957",
+    "state": "ok"
    },
    {
     "name": "link watch",
@@ -131,8 +146,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-27T17:05:14Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52142141236",
+    "at": "2026-12-28T21:05:55Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52385419210",
     "state": "ok"
    },
    {
@@ -141,39 +156,39 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-28T20:10:41Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52375912055",
+    "at": "2026-12-29T03:36:53Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442163980",
     "state": "ok"
    },
    {
     "name": "recognizer uptime",
     "status": "completed",
-    "conclusion": "success",
+    "conclusion": "failure",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-28T17:30:21Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52347959919",
-    "state": "ok"
+    "at": "2026-12-29T01:15:10Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52423520174",
+    "state": "failed"
    },
    {
     "name": "site check",
-    "status": "completed",
-    "conclusion": "success",
+    "status": "in_progress",
+    "conclusion": null,
     "event": "push",
     "branch": "main",
-    "at": "2026-12-28T14:03:15Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52310282896",
-    "state": "ok"
+    "at": "2026-12-29T03:34:31Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442011590",
+    "state": "running"
    },
    {
     "name": "site data",
-    "status": "completed",
-    "conclusion": "success",
+    "status": "in_progress",
+    "conclusion": null,
     "event": "push",
     "branch": "main",
-    "at": "2026-12-28T14:06:52Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52310282872",
-    "state": "ok"
+    "at": "2026-12-29T03:34:30Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442011568",
+    "state": "running"
    }
   ]
  },
@@ -183,52 +198,52 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-25, 3 days old"
+    "text": "friday.html carries the newest week: 2026-12-25, 4 days old"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-28, 0 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-28, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-25, 3 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-25, 4 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-28, 0 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-28, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-28, 0 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-28, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-28, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2026-12-29, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-28, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2026-12-29, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-28, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2026-12-29, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-28, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2026-12-29, 0 days old"
    },
    {
     "state": "fail",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 25 days old (limit 21)"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-03, 26 days old (limit 21)"
    },
    {
     "state": "ok",
@@ -237,6 +252,6 @@
    }
   ]
  },
- "state": "down",
- "summary": "recognizer down; failed workflows: freshness; freshness fail"
+ "state": "wrong",
+ "summary": "recognizer up; failed workflows: freshness, recognizer uptime; freshness fail"
 }
