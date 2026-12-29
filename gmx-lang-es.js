@@ -952,7 +952,7 @@ words:{
 'we can\'t see private links, closed groups or anything that never reaches a public page.':'no podemos ver links privados, grupos cerrados ni nada que nunca llegue a una página pública.',
 'nobody can promise to catch everything.':'nadie puede prometer cacharlo todo.',
 'the tag rate doesn\'t apply to the leak watch.':'el descuento por tag no aplica para el monitoreo de filtraciones.',
-'how long does it run?':'¿cuánto dura?','from the day we start until release day. we start once you\'ve paid and your link checks out. put your release date in the request.':'desde el día que empezamos hasta el día del lanzamiento. empezamos cuando ya pagaste y revisamos tu link. pon tu fecha de lanzamiento en la solicitud.',
+'how long does it run?':'¿cuánto dura?','from the day we start until release day. we start once you\'ve paid and your link checks out. put your release date in the request.':'desde el día que empezamos hasta el día del lanzamiento. empezamos cuando ya pagaste y tu link pasó la revisión. pon tu fecha de lanzamiento en la solicitud.',
 'where do you listen?':'¿dónde lo buscan?','soundcloud uploads and reposts, and dj sets.':'en subidas y reposts de soundcloud, y en sets de dj.',
 'can you take a leak down?':'¿pueden bajar una filtración?',
 'no. we tell you where it is and send the link. taking it down stays with you and your distributor.':'no. te decimos dónde está y te mandamos el link. bajarla queda entre tú y tu distribuidora.',
