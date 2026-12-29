@@ -759,10 +759,13 @@ function stillIn(sent){
 }
 /* 401: the session this page sent is over. ended elsewhere, or gone with the account */
 function overHere(sent,box,msg){if(token()===sent)ended();box.innerHTML='';note(msg,OVER)}
+/* one line speaks for every delete on the page: a slow answer to an earlier "keep my account" must not write over a newer ask */
+var delRound=0;
 function startDelete(btn){
   var box=document.getElementById('gmx-delete'),msg=dataMsg(),lost=false,asked=token();
   var sure='delete your groovesmaxxing account? we mail you a code first. nothing is deleted until you type it.';
   if(!confirm(window.gmxLang&&gmxLang.tr&&gmxLang.tr(sure)||sure))return;
+  var round=++delRound;
   /* before the call: its answer can get lost too, and the mail still arrives. taken back when no mail went out */
   var before=ls(LEAVING),mark=asked?leaving():'';
   function noMail(){if(mark&&ls(LEAVING)===mark)lss(LEAVING,before)}
@@ -782,7 +785,7 @@ function startDelete(btn){
       box.querySelector('[data-delcancel]').addEventListener('click',function(){
         /* the link in the same mail may have been used in another browser: only the api knows, so it is asked */
         box.innerHTML='';note(msg,lost?MAYBE:NOT_HERE,!lost);
-        stillIn(asked).then(function(y){if(y)note(msg,'kept. nothing was deleted.',true);else if(y===false)note(msg,OVER)});
+        stillIn(asked).then(function(y){if(round!==delRound)return;if(y)note(msg,'kept. nothing was deleted.',true);else if(y===false)note(msg,OVER)});
       });
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
