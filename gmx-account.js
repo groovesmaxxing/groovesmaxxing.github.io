@@ -583,7 +583,7 @@ function markMine(kind,slug,wrap){
 function claim(kind,slug,name,from){
   open('prove it\'s you',name,'<p class="gmx-acct-p">one sec.</p>',from);
   api('/verify/start',{method:'POST',json:{kind:kind,slug:slug}}).then(function(r){
-    if(r.status===401){setToken('');close();signIn(from,function(){claim(kind,slug,name,from)});return null}
+    if(r.status===401){ended();close();signIn(from,function(){claim(kind,slug,name,from)});return null}
     if(r.status===409)return r.json().then(function(j){set('<p class="gmx-acct-p">'+esc(/revoked/.test(j.detail||'')?'this claim was closed. write to us from the more page and we will look again.':'you are already verified here. the badge is on.')+'</p>');return null});
     if(!r.ok)throw new Error(r.status);
     return r.json();
@@ -745,7 +745,7 @@ function exportData(btn){
 /* a delete was asked for on this phone (2026-12-29). it can go through somewhere else (the link in the mail) or with its answer
    lost, and all this phone sees then is a 401. LEAVING says that such a 401 most likely means the account is gone, so ended()
    leaves the crate here: it is the last copy. it goes with the session, and once /me still answers after the mail ran out */
-function leaving(){lss(LEAVING,String(Date.now()))}
+function leaving(){var v=String(Date.now());lss(LEAVING,v);return v}
 var GONE='your account is gone. the crate on this phone stays yours.', GONE_HERE='your account is gone.',
   NO_ANSWER='no answer came back, so it may have gone through. try again in a minute.', MAYBE='closed. the last try may still have gone through.',
   NOT_HERE='closed. nothing was deleted from this page.',
@@ -764,8 +764,8 @@ function startDelete(btn){
   var sure='delete your groovesmaxxing account? we mail you a code first. nothing is deleted until you type it.';
   if(!confirm(window.gmxLang&&gmxLang.tr&&gmxLang.tr(sure)||sure))return;
   /* before the call: its answer can get lost too, and the mail still arrives. taken back when no mail went out */
-  var before=ls(LEAVING);if(asked)leaving();
-  function noMail(){if(asked&&token()===asked)lss(LEAVING,before)}
+  var before=ls(LEAVING),mark=asked?leaving():'';
+  function noMail(){if(mark&&ls(LEAVING)===mark)lss(LEAVING,before)}
   btn.disabled=true;note(msg,'sending the mail');
   api('/me/delete',{method:'POST'}).then(function(r){
     if(r.status===429){noMail();note(msg,'too many delete mails this hour.');return}
@@ -793,15 +793,14 @@ function startDelete(btn){
         var sent=token();
         busy(true);note(msg,'deleting');
         api('/me/delete/confirm',{method:'POST',json:{code:code}}).then(function(r){
-          /* a typed code gets a 410 only while the account is there, so a try before this one did not go through either */
-          if(r.status===410){lost=false;again('that code is wrong, used or too old. ask for a new mail.');return}
+          if(r.status===410){again('that code is wrong, used or too old. ask for a new mail.');return}
           if(r.status===401){overHere(sent,box,msg);return}
           if(!r.ok){again(delNo(r));return}
           return r.json().catch(function(){return null}).then(function(){
             /* signed out, or somebody else signed in on this phone while it ran: their session and crate are not touched */
             var here=token()===sent,t=here?GONE:GONE_HERE;
             note(msg,t,true);box.innerHTML='';
-            if(here){lss(OWNER,'');setToken('');lss(CRATE_SIG,'')}
+            if(here){lss(OWNER,'');ended()}
             toast(t);
           });
         }).catch(function(){lost=true;again(NO_ANSWER)});
@@ -1188,7 +1187,7 @@ function wireDeleteLink(){
     '<div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-del="yes" aria-describedby="gmx-acct-delwhat">delete it</button><button type="button" class="gmx-acct-btn ghost" data-del="no" aria-describedby="gmx-acct-delwhat">keep it</button></div><p class="gmx-acct-msg" role="status"></p>';
   var at=document.querySelector('header.mast');
   if(at&&at.parentNode)at.parentNode.insertBefore(c,at.nextSibling);else (document.querySelector('.wrap')||document.body).insertBefore(c,(document.querySelector('.wrap')||document.body).firstChild);
-  var msg=c.querySelector('.gmx-acct-msg'),lost=false,wrote=false;
+  var msg=c.querySelector('.gmx-acct-msg'),lost=false,wrote='';
   try{c.scrollIntoView({block:'center'})}catch(e){}
   setTimeout(function(){try{c.querySelector('[data-del="no"]').focus({preventScroll:true})}catch(e){}},50);
   c.addEventListener('click',function(e){
@@ -1196,8 +1195,9 @@ function wireDeleteLink(){
     if(b.dataset.del==='no'){c.innerHTML='<p class="gmx-acct-p">'+(lost?MAYBE:NOT_HERE)+'</p>';return}
     /* this browser may hold the account's own session, another account's, or none. the mark is only kept for its own */
     var sent=token();
-    if(sent&&!ls(LEAVING)){leaving();wrote=true}
-    function unwrite(){if(wrote&&token()===sent)lss(LEAVING,'');wrote=false}
+    if(sent&&!ls(LEAVING))wrote=leaving();
+    /* only its own note: a new delete asked for on this page meanwhile has written a newer one */
+    function unwrite(){if(wrote&&ls(LEAVING)===wrote)lss(LEAVING,'');wrote=''}
     function check(){return stillIn(sent).then(function(y){if(y)unwrite();return y})}
     c.querySelectorAll('button').forEach(function(x){x.disabled=true});note(msg,'deleting');
     function again(t){c.querySelectorAll('button').forEach(function(x){x.disabled=false});note(msg,t)}
