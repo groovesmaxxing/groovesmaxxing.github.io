@@ -10,7 +10,7 @@
 /* halloween skin (2026-10-27 to 2026-11-01): the shell no longer loads /gmx-spooky.js; the file stays in the repo and index.html still carries its own tag for next october. */
 /* language switch (2026-11-01): every page that loads the shell also gets /gmx-lang.js, the en / es circle in the header
    row and the swap of the site's own words. its dictionary file loads only for a visitor who picked another language. */
-if (!document.querySelector('script[src^="/gmx-lang.js"]')) { var gmxLng = document.createElement('script'); gmxLng.src = '/gmx-lang.js?v=31'; document.head.appendChild(gmxLng); }
+if (!document.querySelector('script[src^="/gmx-lang.js"]')) { var gmxLng = document.createElement('script'); gmxLng.src = '/gmx-lang.js?v=32'; document.head.appendChild(gmxLng); }
 
 (function(){
 'use strict';
@@ -261,7 +261,7 @@ function watchNow(){
 }
 function loadAccount(){
   if(window.gmxAccount||document.querySelector('script[src^="/gmx-account.js"]'))return;
-  var s=document.createElement('script');s.src='/gmx-account.js?v=25';s.defer=true;document.head.appendChild(s);
+  var s=document.createElement('script');s.src='/gmx-account.js?v=26';s.defer=true;document.head.appendChild(s);
 }
 /* the service worker on every page that carries the shell (contract C4, 2026-11-09): register /sw.js once, after load
    and idle, unless this page (one of the inline snippets) or an earlier visit already did. inside the installed app
