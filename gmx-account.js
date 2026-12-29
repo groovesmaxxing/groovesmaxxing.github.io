@@ -157,9 +157,10 @@ function dataMsg(){return document.getElementById('gmx-data-msg')||msgEl()}
 /* /auth/start answers 429 for three limits (2026-11-09): the address cap, the global mail ceiling, the connection bucket.
    only the first is about the address that was typed */
 function startLimit(r){
-  var own='too many links for that address this hour.',all='too many sign-in mails right now. try again in a few minutes.';
+  var own='too many mails for that address this hour. type the digits from the last one here, or try again in an hour.',all='too many sign-in mails right now. try again in a few minutes.';
   return r.json().then(function(j){return /for that address/i.test(String((j&&j.detail)||''))?own:all},function(){return all});
 }
+function limitIsOwn(t){return /for that address/.test(String(t||''))}
 function failLine(e,net){
   var s=e&&/^\d{3}$/.test(String(e.message||''))?+e.message:0;
   if(!s)return net;
@@ -184,7 +185,7 @@ function codeForm(email){
   return '<form class="gmx-acct-form on" data-form="code" data-email="'+esc(email)+'" autocomplete="off"><label for="gmx-acct-code">the six digits from the mail</label>'+
     '<input id="gmx-acct-code" name="code" inputmode="numeric" pattern="[0-9 ]*" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
     '<div class="gmx-acct-row"><button class="gmx-acct-btn red" type="submit">sign in</button><span class="gmx-acct-msg" role="status"></span></div>'+
-    '<p class="gmx-acct-p small">or tap the link in the mail, anywhere. this page signs in on its own while it stays open.</p></form>';
+    '<p class="gmx-acct-p small">or tap the link in the mail, if it opens in this same browser.</p></form>';
 }
 function wireSignin(root,done){
   root.addEventListener('submit',function(ev){
@@ -197,16 +198,20 @@ function wireSignin(root,done){
     if(f.dataset.form==='start'){
       var email=(f.querySelector('input[name=email]').value||'').trim();if(!email)return;note(m,'sending');hold();
       var nl=f.querySelector('input[name=nl]');lss(NL,nl&&nl.checked?'1':'');
+      var showBox=function(){
+        [].forEach.call(root.querySelectorAll('form[data-form=code],[data-over]'),function(x){x.remove()});
+        var box=document.createElement('div');box.innerHTML=codeForm(email);f.parentNode.insertBefore(box.firstChild,f.nextSibling);
+      };
       api('/auth/start',{method:'POST',json:{email:email}}).then(function(r){
-        if(r.status===429)return startLimit(r).then(function(t){note(m,t)});
+        /* no more mails for this address right now: the digits of one that arrived still work, so the box shows anyway */
+        if(r.status===429)return startLimit(r).then(function(t){note(m,t);if(limitIsOwn(t))showBox()});
         if(r.status===422){note(m,'that does not look like an email address.');return}
         if(!r.ok)throw new Error(r.status);
         return r.json().then(function(j){
           if(!j.mail_sent){note(m,'the mail could not go out right now. try again later.');return}
-          [].forEach.call(root.querySelectorAll('form[data-form=code]'),function(x){x.remove()});
-          var box=document.createElement('div');box.innerHTML=codeForm(email);f.parentNode.insertBefore(box.firstChild,f.nextSibling);f.hidden=true;
+          showBox();f.hidden=true;
           var c=root.querySelector('#gmx-acct-code');if(c)c.focus();
-          if(j.pending)waitForLink(j.pending,j.minutes||20,done);
+          if(j.pending)waitForLink(j.pending,j.minutes||20,done,email);
         });
       }).catch(function(e){note(m,failLine(e,'did not send. check your signal and try again.'))}).then(free);
     }else if(f.dataset.form==='code'){
@@ -214,8 +219,8 @@ function wireSignin(root,done){
       if(code.length!==6){note(m,'six digits.');return}
       note(m,'checking');hold();
       api('/auth/code',{method:'POST',json:{email:f.dataset.email,code:code}}).then(function(r){
-        /* the api caps wrong tries per address (2026-11-09): past the cap every code for it is spent, the link still works */
-        if(r.status===429){note(m,'too many tries. tap the link in the mail, or ask for a new code later.');return}
+        /* the api caps wrong tries per address (2026-11-09): past the cap only a code this browser asked for itself still works */
+        if(r.status===429){note(m,'too many tries. ask for a new code here. if that one is refused too, wait an hour.');return}
         if(r.status===410){note(m,'that code is wrong, used or too old. ask for a new one.');return}
         if(r.status===401||r.status===403){note(m,'that code did not work. ask for a new one.');return}
         if(!r.ok)throw new Error(r.status);
@@ -268,16 +273,20 @@ function stopTimer(){if(pollTimer){clearTimeout(pollTimer);pollTimer=null}waitGe
 function codeNote(t){var el=document.querySelector('form[data-form=code] .gmx-acct-msg')||document.getElementById('codemsg');if(el)el.textContent=t}
 function stopWait(){stopTimer();lss(PENDING,'')}
 function forgetWanted(){lss(NL,'');lss(WANT_FOLLOW,'')}
-function waitForLink(ticket,minutes,done){
+/* the address goes with the ticket (2026-12-29): the link only signs in the browser that asked, so a page the phone reloaded
+   while the person was in the mail app has to show the six-digit box again. both go when the wait ends */
+function waitForLink(ticket,minutes,done,email){
   var until=Date.now()+minutes*60000,began=Date.now(),bad=0,busy=false,last=0;
-  stopTimer();lss(PENDING,JSON.stringify({t:ticket,until:until}));
+  stopTimer();lss(PENDING,JSON.stringify({t:ticket,until:until,e:email||undefined}));
   var gen=waitGen;waitOn=true;
+  /* another tab may have asked again since: its newer ticket is not this wait's to throw away */
+  var over=function(){var p=lsj(PENDING);if(p&&p.t&&p.t!==ticket){stopTimer();return false}stopWait();return true};
   var pace=function(){var age=Date.now()-began;return age<60000?4000:age<300000?15000:45000};
   var ask=function(){
     pollTimer=null;
     if(gen!==waitGen||busy)return;
     if(token()){stopTimer();return}
-    if(Date.now()>until){stopWait();forgetWanted();return}
+    if(Date.now()>until){if(over())forgetWanted();return}
     /* hidden: no timer. the visibility and focus listeners ask again the moment the page is back */
     if(document.hidden)return;
     busy=true;last=Date.now();
@@ -291,11 +300,11 @@ function waitForLink(ticket,minutes,done){
       /* this page signed in another way first (its own link, the code): a session this poll opened anyway is ended */
       if(gen!==waitGen){if(j&&j.state==='ready'&&j.session&&j.session!==token())endSession(j.session);return 'stop'}
       if(j&&j.state==='ready'){signedIn(j.session,j.email);done&&done();return 'stop'}
-      if(j&&j.state==='gone'){stopWait();return 'stop'}
+      if(j&&j.state==='gone'){over();return 'stop'}
     },function(){bad++}).then(function(s){
       busy=false;
       if(gen!==waitGen)return;
-      if(s==='limited'){stopTimer();codeNote('stopped waiting here. type the six digits, or tap the link in the mail.');return}
+      if(s==='limited'){stopTimer();codeNote('stopped waiting here. type the six digits, or tap the link in the mail if it opens in this browser.');return}
       if(s==='stop'||token()){stopTimer();return}
       var gap=bad?Math.min(pace()*Math.pow(2,bad),60000):pace();
       pollTimer=setTimeout(ask,Math.max(0,Math.min(gap,until-Date.now()+50)));
@@ -311,12 +320,15 @@ function resumeWait(done){
   /* boot's bare call never replaces a wait the page already started with its own callback (/more) */
   if(waitOn&&!done)return;
   var p=lsj(PENDING);
-  if(p&&p.t&&p.until>Date.now())waitForLink(p.t,(p.until-Date.now())/60000,done);
+  if(p&&p.t&&p.until>Date.now())waitForLink(p.t,(p.until-Date.now())/60000,done,p.e);
   else{if(p)forgetWanted();lss(PENDING,'')}
 }
+/* the address a sign-in on this browser is still waiting for its digits, or '' */
+function waitingFor(){var p=lsj(PENDING);return !token()&&p&&p.t&&p.e&&p.until>Date.now()?String(p.e):''}
 /* open the sign-in sheet; done runs once a session exists. the sheet body lives for the whole page, so it is wired once */
 function signIn(from,done,why){
-  open('sign in',why||'email link, no password',signinForm(),from);
+  var w=waitingFor();
+  open('sign in',why||'email link, no password',(w?codeForm(w)+'<p class="gmx-acct-p small" data-over>or start over with a new mail.</p>':'')+signinForm(),from);
   sheetDone=done||null;
   if(!sheetWired){sheetWired=true;wireSignin(body,function(){close();var d=sheetDone;sheetDone=null;d&&d()})}
 }
@@ -914,21 +926,28 @@ function unsubPush(h){
       .then(function(sub){if(sub)return api('/push/unsubscribe',{method:'POST',headers:h||{},json:{endpoint:sub.endpoint}})}).catch(function(){});
   }catch(e){return Promise.resolve()}
 }
-/* ---- a sign-in link opened on this page (contract C1, 2026-11-09). scan.html and more.html hand ?signin= to this.
-   this browser asked for it (a live gmx_pending ticket): finish silently, exactly as before, the ticket goes along.
-   no live ticket (the mail opened in another browser while the app waits, or a link someone sent): sign in, but never
-   upload this browser's crate or apply its newsletter tick or waiting follow; the account's crate comes down instead,
-   and one quiet line says who is signed in, with a sign out. already signed in to another account: one small card asks
-   before replacing it. same account: nothing changes. no new tap on any normal path.
-   done(state,email): 'in', 'foreign', 'switched', 'same', 'kept', 'gone' (used or expired), 'limited' (429), 'error'. */
+/* ---- a sign-in link opened on this page. scan.html and more.html hand ?signin= to this.
+   this browser asked for it (its gmx_pending ticket or its device id says so): finish silently, the ticket goes along.
+   any other browser (the mail opened elsewhere, or a mail someone else asked for): the api answers 409 since 2026-12-29,
+   nobody is signed in, and one line says to type the six digits where the person asked. already signed in to another
+   account: one small card asks before replacing it. same account: nothing changes.
+   a team invite's link is the one no browser asked for: it signs in anywhere ('foreign', the api says matched:false), but this
+   browser's crate, newsletter tick and waiting follow stay out of it (contract C1, 2026-11-09).
+   done(state,email): 'in', 'elsewhere' (409), 'foreign', 'switched', 'same', 'kept', 'gone' (used or expired),
+   'limited' (429), 'error'. */
 function openLink(tok,done){
   done=done||function(){};
   var p=lsj(PENDING),live=!!(p&&p.t&&p.until>Date.now()),cur=token(),curMe=snapshot();
   var json={token:tok};if(live)json.pending=p.t;
   return api('/auth/finish',{method:'POST',json:json}).then(function(r){
-    if(r.status===410){done('gone');return}
+    /* the mail's link tapped again later, just to get back to the site: nothing to ask for, this browser is signed in */
+    if(r.status===410&&token()){line('<p><span>that link is used up or too old. you are still signed in here.</span></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',null,8000);done('kept');return}
+    if(r.status===410){say('that link is used up or too old. ask for a new one.');done('gone');return}
+    /* 409 (2026-12-29): a live link, but this browser did not ask for it. nobody is signed in by that tap, the link stays
+       good for the browser that asked, and the six digits from the same mail work there */
+    if(r.status===409){elsewhere();done('elsewhere');return}
     /* the api caps sign-in tries per address (sec-auth-v1): say so instead of blaming the signal */
-    if(r.status===429){done('limited');return}
+    if(r.status===429){say('too many sign-in tries from here. wait a few minutes, then tap the link again.');done('limited');return}
     if(!r.ok)throw new Error(r.status);
     return r.json().then(function(j){
       var em=j.email||'';
@@ -941,18 +960,24 @@ function openLink(tok,done){
         return;
       }
       /* the api may say the ticket did not match the link (matched:false): then it is a link from elsewhere after all */
-      if(live&&j.matched!==false){signedIn(j.session,em);done('in',em);return}
+      if(j.matched===true||(live&&j.matched!==false)){signedIn(j.session,em);done('in',em);return}
       adoptForeign(j.session,em);done('foreign',em);
       function decide(curEm){
         if(em&&curEm&&em.toLowerCase()===curEm.toLowerCase()){endSession(j.session);done('same',em);return}
         askSwitch(j.session,em,curEm,done);
       }
     });
-  }).catch(function(){done('error')});
+  }).catch(function(){say('could not finish signing in. check your signal and try the link again.');done('error')});
+}
+/* a mailed link that did not sign in says so at the bottom of the screen: the page's own line can be far below the fold */
+function say(t){line('<p><span>'+esc(t)+'</span></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',null,0)}
+function elsewhere(){
+  line('<p><span>this link only works in the browser that asked for it.</span> <span>go back to where you typed your email and put in the six digits from the same mail.</span> <span>you did not ask? ignore the mail, nobody got signed in.</span></p>'+
+    '<button type="button" class="lx" data-line="x" aria-label="close">×</button>',null,0);
 }
 function endSession(t){if(t)api('/auth/signout',{method:'POST',headers:{'X-GMX-Session':t}}).catch(function(){})}
 function adoptForeign(t,em){
-  stopTimer();setToken(t);signedEmail=em||'';signedTok=t;
+  stopWait();setToken(t);signedEmail=em||'';signedTok=t;
   ownCrate(em,false);
   if(em)line('<p><span>signed in as</span> <b>'+esc(em)+'</b> <span>· not you?</span> <button type="button" class="ln" data-line="out">sign out</button></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',
     function(k){if(k==='out')signout()},20000);
@@ -1090,12 +1115,14 @@ function boot(){
 window.addEventListener('storage',function(e){
   if(e.key!==SESSION&&e.key!==null)return;
   me=null;meP=null;if(token())stopTimer();
+  /* the link opened in another tab and signed this browser in: a sheet still asking for the digits is done */
+  if(token()&&sheet&&!sheet.hidden&&body.querySelector('form[data-form=code]'))close();
   paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!token()}}))}catch(x){}
 });
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 window.gmxAccount={
   ready:loadCfg,config:loadCfg,token:token,set:setSession,device:deviceId,headers:function(x){return cfg?headers(x):null},api:api,call:api,
-  start:start,code:code,finish:finish,poll:poll,waitForLink:waitForLink,resumeWait:resumeWait,signout:signout,openLink:openLink,failLine:failLine,startLimit:startLimit,
+  start:start,code:code,finish:finish,poll:poll,waitForLink:waitForLink,resumeWait:resumeWait,waitingFor:waitingFor,signout:signout,openLink:openLink,failLine:failLine,startLimit:startLimit,limitIsOwn:limitIsOwn,
   me:whoami,snapshot:snapshot,setHandle:setHandle,ensurePush:ensurePush,pushState:pushState,pushWhy:pushWhy,pushLine:pushLine,testPush:testPush,on:function(f){subs.push(f)},paint:paint,
   badge:badge,signIn:signIn,open:open,close:close,sync:function(){return syncCrate('asked',true)}
 };

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-yAM8MAmJYzlnHPGDJkYjHHJ4GyNnez9M/0IBJmBmfCY=' 'sha256-ye+765wPiVDd0wC9ic88vjOsGiiFtGytJMfxRegA51k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-UuNrWMbEUmXs9RazKpbc7o8MdOUNVXibOV78HedcUdk=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-ye+765wPiVDd0wC9ic88vjOsGiiFtGytJMfxRegA51k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>more · groovesMAXXING</title>
@@ -263,7 +263,7 @@ h2.tilesh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0
 </div>
 <script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('/sw.js').catch(function(){})})}</script>
 <script src="/gmx-clips.js"></script>
-<script src="/gmx-account.js?v=23"></script>
+<script src="/gmx-account.js?v=24"></script>
 <script>(function(){var b=document.getElementById('wipeall'),m=document.getElementById('wipemsg');if(!b)return;b.addEventListener('click',function(){
   var A=window.gmxAccount,signed=!!(A&&A.token&&A.token());
   if(!confirm(signed?'clear this phone? the device id, the recent scans, tonight\'s list and any kept clips go, and this phone signs out of your account and stops getting push. nothing is deleted on our side.':'clear the device id, the recent scans, tonight\'s list and any kept clips on this phone?'))return;
@@ -295,14 +295,18 @@ function signupHtml(){
     '<p class="legal">your email is only for this. <a href="/privacy">privacy</a> · <a href="/terms">terms</a></p></div>';
 }
 /* the code from the mail, typed here: no browser hand-off, which the gmail app on android cannot do */
-function codeForm(email){
-  var f=$('yform');if(!f||$('cform2'))return;
+function codeForm(email,quiet){
+  var f=$('yform'),had=$('cform2');if(!f)return;
+  /* asked again, maybe for another address: the box that is already there takes the new one */
+  if(had){had.dataset.email=email;$('y-code').value='';note('codemsg','');try{$('y-code').focus()}catch(e){}return}
   var c=document.createElement('form');c.className='aform';c.id='cform2';c.setAttribute('autocomplete','one-time-code');c.dataset.email=email;
   c.innerHTML='<label for="y-code">the six digits from the mail</label><input id="y-code" name="code" inputmode="numeric" pattern="[0-9 ]*" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
     '<div class="row"><button class="btn red" type="submit">sign in with the code</button><span class="msg" role="status" id="codemsg"></span></div>';
-  f.parentNode.insertBefore(c,f.nextSibling);try{$('y-code').focus()}catch(e){}
+  f.parentNode.insertBefore(c,f.nextSibling);if(!quiet)try{$('y-code').focus()}catch(e){}
 }
-function paintOut(){document.body.classList.remove('signed-in');meNow=null;body.innerHTML=signupHtml()}
+function paintOut(){document.body.classList.remove('signed-in');meNow=null;body.innerHTML=signupHtml();
+  /* a sign-in is waiting for its digits and the phone reloaded the page: the box comes back (2026-12-29) */
+  var w=A.waitingFor?A.waitingFor():'';if(w)codeForm(w,true)}
 function paintIn(me){
   meNow=me;document.body.classList.add('signed-in');
   var ini=String(me.handle||me.email||'?').replace(/^@/,'').charAt(0).toUpperCase();
@@ -348,12 +352,12 @@ document.addEventListener('submit',function(ev){
     var sb=f.querySelector('[type=submit]');f.dataset.busy='1';if(sb)sb.disabled=true;
     var free=function(){delete f.dataset.busy;if(sb)sb.disabled=false};
     A.start(email).then(function(r){
-      if(r.status===429)return A.startLimit?A.startLimit(r).then(function(t){note('youmsg',t)}):note('youmsg','too many links for that address this hour.');
+      if(r.status===429)return A.startLimit?A.startLimit(r).then(function(t){note('youmsg',t);if(A.limitIsOwn&&A.limitIsOwn(t))codeForm(email)}):note('youmsg','too many links for that address this hour.');
       if(r.status===422){note('youmsg','that does not look like an email address.');return}
       if(!r.ok)throw new Error(r.status);
       return r.json().then(function(j){
-        note('youmsg',j.mail_sent?'sent. type the six digits from the mail here, or tap its link anywhere.':'the mail could not go out right now. try again later.',j.mail_sent);
-        if(j.mail_sent){codeForm(email);if(j.pending)A.waitForLink(j.pending,j.minutes||20,signedIn)}
+        note('youmsg',j.mail_sent?'sent. type the six digits from the mail here, or tap its link if it opens in this browser.':'the mail could not go out right now. try again later.',j.mail_sent);
+        if(j.mail_sent){codeForm(email);if(j.pending)A.waitForLink(j.pending,j.minutes||20,signedIn,email)}
       });
     }).catch(function(e){note('youmsg',fail(e,'did not send. check your signal and try again.'))}).then(free);
   }else if(f.id==='cform2'){
@@ -363,7 +367,7 @@ document.addEventListener('submit',function(ev){
     /* one request per submit: a double tap would burn two of the address's code tries */
     var cb=f.querySelector('[type=submit]');f.dataset.busy='1';if(cb)cb.disabled=true;
     A.code(f.dataset.email,code).then(function(r){
-      if(r.status===429){note('codemsg','too many tries. tap the link in the mail, or ask for a new code later.');return}
+      if(r.status===429){note('codemsg','too many tries. ask for a new code here. if that one is refused too, wait an hour.');return}
       if(r.status===410){note('codemsg','that code is wrong, used or too old. ask for a new one.');return}
       if(r.status===401||r.status===403){note('codemsg','that code did not work. ask for a new one.');return}
       if(!r.ok)throw new Error(r.status);
@@ -401,16 +405,18 @@ document.addEventListener('click',function(ev){
     A.ensurePush({test:true}).then(function(ok){b.disabled=false;pn(ok?'this phone gets notified. a test just went out.':A.pushLine(A.pushWhy()),ok);paintPush()});
   }
 });
-/* a sign-in link that lands here instead of on /scan. gmx-account.js openLink decides (contract C1): this browser's own
-   ticket finishes silently, a link from elsewhere signs in without taking this phone's crate along, another account asks */
+/* a sign-in link that lands here instead of on /scan. gmx-account.js openLink decides: the browser that asked
+   finishes silently, any other one signs in nobody and is sent back to the six digits, another account asks */
 var q=new URLSearchParams(location.search),tok=q.get('signin');
 if(tok){
   history.replaceState(null,'',location.pathname+(q.get('delete')?'?delete='+encodeURIComponent(q.get('delete')):'')+location.hash);
   render();
   A.openLink(tok,function(st){
-    if(st==='gone'){render();note('youmsg','that link is used up or too old. ask for a new one.');return}
-    if(st==='limited'){render();note('youmsg','too many sign-in tries from here. wait a few minutes, then tap the link again.');return}
-    if(st==='error'){render();note('youmsg','could not finish signing in. check your signal and try the link again.');return}
+    /* gmx-account.js says it in its line at the bottom of the screen. a cached older one does not, then it goes here */
+    var say=function(t){render();if(!document.querySelector('.gmx-acct-line'))note('youmsg',t)};
+    if(st==='gone'){say('that link is used up or too old. ask for a new one.');return}
+    if(st==='limited'){say('too many sign-in tries from here. wait a few minutes, then tap the link again.');return}
+    if(st==='error'){say('could not finish signing in. check your signal and try the link again.');return}
     if(st==='in'){signedIn();return}
     if(st==='foreign'||st==='switched'){justIn=true;render();return}
     render();
@@ -424,7 +430,7 @@ A.on(function(w){if(w!=='session')return;var inNow=document.body.classList.conta
 <script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-more.js?v=3" defer></script>
 <script src="/gmx-refresh.js?v=1" defer></script>
-<script src="/gmx-nav.js?v=58" defer></script>
+<script src="/gmx-nav.js?v=59" defer></script>
 <script src="/gmx-sheet.js?v=5" defer></script>
 <script>
 /* pictures for the tiles: our own covers where we have one, the newest of each kind where a data file knows it */

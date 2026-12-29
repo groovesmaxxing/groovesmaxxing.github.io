@@ -1886,9 +1886,9 @@ function onCfg(){
     /* contract C1 (2026-11-09): gmx-account.js decides own link, foreign link or another account, no new tap */
     if(typeof gmxAccount.openLink==='function'){
       gmxAccount.openLink(tok,function(state){
-        if(state==='gone'){youNote('that link is used up or too old. ask for a new one.');return}
-        if(state==='error'){youNote('could not finish signing in. check your signal and try the link again.');return}
-        if(state==='limited'){youNote('too many sign-in tries from here. wait a few minutes, then tap the link again.');return}
+        if(state==='gone'){linkNote('that link is used up or too old. ask for a new one.');return}
+        if(state==='error'){linkNote('could not finish signing in. check your signal and try the link again.');return}
+        if(state==='limited'){linkNote('too many sign-in tries from here. wait a few minutes, then tap the link again.');return}
         meCache=null;
         if(state==='in'){renderYou();justIn=true;loadFollows();ensurePush();return}
         if(state==='foreign'||state==='switched'){renderYou();loadFollows();return}
@@ -1910,13 +1910,17 @@ function onCfg(){
   });
 }
 function youNote(t,ok){var m=$('youmsg');if(m){m.textContent=t;m.className='msg'+(ok?' ok':'')}}
+/* gmx-account.js says it in its line at the bottom of the screen. a cached older one does not, then it goes here */
+function linkNote(t){if(!document.querySelector('.gmx-acct-line'))youNote(t)}
 /* the code from the mail, typed here: no browser hand-off, which the gmail app on android cannot do */
-function showCodeForm(email){
-  var f=$('yform'); if(!f||$('cform2'))return;
+function showCodeForm(email,quiet){
+  var f=$('yform'), had=$('cform2'); if(!f)return;
+  /* asked again, maybe for another address: the box that is already there takes the new one */
+  if(had){had.dataset.email=email; $('y-code').value=''; $('codemsg').textContent=''; $('y-code').focus(); return}
   var c=document.createElement('form'); c.className='form on'; c.id='cform2'; c.setAttribute('autocomplete','one-time-code');
   c.innerHTML='<label for="y-code">the six digits from the mail</label><input id="y-code" name="code" inputmode="numeric" pattern="[0-9 ]*" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
     '<div class="row"><button class="btn red" type="submit">sign in with the code</button><span class="msg" role="status" id="codemsg"></span></div>';
-  c.dataset.email=email; f.parentNode.insertBefore(c,f.nextSibling); $('y-code').focus();
+  c.dataset.email=email; f.parentNode.insertBefore(c,f.nextSibling); if(!quiet)$('y-code').focus();
 }
 function sendCode(f){
   var m=$('codemsg'), code=($('y-code').value||'').replace(/\D/g,'');
@@ -1924,8 +1928,8 @@ function sendCode(f){
   m.textContent='checking';
   var sb=f.querySelector('[type=submit]'); f.dataset.busy='1'; if(sb)sb.disabled=true;
   gmxAccount.code(f.dataset.email,code).then(function(r){
-    /* the api caps wrong tries per address (sec-auth-v1, 2026-11-09): past the cap every code is spent, the link still works */
-    if(r.status===429){m.textContent='too many tries. tap the link in the mail, or ask for a new code later.';return}
+    /* the api caps wrong tries per address (sec-auth-v1, 2026-11-09): past the cap only a code this browser asked for itself still works */
+    if(r.status===429){m.textContent='too many tries. ask for a new code here. if that one is refused too, wait an hour.';return}
     if(r.status===410){m.textContent='that code is wrong, used or too old. ask for a new one.';return}
     if(r.status===401||r.status===403){m.textContent='that code did not work. ask for a new one.';return}
     if(!r.ok)throw new Error(r.status);
@@ -1934,7 +1938,7 @@ function sendCode(f){
 }
 /* the link wait (the ticket, the poll, the reload) lives in gmx-account.js now */
 function signedInByLink(){meCache=null;renderYou();justIn=true;loadFollows();ensurePush()}
-function waitForLink(ticket,minutes){gmxAccount.waitForLink(ticket,minutes,signedInByLink)}
+function waitForLink(ticket,minutes,email){gmxAccount.waitForLink(ticket,minutes,signedInByLink,email)}
 function resumeWait(){gmxAccount.resumeWait(signedInByLink)}
 var justIn=false, pushNow='', setupWas=null;
 /* the chip beside the auto button moved to the header of every page (gmx-account.js, shell v2) */
@@ -1948,6 +1952,8 @@ function renderYou(){
     box.innerHTML='<p class="smeta">sign in to get told by email when an ID you scanned comes out, keep your scans across phones, and put your name on the IDs you help with.</p>'+
       '<form class="form on" id="yform" autocomplete="off"><label for="y-email">email</label><input id="y-email" name="email" type="email" inputmode="email" maxlength="320" required>'+
       '<div class="row"><button class="btn red" type="submit">send me a sign-in link</button><span class="msg" role="status" id="youmsg"></span></div><p class="legal">your email is only for this. <a href="/privacy">privacy</a> · <a href="/terms">terms</a></p></form>';
+    /* a sign-in is waiting for its digits and the phone reloaded the page: the box comes back (2026-12-29) */
+    var w=gmxAccount.waitingFor?gmxAccount.waitingFor():''; if(w)showCodeForm(w,true);
     renderAuto();
     return;
   }
@@ -2042,12 +2048,12 @@ document.addEventListener('submit',function(ev){
     ev.preventDefault(); var email=$('y-email').value.trim(); if(!email||!cfg||f.dataset.busy)return; youNote('sending');
     var sb=f.querySelector('[type=submit]'); f.dataset.busy='1'; if(sb)sb.disabled=true;
     gmxAccount.start(email).then(function(r){
-      if(r.status===429)return gmxAccount.startLimit?gmxAccount.startLimit(r).then(function(t){youNote(t)}):youNote('too many links for that address this hour.');
+      if(r.status===429)return gmxAccount.startLimit?gmxAccount.startLimit(r).then(function(t){youNote(t);if(gmxAccount.limitIsOwn&&gmxAccount.limitIsOwn(t))showCodeForm(email)}):youNote('too many links for that address this hour.');
       if(r.status===422){youNote('that does not look like an email address.');return}
       if(!r.ok)throw new Error(r.status);
       return r.json().then(function(j){
-        youNote(j.mail_sent?'sent. type the six digits from the mail here, or tap its link anywhere.':'the mail could not go out right now. try again later.',j.mail_sent);
-        if(j.mail_sent){showCodeForm(email);if(j.pending)waitForLink(j.pending,j.minutes||20)}
+        youNote(j.mail_sent?'sent. type the six digits from the mail here, or tap its link if it opens in this browser.':'the mail could not go out right now. try again later.',j.mail_sent);
+        if(j.mail_sent){showCodeForm(email);if(j.pending)waitForLink(j.pending,j.minutes||20,email)}
       });
     }).catch(function(){youNote('did not send. check your signal and try again.')}).then(function(){delete f.dataset.busy;if(sb)sb.disabled=false});
   }else if(f.id==='cform2'){

@@ -24,7 +24,7 @@ T = {
     'player_css': '<link rel="stylesheet" href="/gmx-player.css?v=3">',
     'nav_css': '<link rel="stylesheet" href="/gmx-nav.css?v=22">',
     'player_js': '<script src="/gmx-player.js?v=1" defer></script>',
-    'nav_js': '<script src="/gmx-nav.js?v=58" defer></script>',
+    'nav_js': '<script src="/gmx-nav.js?v=59" defer></script>',
     'follow_js': '<script src="/gmx-follow.js?v=2" defer></script>',
     'crate_js': '<script src="/gmx-crate.js?v=1" defer></script>',
     'related_js': '<script src="/gmx-related.js?v=3" defer></script>',
@@ -35,7 +35,7 @@ T = {
     'sheet_js': '<script src="/gmx-sheet.js?v=5" defer></script>',
     # the account layer (2026-10-12): "this is me" on every artist and label profile
     'account_css': '<link rel="stylesheet" href="/gmx-account.css?v=2">',
-    'account_js': '<script src="/gmx-account.js?v=23" defer></script>',
+    'account_js': '<script src="/gmx-account.js?v=24" defer></script>',
     # the "more" expander (2026-10-14): any element with data-more collapses behind one button
     'more_js': '<script src="/gmx-more.js?v=3" defer></script>',
     # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
