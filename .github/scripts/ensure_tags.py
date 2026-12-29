@@ -516,12 +516,16 @@ FLINKS = ('groovesMAXXING · <a href="/">home</a> · <a href="/artists">the rost
     ' · <a href="/tracklists/">the tracklists</a> · <a href="/sets">the sets</a> · <a href="/events">the radar</a>'
     ' · <a href="/upcoming">dropping soon</a> · <a href="/friday">fresh grooves friday</a> · <a href="/newsletter">the newsletter</a>'
     ' · <a href="/calendar">the calendar</a> · <a href="/moods">pick a mood</a>'
-    ' · <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice</a>')
-# the run as it stood before the ko-fi link joined it (2026-12-03): swapped for FLINKS where it sits
-FLINKS_PREV = ('groovesMAXXING · <a href="/">home</a> · <a href="/artists">the roster</a> · <a href="/labels">the labels</a>'
+    ' · <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice</a>'
+    ' · <a href="/privacy">privacy</a> · <a href="/terms">terms</a> · <a href="mailto:groovesmaxxing@gmail.com">email us</a>')
+# the runs as they stood before, swapped for FLINKS where they sit. newest first: the older one is the start of the
+# newer one, so the first that matches has to win. before privacy, terms and email us (2026-12-28), before ko-fi (2026-12-03)
+FLINKS_NOKOFI = ('groovesMAXXING · <a href="/">home</a> · <a href="/artists">the roster</a> · <a href="/labels">the labels</a>'
     ' · <a href="/tracklists/">the tracklists</a> · <a href="/sets">the sets</a> · <a href="/events">the radar</a>'
     ' · <a href="/upcoming">dropping soon</a> · <a href="/friday">fresh grooves friday</a> · <a href="/newsletter">the newsletter</a>'
     ' · <a href="/calendar">the calendar</a> · <a href="/moods">pick a mood</a>')
+FLINKS_PREV = [FLINKS_NOKOFI + ' · <a href="https://ko-fi.com/groovesmaxxing" target="_blank" rel="noopener">buy us a juice</a>',
+    FLINKS_NOKOFI]
 FLINKS_OLD = ['<p class="fine">groovesMAXXING · <a href="/">home</a> · <a href="%s">the roster</a> · <a href="/events">the radar</a> · <a href="/sets">the sets</a></p>' % h
     for h in ('/artists', '/roster')]
 # the set pages close on a foot div that ends with the instagram link. the match may not cross a </div>, so
@@ -548,8 +552,9 @@ def footer_links():
     # a page that already carries the previous run gets the current one in its place, nothing else moves
     for pattern in ('artists/*.html', 'labels/*.html', 'tracklists/*.html', 'newsletter/*.html'):
         for f, s in pages(pattern):
-            if FLINKS_PREV in s and FLINKS not in s:
-                changed += write(f, s.replace(FLINKS_PREV, FLINKS))
+            if FLINKS in s: continue
+            prev = next((p for p in FLINKS_PREV if p in s), None)
+            if prev: changed += write(f, s.replace(prev, FLINKS))
     for f, s in list(pages('artists/*.html')) + list(pages('labels/*.html')):
         if new_p in s: continue
         hits = [o for o in FLINKS_OLD if s.count(o) == 1]
