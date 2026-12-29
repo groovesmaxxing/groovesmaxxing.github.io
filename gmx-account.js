@@ -752,18 +752,21 @@ function startDelete(btn){
     return r.json().then(function(j){
       note(msg,j.mail_sent?'sent. type the six digits from the mail here.':'the mail could not go out right now.',j.mail_sent);
       if(!j.mail_sent)return;
-      box.innerHTML='<form class="gmx-acct-form on" data-form="delcode" autocomplete="off"><label for="gmx-acct-del">the six digits from the mail</label><input id="gmx-acct-del" inputmode="numeric" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
+      box.innerHTML='<form class="gmx-acct-form on" data-form="delcode" autocomplete="off">'+
+        /* the code sits in the mail's subject, so the mail itself is often never opened: say it here too */
+        (j.team?'<p class="gmx-acct-p" data-team>the people you added to your team lose their access too.</p>':'')+'<label for="gmx-acct-del">the six digits from the mail</label><input id="gmx-acct-del" inputmode="numeric" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
         '<div class="gmx-acct-row"><button class="gmx-acct-btn red" type="submit">delete it all</button><button class="gmx-acct-btn ghost" type="button" data-delcancel>keep my account</button></div></form>';
       var di=box.querySelector('#gmx-acct-del');if(di)try{di.focus()}catch(e){}
       box.querySelector('[data-delcancel]').addEventListener('click',function(){box.innerHTML='';note(msg,'kept.',true)});
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
-        note(msg,'deleting');
+        var go=box.querySelector('[type=submit]');if(go.disabled)return;
+        go.disabled=true;note(msg,'deleting');
         api('/me/delete/confirm',{method:'POST',json:{code:code}}).then(function(r){
-          if(r.status===410){note(msg,'that code is wrong, used or too old. ask for a new mail.');return}
+          if(r.status===410){go.disabled=false;note(msg,'that code is wrong, used or too old. ask for a new mail.');return}
           if(!r.ok)throw new Error(r.status);
           return r.json().then(function(){setToken('');lss(CRATE_SIG,'');lss(OWNER,'');toast('your account is gone. the crate on this phone stays yours.')});
-        }).catch(function(){note(msg,'did not go through. try again in a minute.')});
+        }).catch(function(){go.disabled=false;note(msg,'did not go through. try again in a minute.')});
       });
     });
   }).catch(function(){note(msg,'the recognizer did not answer. try again in a minute.')}).then(function(){btn.disabled=false});
@@ -1143,7 +1146,7 @@ function wireDeleteLink(){
   q.delete('delete');var rest=q.toString();
   try{history.replaceState(null,'',location.pathname+(rest?'?'+rest:'')+location.hash)}catch(e){}
   var c=document.createElement('div');c.className='gmx-you gmx-delcard';c.setAttribute('role','region');c.setAttribute('aria-label','delete your account');
-  c.innerHTML='<p class="gmx-acct-p">delete your account for good? your crate, follows, scan history and sign-ins go.</p>'+
+  c.innerHTML='<p class="gmx-acct-p">delete your account for good? your crate, follows, scan history and sign-ins go.</p><p class="gmx-acct-p">if you added people to a team, they lose their access too.</p>'+
     '<div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-del="yes">delete it</button><button type="button" class="gmx-acct-btn ghost" data-del="no">keep it</button></div><p class="gmx-acct-msg" role="status"></p>';
   var at=document.querySelector('header.mast');
   if(at&&at.parentNode)at.parentNode.insertBefore(c,at.nextSibling);else (document.querySelector('.wrap')||document.body).insertBefore(c,(document.querySelector('.wrap')||document.body).firstChild);
