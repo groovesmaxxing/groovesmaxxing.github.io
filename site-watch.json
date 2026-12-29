@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-29T03:36:51Z",
+ "generated": "2026-12-29T11:39:09Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 1685,
+   "ms": 193,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 93,
+   "ms": 95,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 87,
+   "ms": 127,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 80,
+   "ms": 102,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 84,
+   "ms": 64,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 144,
+   "ms": 177,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 134,
+   "ms": 172,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 136,
+   "ms": 161,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 329,
+   "ms": 171,
    "state": "ok",
    "note": "generated 2026-12-29"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 379,
+   "ms": 113,
    "state": "ok",
    "note": "generated 2026-12-29"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 130,
+   "ms": 112,
    "state": "ok",
    "note": "generated 2026-12-28T20:09:07"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 230,
+   "ms": 127,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 75,
+   "ms": 121,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 813,
+  "ms": 930,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -106,8 +106,7 @@
  "workflows": {
   "state": "failed",
   "failed": [
-   "freshness",
-   "recognizer uptime"
+   "freshness"
   ],
   "runs": [
    {
@@ -156,39 +155,39 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-29T03:36:53Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442163980",
+    "at": "2026-12-29T04:44:10Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52450811262",
     "state": "ok"
    },
    {
     "name": "recognizer uptime",
     "status": "completed",
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-29T01:15:10Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52423520174",
-    "state": "failed"
+    "at": "2026-12-29T08:26:07Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52481426398",
+    "state": "ok"
    },
    {
     "name": "site check",
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-29T03:34:31Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442011590",
-    "state": "running"
+    "at": "2026-12-29T04:42:29Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52450370877",
+    "state": "ok"
    },
    {
     "name": "site data",
-    "status": "in_progress",
-    "conclusion": null,
+    "status": "completed",
+    "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-29T03:34:30Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52442011568",
-    "state": "running"
+    "at": "2026-12-29T04:45:01Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52450370976",
+    "state": "ok"
    }
   ]
  },
@@ -253,5 +252,5 @@
   ]
  },
  "state": "wrong",
- "summary": "recognizer up; failed workflows: freshness, recognizer uptime; freshness fail"
+ "summary": "recognizer up; failed workflows: freshness; freshness fail"
 }
