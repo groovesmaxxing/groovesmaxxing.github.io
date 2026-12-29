@@ -1,35 +1,8 @@
 {
-"generated": "2026-12-28T20:09:07+00:00",
+"generated": "2026-12-29T17:23:15+00:00",
 "artist_count": 705,
 "artists_with_events": 115,
 "events": [
-{
-"date": "2026-12-28",
-"event": "Rhythm and Vines 2026",
-"venue": "Waiohika Estate Vineyard",
-"city": "Gisborne",
-"region": "NZ",
-"url": "https://www.moshtix.co.nz/v2/event/rhythm-and-vines-2026/195868",
-"artist": "Jackie Hollander"
-},
-{
-"date": "2026-12-28",
-"event": "Rhythm and Vines 2026",
-"venue": "Waiohika Estate Vineyard",
-"city": "Gisborne",
-"region": "NZ",
-"url": "https://www.moshtix.co.nz/v2/event/rhythm-and-vines-2026/195868",
-"artist": "John Summit"
-},
-{
-"date": "2026-12-28",
-"event": "Rhythm and Vines 2026",
-"venue": "Waiohika Estate Vineyard",
-"city": "Gisborne",
-"region": "NZ",
-"url": "https://www.moshtix.co.nz/v2/event/rhythm-and-vines-2026/195868",
-"artist": "Layton Giordani"
-},
 {
 "date": "2026-12-29",
 "event": "Beltran - Ages 21+",
@@ -209,6 +182,15 @@
 "region": "DC",
 "url": "https://www.ticketmaster.com/cloonee-nye-washington-district-of-columbia-12-31-2026/event/150065514FA9457A",
 "artist": "GREG 99"
+},
+{
+"date": "2026-12-31",
+"event": "Gorgon City (21+ Event)",
+"venue": "The Concourse Project",
+"city": "Austin",
+"region": "TX",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkp8A",
+"artist": "Gorgon City"
 },
 {
 "date": "2026-12-31",
@@ -776,6 +758,15 @@
 "region": "TR",
 "url": "https://www.biletix.com/performance/55GB4/001/TURKIYE/tr",
 "artist": "BABA"
+},
+{
+"date": "2027-01-29",
+"event": "DJ Susan",
+"venue": "Club Vinyl",
+"city": "Denver",
+"region": "CO",
+"url": "https://www.ticketweb.com/event/dj-susan-club-vinyl-tickets/15140093",
+"artist": "DJ Susan"
 },
 {
 "date": "2027-01-29",
