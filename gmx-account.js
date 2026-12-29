@@ -46,6 +46,8 @@ var CSS='.wrap > .top,.gmx-top{display:flex;align-items:center;justify-content:s
  '.gmx-acct-line .lrow{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}'+
  '.gmx-acct-line .lb{border:2px solid #26262b;border-radius:999px;background:none;color:#F2F2EF;padding:10px 16px;min-height:44px;letter-spacing:.06em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+
  '.gmx-acct-line .lb.red{border-color:#FF1C02;background:#FF1C02;color:#0B0B0D}'+
+ '.gmx-acct-line p[tabindex]{flex-basis:100%;outline:none}.gmx-acct-line .who{flex:1 1 60%;font-size:.92em}'+
+ '#gmx-invites:empty{display:none}#gmx-invites{margin:18px 0 6px}#gmx-invites .inv{border:1px solid rgba(255,28,2,.55);border-radius:16px;padding:14px 16px;margin:0 0 10px;overflow-wrap:anywhere}#gmx-invites p{margin:0 0 12px}'+
  '.gmx-acct-line .ln:focus-visible,.gmx-acct-line .lx:focus-visible,.gmx-acct-line .lb:focus-visible{outline:3px solid #FF1C02;outline-offset:2px}'+
  '@media (min-width:720px){.gmx-acct-line{left:auto;right:24px;bottom:24px;width:400px}}'+
  '';
@@ -77,7 +79,7 @@ function deviceId(){
   lss(DEVICE,v);return v;
 }
 function token(){return ls(SESSION)}
-function setToken(t){lss(SESSION,t);me=null;meP=null;lss(ME,'');if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
+function setToken(t){lss(SESSION,t);me=null;meP=null;lss(ME,'');if(t)setTimeout(askInvites,0);if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
 function headers(extra){
   var h={'X-GMX-App-Key':cfg.app_key,'X-GMX-Device':deviceId()};
   var ss=token();if(ss)h['X-GMX-Session']=ss;
@@ -148,6 +150,7 @@ function close(){
   if(!sheet||sheet.hidden)return;
   sheet.hidden=true;document.documentElement.classList.remove('gmx-acct-open');
   if(opener&&opener.focus)try{opener.focus()}catch(e){}
+  if(askLater){askLater=false;askInvites()}
 }
 function note(el,t,ok){if(!el)return;el.textContent=t||'';el.className=(el.id==='youmsg'?'msg':'gmx-acct-msg')+(ok?' ok':'')}
 function msgEl(){return document.getElementById('gmx-you-msg')||document.getElementById('youmsg')}
@@ -702,10 +705,12 @@ function notifyChange(sw){
 function wireMoreShell(){
   if(!document.getElementById('acctrows'))return;
   function paintAll(){
-    var ids=['gmx-claims','gmx-team','gmx-tools','gmx-notify','gmx-delete'];
+    var ids=['gmx-invites','gmx-claims','gmx-team','gmx-tools','gmx-notify','gmx-delete'];
     if(!token()){ids.forEach(function(i){var x=document.getElementById(i);if(x)x.innerHTML=''});return}
-    whoami().then(function(m){if(!m)return;if(document.getElementById('gmx-notify'))paintNotify(m);paintClaims(m)});
+    whoami().then(function(m){if(!m)return;if(document.getElementById('gmx-notify'))paintNotify(m);paintInvites(m);paintClaims(m)});
   }
+  /* the page asks /me afresh on every visit, and an invite can be newer than the cached answer painted first */
+  subs.push(function(w){if(w==='me')paintInvites(snapshot())});
   document.addEventListener('change',function(e){var sw=e.target.closest('input[data-notify]');if(sw&&!sw.closest('#gmx-you'))notifyChange(sw)});
   document.addEventListener('click',function(e){
     var x=e.target.closest('[data-acct="export"]');if(x){exportData(x);return}
@@ -755,6 +760,59 @@ function startDelete(btn){
     });
   }).catch(function(){note(msg,'the recognizer did not answer. try again in a minute.')}).then(function(){btn.disabled=false});
 }
+/* ---- team invites (2026-12-29). signing in never puts anyone on a team: GET /me lists the invites waiting for this address and
+   only the yes here takes the seat. asked once after each sign-in, in the line at the bottom of the screen, and waiting on /more
+   under the profile card until it is answered. closing the line is not an answer. an older api sends no list, and then nothing shows. */
+var askLater=false,foreignTok='';
+function inviteText(v){
+  return '<b>'+esc(v.by)+'</b> <span>invited you to the team of</span> <b>'+esc(v.name)+'</b><span>. on the team you act for them here: name their tracks, say which are out, send files. you are not on it unless you say yes.</span>';
+}
+function askInvites(fresh){
+  var t=token();if(!t)return;
+  whoami(fresh===true).then(function(m){
+    var v=m&&m.invites&&m.invites[0];if(!v||token()!==t)return;
+    /* /more has a place for it under the profile card, so no line on top of that */
+    if(document.getElementById('acctrows')){paintInvites(m);return}
+    if(sheet&&!sheet.hidden){askLater=true;return}
+    /* signed in by a link nobody here asked for: the way out stays on screen beside the question */
+    var foreign=foreignTok===t&&m.email;
+    line((foreign?'<p class="who"><span>signed in as</span> <b>'+esc(m.email)+'</b> <span>· not you?</span> <button type="button" class="ln" data-line="out">sign out</button></p>':'')+
+      '<p tabindex="-1" data-hold>'+inviteText(v)+'</p><div class="lrow"><button type="button" class="lb red" data-line="yes">join the team</button><button type="button" class="lb" data-line="no">no thanks</button>'+
+      '<button type="button" class="lx" data-line="x" aria-label="close">×</button></div>',
+      function(k){if(k==='out')signout();else if(k==='yes'||k==='no')answerInvite(v,k==='yes')},0);
+  });
+}
+function answerInvite(v,yes){
+  return api('/team/invites/'+encodeURIComponent(v.role_id),{method:'POST',json:{accept:yes}}).then(function(r){
+    if(r.status===404||r.status===410)toast('that invite is not open any more.');
+    else if(r.status===401)toast('your sign-in ran out. sign in again to answer.');
+    else if(!r.ok)throw new Error(r.status);
+    else toast(yes?'you are on the team.':'invite turned down. nothing changed.');
+    return whoami(true).then(function(m){
+      if(!m)return;
+      paintInvites(m);if(yes)paintClaims(m);
+      /* more than one was waiting: the next question */
+      if(m.invites&&m.invites[0]&&!document.getElementById('gmx-invites'))askInvites();
+    });
+  }).catch(function(){toast('did not go through. the invite is still open, try again in a minute.')});
+}
+function paintInvites(m){
+  var box=document.getElementById('gmx-invites'),rows=(m&&m.invites)||[],host=document.getElementById('acctrows');
+  if(!box){
+    if(!rows.length||!host)return;
+    box=document.createElement('div');box.id='gmx-invites';host.insertBefore(box,host.firstChild);
+    box.addEventListener('click',function(e){
+      var b=e.target.closest('[data-inv]');if(!b)return;
+      var v={role_id:b.closest('.inv').dataset.role};
+      box.querySelectorAll('button').forEach(function(x){x.disabled=true});
+      answerInvite(v,b.dataset.inv==='yes').then(function(){box.querySelectorAll('button').forEach(function(x){x.disabled=false})});
+    });
+  }
+  box.innerHTML=rows.map(function(v){
+    return '<div class="inv" data-role="'+esc(v.role_id)+'"><p class="gmx-acct-p">'+inviteText(v)+'</p><div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-inv="yes">join the team</button>'+
+      '<button type="button" class="gmx-acct-btn ghost" data-inv="no">no thanks</button></div></div>';
+  }).join('');
+}
 function paintClaims(m){
   var cl=document.getElementById('gmx-claims');if(!cl)return;
   api('/verify/mine').then(function(r){return r.ok?r.json():[]}).then(function(rows){
@@ -785,7 +843,7 @@ function paintTeam(owned){
     api('/team/invite',{method:'POST',json:{email:em,slug:box.dataset.slug}}).then(function(r){
       if(r.status===422||r.status===429||r.status===403)return r.json().then(function(j){note(m,j.detail||'that did not work.')});
       if(!r.ok)throw new Error(r.status);
-      return r.json().then(function(j){note(m,j.mail_sent?'invited. they sign in with that address and they are in.':'noted, but the mail could not go out right now.',j.mail_sent);f.querySelector('input').value='';loadSeats(box)});
+      return r.json().then(function(j){note(m,j.mail_sent?'invited. they are on the team once they say yes.':'noted, but the mail could not go out right now.',j.mail_sent);f.querySelector('input').value='';loadSeats(box)});
     }).catch(function(){note(m,'did not send. try again in a minute.')});
   });
   t.addEventListener('click',function(ev){
@@ -799,7 +857,7 @@ function loadSeats(box){
   api('/team?slug='+encodeURIComponent(box.dataset.slug)).then(function(r){return r.ok?r.json():[]}).then(function(rows){
     rows=rows.filter(function(s){return s.state!=='revoked'});
     ul.innerHTML=rows.length?rows.map(function(s){
-      return '<li><span><b>'+esc(s.email||s.invited_email||'')+'</b> <small>'+(s.state==='verified'?'on the team':'invited, not signed in yet')+'</small></span><button type="button" class="gmx-acct-link" data-remove="'+esc(s.role_id)+'">remove</button></li>';
+      return '<li><span><b>'+esc(s.email||s.invited_email||'')+'</b> <small>'+(s.state==='verified'?'on the team':s.expires_at&&Date.parse(s.expires_at)<Date.now()?'the invite ran out':'invited, no answer yet')+'</small></span><button type="button" class="gmx-acct-link" data-remove="'+esc(s.role_id)+'">remove</button></li>';
     }).join(''):'<li><small>nobody yet.</small></li>';
   }).catch(function(){});
 }
@@ -941,7 +999,7 @@ function openLink(tok,done){
   var json={token:tok};if(live)json.pending=p.t;
   return api('/auth/finish',{method:'POST',json:json}).then(function(r){
     /* the mail's link tapped again later, just to get back to the site: nothing to ask for, this browser is signed in */
-    if(r.status===410&&token()){line('<p><span>that link is used up or too old. you are still signed in here.</span></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',null,8000);done('kept');return}
+    if(r.status===410&&token()){line('<p><span>that link is used up or too old. you are still signed in here.</span></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',null,8000);done('kept');askInvites(true);return}
     if(r.status===410){say('that link is used up or too old. ask for a new one.');done('gone');return}
     /* 409 (2026-12-29): a live link, but this browser did not ask for it. nobody is signed in by that tap, the link stays
        good for the browser that asked, and the six digits from the same mail work there */
@@ -963,7 +1021,7 @@ function openLink(tok,done){
       if(j.matched===true||(live&&j.matched!==false)){signedIn(j.session,em);done('in',em);return}
       adoptForeign(j.session,em);done('foreign',em);
       function decide(curEm){
-        if(em&&curEm&&em.toLowerCase()===curEm.toLowerCase()){endSession(j.session);done('same',em);return}
+        if(em&&curEm&&em.toLowerCase()===curEm.toLowerCase()){endSession(j.session);done('same',em);askInvites(true);return}
         askSwitch(j.session,em,curEm,done);
       }
     });
@@ -977,7 +1035,7 @@ function elsewhere(){
 }
 function endSession(t){if(t)api('/auth/signout',{method:'POST',headers:{'X-GMX-Session':t}}).catch(function(){})}
 function adoptForeign(t,em){
-  stopWait();setToken(t);signedEmail=em||'';signedTok=t;
+  stopWait();foreignTok=t;setToken(t);signedEmail=em||'';signedTok=t;
   ownCrate(em,false);
   if(em)line('<p><span>signed in as</span> <b>'+esc(em)+'</b> <span>· not you?</span> <button type="button" class="ln" data-line="out">sign out</button></p><button type="button" class="lx" data-line="x" aria-label="close">×</button>',
     function(k){if(k==='out')signout()},20000);
@@ -997,7 +1055,8 @@ function line(html,cb,ms){
   document.body.appendChild(c);
   var t=ms?setTimeout(function(){c.remove()},ms):0;
   c.addEventListener('click',function(e){var b=e.target.closest('[data-line]');if(!b)return;clearTimeout(t);c.remove();cb&&cb(b.getAttribute('data-line'))});
-  if(!ms){var f=c.querySelector('[data-line="keep"]')||c.querySelector('button');if(f)setTimeout(function(){try{f.focus({preventScroll:true})}catch(x){}},30)}
+  /* the first button gets the focus, unless the text asks for it (data-hold): then enter answers nothing by accident */
+  if(!ms){var f=c.querySelector('[data-line="keep"]')||c.querySelector('[data-hold]')||c.querySelector('button');if(f)setTimeout(function(){try{f.focus({preventScroll:true})}catch(x){}},30)}
   return c;
 }
 /* ---- the delete-my-account mail link lands on /more?delete=<token> (2026-11-09). it never fires on load (mail scanners and
