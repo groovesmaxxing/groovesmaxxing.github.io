@@ -24,7 +24,7 @@ if(window.gmxAccount)return;
 var POST_MS=25000, GET_MS=8000, SESSION='gmx_session', DEVICE='gmx_device', CFGK='gmx_cfg', PENDING='gmx_pending';
 var CRATE='gmx_crate', CRATE_RM='gmx_crate_rm', CRATE_SIG='gmx_crate_sig', ME='gmx_me', NUDGE='gmx_nudge_until', NL='gmx_nl_wanted', WANT_FOLLOW='gmx_follow_wanted';
 /* whose crate is on this phone, and a signed-out crate set aside while a link from elsewhere is signed in (2026-11-09) */
-var OWNER='gmx_crate_owner', AWAY='gmx_crate_away', CRATE_HAS='gmx_crate_has';
+var OWNER='gmx_crate_owner', AWAY='gmx_crate_away', CRATE_HAS='gmx_crate_has', LEAVING='gmx_crate_leaving', LEAVE_MS=25*60000;
 var ME_TTL=10*60000, SYNC_TTL=30*60000, NUDGE_DAYS=30;
 var cfg=null, cfgP=null, me=null, meP=null, pollTimer=null, waitGen=0, waitOn=false, syncT=null, syncing=false, syncAgain=false, sheetDone=null, sheetWired=false, signedEmail='', signedTok='';
 var BADGE={verified_artist:'verified artist',verified_label:'verified label',verified_venue:'verified venue',team:'team'};
@@ -81,7 +81,7 @@ function deviceId(){
   lss(DEVICE,v);return v;
 }
 function token(){return ls(SESSION)}
-function setToken(t){dropAsk();lss(SESSION,t);me=null;meP=null;lss(ME,'');if(t)setTimeout(askInvites,0);if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
+function setToken(t){dropAsk();lss(SESSION,t);lss(LEAVING,'');me=null;meP=null;lss(ME,'');if(t)setTimeout(askInvites,0);if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
 function headers(extra){
   var h={'X-GMX-App-Key':cfg.app_key,'X-GMX-Device':deviceId()};
   var ss=token();if(ss)h['X-GMX-Session']=ss;
@@ -109,7 +109,7 @@ function whoami(force){
   /* an answer belongs to the session that asked: one that lands after a switch or a sign-out is dropped (2026-12-29) */
   var t=token();
   meP=api('/me').then(function(r){if(token()!==t)return null;if(r.status===401){ended();return null}if(!r.ok)throw new Error(r.status);return r.json()})
-    .then(function(j){if(token()!==t)return null;remember(j);return j}).catch(function(){return token()!==t?null:me||((c&&c.me)||null)});
+    .then(function(j){if(token()!==t)return null;if(ls(LEAVING)&&Date.now()-ls(LEAVING)>LEAVE_MS)lss(LEAVING,'');remember(j);return j}).catch(function(){return token()!==t?null:me||((c&&c.me)||null)});
   return meP;
 }
 function remember(m){
@@ -742,57 +742,68 @@ function exportData(btn){
     setTimeout(function(){URL.revokeObjectURL(u)},4000);note(msg,'downloaded.',true);
   }).catch(function(){note(msg,'could not fetch it. try again in a minute.')}).then(function(){btn.disabled=false});
 }
-/* a delete is on its way (2026-12-29). its answer can get lost after the account is already gone, and then the next 401 signs
-   this phone out. the owner mark comes off first, so that sign out leaves the crate here. back: nothing was deleted. lost: no
-   answer, the mark stays off, and the next sync of an account that is still there writes it again */
-function liftOwner(){
-  var was=ls(OWNER),t=token();lss(OWNER,'');
-  return {back:function(){if(was&&t&&token()===t&&!ls(OWNER))lss(OWNER,was)},lost:function(){lss(CRATE_SIG,'')}};
+/* a delete was asked for on this phone (2026-12-29). it can go through somewhere else (the link in the mail) or with its answer
+   lost, and all this phone sees then is a 401. LEAVING says that such a 401 most likely means the account is gone, so ended()
+   leaves the crate here: it is the last copy. it goes with the session, and once /me still answers after the mail ran out */
+function leaving(){lss(LEAVING,String(Date.now()))}
+var GONE='your account is gone. the crate on this phone stays yours.', GONE_HERE='your account is gone.',
+  NO_ANSWER='no answer came back, so it may have gone through. try again in a minute.', MAYBE='closed. the last try may still have gone through.',
+  OVER='this sign-in is over. if your delete went through before, the account is gone, and signing in with that email starts a new one.';
+/* what a confirm that was neither a yes nor a 410 or 401 says. a 4xx is a clear no, anything else leaves it open */
+function delNo(r){if(r.status===429)return 'too many tries this hour. try again later.';if(r.status>=400&&r.status<500)return 'did not go through. try again in a minute.';throw new Error(r.status)}
+/* asks the api itself, never the stored profile: is the session this page sent still there. true, false, or null for no answer */
+function stillIn(sent){
+  if(!sent||token()!==sent)return Promise.resolve(null);
+  return api('/me').then(function(r){if(token()!==sent)return null;if(r.status===401){ended();return false}return r.ok?true:null}).catch(function(){return null});
 }
-var MAYBE='closed. the last try may still have gone through. reload this page to see.';
-/* 401: the session this page sent is over. ended elsewhere, or gone with the account. the crate on this phone stays */
-function overHere(sent,box,msg){
-  if(token()===sent){lss(OWNER,'');ended()}
-  box.innerHTML='';note(msg,'this sign-in is over. if your delete went through before, the account is gone, and signing in with that email starts a new one.');
-}
+/* 401: the session this page sent is over. ended elsewhere, or gone with the account */
+function overHere(sent,box,msg){if(token()===sent)ended();box.innerHTML='';note(msg,OVER)}
 function startDelete(btn){
   var box=document.getElementById('gmx-delete'),msg=dataMsg(),lost=false,asked=token();
   var sure='delete your groovesmaxxing account? we mail you a code first. nothing is deleted until you type it.';
   if(!confirm(window.gmxLang&&gmxLang.tr&&gmxLang.tr(sure)||sure))return;
+  /* before the call: its answer can get lost too, and the mail still arrives. taken back when no mail went out */
+  var before=ls(LEAVING);if(asked)leaving();
+  function noMail(){if(asked&&token()===asked)lss(LEAVING,before)}
   btn.disabled=true;note(msg,'sending the mail');
   api('/me/delete',{method:'POST'}).then(function(r){
-    if(r.status===429){note(msg,'too many delete mails this hour.');return}
-    if(r.status===401){overHere(asked,box,msg);return}
+    if(r.status===429){noMail();note(msg,'too many delete mails this hour.');return}
+    if(r.status===401){noMail();overHere(asked,box,msg);return}
     if(!r.ok)throw new Error(r.status);
     return r.json().then(function(j){
       note(msg,j.mail_sent?'sent. type the six digits from the mail here.':'the mail could not go out right now.',j.mail_sent);
-      if(!j.mail_sent)return;
+      if(!j.mail_sent){noMail();return}
       box.innerHTML='<form class="gmx-acct-form on" data-form="delcode" autocomplete="off">'+
         /* the code sits in the mail's subject, so the mail itself is often never opened: say it here too */
         (j.team?'<p class="gmx-acct-p" id="gmx-acct-delteam" data-team>the people you added to your team lose their access too.</p>':'')+'<label for="gmx-acct-del">the six digits from the mail</label><input id="gmx-acct-del"'+(j.team?' aria-describedby="gmx-acct-delteam"':'')+' inputmode="numeric" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
         '<div class="gmx-acct-row"><button class="gmx-acct-btn red" type="submit">delete it all</button><button class="gmx-acct-btn ghost" type="button" data-delcancel>keep my account</button></div></form>';
       var di=box.querySelector('#gmx-acct-del');if(di)try{di.focus()}catch(e){}
-      box.querySelector('[data-delcancel]').addEventListener('click',function(){box.innerHTML='';note(msg,lost?MAYBE:'kept. nothing was deleted.',!lost)});
+      box.querySelector('[data-delcancel]').addEventListener('click',function(){
+        var kept='kept. nothing was deleted.';box.innerHTML='';
+        if(!lost){note(msg,kept,true);return}
+        note(msg,MAYBE);stillIn(asked).then(function(y){if(y)note(msg,kept,true);else if(y===false)note(msg,OVER)});
+      });
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
         var go=box.querySelector('[type=submit]');if(go.disabled)return;
         /* both buttons rest while it runs: "keep my account" cannot call back a delete that is on its way */
         function busy(on){box.querySelectorAll('button').forEach(function(x){x.disabled=on})}
         function again(t){busy(false);note(msg,t);var f=box.querySelector('#gmx-acct-del');if(f)try{f.focus();f.select()}catch(e){}}
-        var sent=token(),mark=liftOwner();
+        var sent=token();
         busy(true);note(msg,'deleting');
         api('/me/delete/confirm',{method:'POST',json:{code:code}}).then(function(r){
-          if(r.status===410){mark.back();again('that code is wrong, used or too old. ask for a new mail.');return}
+          /* a typed code gets a 410 only while the account is there, so a try before this one did not go through either */
+          if(r.status===410){lost=false;again('that code is wrong, used or too old. ask for a new mail.');return}
           if(r.status===401){overHere(sent,box,msg);return}
-          if(!r.ok)throw new Error(r.status);
+          if(!r.ok){again(delNo(r));return}
           return r.json().catch(function(){return null}).then(function(){
-            var t='your account is gone. the crate on this phone stays yours.';
+            /* signed out, or somebody else signed in on this phone while it ran: their session and crate are not touched */
+            var here=token()===sent,t=here?GONE:GONE_HERE;
             note(msg,t,true);box.innerHTML='';
-            /* somebody else signed in on this phone while it ran: their session and their crate are not touched */
-            if(token()===sent){lss(OWNER,'');setToken('');lss(CRATE_SIG,'')}
+            if(here){lss(OWNER,'');setToken('');lss(CRATE_SIG,'')}
             toast(t);
           });
-        }).catch(function(){lost=true;mark.lost();again('did not go through. try again in a minute.')});
+        }).catch(function(){lost=true;again(NO_ANSWER)});
       });
     });
   }).catch(function(){note(msg,'the recognizer did not answer. try again in a minute.')}).then(function(){btn.disabled=false});
@@ -1066,7 +1077,7 @@ function signout(){
 /* the session ended somewhere else (2026-11-09): sign out from your other phones, an expiry, a deleted account. the server
    already answers 401, so nothing is sent; the phone forgets what signout() forgets, so the next person on a shared phone
    never reads the old account's crate or hearts into it */
-function ended(){forgetPhone();setToken('');signedEmail='';signedTok='';synced('signout',{})}
+function ended(){if(ls(LEAVING))lss(OWNER,'');forgetPhone();setToken('');signedEmail='';signedTok='';synced('signout',{})}
 /* a crate that never synced with an account (no owner) is the only copy of those hearts, so it stays on the phone.
    an owned crate goes, except the hearts the account never confirmed (made with no signal, a 5xx or a 429 since the last
    good sync): they stay as an ownerless crate, so the next sign-in can still take them up */
@@ -1176,24 +1187,31 @@ function wireDeleteLink(){
     '<div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-del="yes" aria-describedby="gmx-acct-delwhat">delete it</button><button type="button" class="gmx-acct-btn ghost" data-del="no" aria-describedby="gmx-acct-delwhat">keep it</button></div><p class="gmx-acct-msg" role="status"></p>';
   var at=document.querySelector('header.mast');
   if(at&&at.parentNode)at.parentNode.insertBefore(c,at.nextSibling);else (document.querySelector('.wrap')||document.body).insertBefore(c,(document.querySelector('.wrap')||document.body).firstChild);
-  var msg=c.querySelector('.gmx-acct-msg'),lost=false;
+  var msg=c.querySelector('.gmx-acct-msg'),lost=false,wrote=false;
   try{c.scrollIntoView({block:'center'})}catch(e){}
   setTimeout(function(){try{c.querySelector('[data-del="no"]').focus({preventScroll:true})}catch(e){}},50);
   c.addEventListener('click',function(e){
     var b=e.target.closest('[data-del]');if(!b)return;
     if(b.dataset.del==='no'){c.innerHTML='<p class="gmx-acct-p">'+(lost?MAYBE:'kept. nothing was deleted.')+'</p>';return}
-    var mark=liftOwner();
+    /* this browser may hold the account's own session, another account's, or none. the mark is only kept for its own */
+    var sent=token();
+    if(sent&&!ls(LEAVING)){leaving();wrote=true}
+    function unwrite(){if(wrote&&token()===sent)lss(LEAVING,'');wrote=false}
+    function check(){return stillIn(sent).then(function(y){if(y)unwrite();return y})}
     c.querySelectorAll('button').forEach(function(x){x.disabled=true});note(msg,'deleting');
+    function again(t){c.querySelectorAll('button').forEach(function(x){x.disabled=false});note(msg,t)}
     api('/me/delete/confirm',{method:'POST',json:{token:del}}).then(function(r){
-      if(r.status===410){if(!lost)mark.back();note(msg,lost?'this link is used up now, so the last try most likely went through.':'that confirmation is used, expired or unknown. ask for a new one.');if(lost&&token())whoami(true);return}
-      if(!r.ok)throw new Error(r.status);
+      if(r.status===410){
+        note(msg,lost?'this link does not work any more. either the last try went through, or it ran out first.':'that confirmation is used, expired or unknown. ask for a new one.');
+        check().then(function(y){if(y===false)note(msg,OVER)});return;
+      }
+      if(!r.ok){var no=delNo(r);if(!lost)unwrite();again(no);return}
       return r.json().catch(function(){return null}).then(function(){
-        c.innerHTML='<p class="gmx-acct-p">your account is gone. the crate on this phone stays yours.</p>';
-        /* signed in here: if it was this account, its session now answers 401 and whoami() signs the phone out. the owner
-           is cleared first, so that sign out keeps the crate on this phone (it is yours); a live other account gets it back */
-        if(token())whoami(true).then(function(m){if(m)mark.back()});
+        c.innerHTML='<p class="gmx-acct-p">'+GONE_HERE+'</p>';
+        /* it was this browser's own account when its session is over now: signed out, and the crate stays */
+        check().then(function(y){if(y===false)c.innerHTML='<p class="gmx-acct-p">'+GONE+'</p>'});
       });
-    }).catch(function(){lost=true;mark.lost();c.querySelectorAll('button').forEach(function(x){x.disabled=false});note(msg,'did not go through. try again in a minute.')});
+    }).catch(function(){lost=true;again(NO_ANSWER)});
   });
 }
 function setHandle(h){return api('/me',{method:'POST',json:{handle:h||null}}).then(function(r){if(r.ok)r.clone().json().then(remember).catch(function(){});return r})}
