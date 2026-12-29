@@ -38,7 +38,7 @@ var CSS='.wrap > .top,.gmx-top{display:flex;align-items:center;justify-content:s
  '.gmx-chip{flex:none;position:relative;z-index:3;background:#0B0B0D;font-family:"Space Mono",monospace;font-size:.7rem;letter-spacing:.08em;color:#8A8A93;text-decoration:none;border:1px solid rgba(242,242,239,.18);border-radius:999px;padding:0 12px;min-height:34px;line-height:32px;max-width:46vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;-webkit-tap-highlight-color:transparent}'+
  '.gmx-chip.in{color:#F2F2EF;border-color:rgba(255,28,2,.5)}'+
  '.gmx-chip:hover,.gmx-chip:focus-visible{color:#FF1C02;border-color:#FF1C02;outline:none}'+
- '.gmx-acct-line{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:88;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;background:#141417;color:#c9c9c4;border:1px solid #26262b;border-radius:16px;padding:10px 8px 10px 14px;box-shadow:0 14px 40px rgba(0,0,0,.45);font-family:"Space Mono",monospace;font-size:.75rem;letter-spacing:.03em;line-height:1.6}'+
+ '.gmx-acct-line{position:fixed;left:12px;right:12px;bottom:calc(78px + env(safe-area-inset-bottom));z-index:84;display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;background:#141417;color:#c9c9c4;border:1px solid #26262b;border-radius:16px;padding:10px 8px 10px 14px;box-shadow:0 14px 40px rgba(0,0,0,.45);font-family:"Space Mono",monospace;font-size:.75rem;letter-spacing:.03em;line-height:1.6}'+
  '.gmx-acct-line p{margin:0;flex:1;min-width:0;overflow-wrap:anywhere}.gmx-acct-line b{font-weight:700;color:#F2F2EF}'+
  '.gmx-acct-line button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}'+
  '.gmx-acct-line .ln{background:none;border:0;color:#F2F2EF;text-decoration:underline;text-underline-offset:3px;padding:10px 4px;margin:-10px 0}'+
@@ -46,7 +46,7 @@ var CSS='.wrap > .top,.gmx-top{display:flex;align-items:center;justify-content:s
  '.gmx-acct-line .lrow{display:flex;flex-wrap:wrap;gap:8px;flex-basis:100%}'+
  '.gmx-acct-line .lb{border:2px solid #26262b;border-radius:999px;background:none;color:#F2F2EF;padding:10px 16px;min-height:44px;letter-spacing:.06em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+
  '.gmx-acct-line .lb.red{border-color:#FF1C02;background:#FF1C02;color:#0B0B0D}'+
- '.gmx-acct-line p[tabindex]{flex-basis:100%;outline:none}.gmx-acct-line .who{flex:1 1 60%;font-size:.92em}'+
+ '.gmx-acct-line p[tabindex]{flex-basis:100%;outline:none}.gmx-acct-line .who{flex:1 1 60%;font-size:.92em}.gmx-acct-line .lrow .lx{margin-left:auto;align-self:center}'+
  '#gmx-invites:empty{display:none}#gmx-invites{margin:18px 0 6px}#gmx-invites .inv{border:1px solid rgba(255,28,2,.55);border-radius:16px;padding:14px 16px;margin:0 0 10px;overflow-wrap:anywhere}#gmx-invites p{margin:0 0 12px}'+
  '.gmx-acct-line .ln:focus-visible,.gmx-acct-line .lx:focus-visible,.gmx-acct-line .lb:focus-visible{outline:3px solid #FF1C02;outline-offset:2px}'+
  '@media (min-width:720px){.gmx-acct-line{left:auto;right:24px;bottom:24px;width:400px}}'+
@@ -79,7 +79,7 @@ function deviceId(){
   lss(DEVICE,v);return v;
 }
 function token(){return ls(SESSION)}
-function setToken(t){lss(SESSION,t);me=null;meP=null;lss(ME,'');if(t)setTimeout(askInvites,0);if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
+function setToken(t){dropAsk();lss(SESSION,t);me=null;meP=null;lss(ME,'');if(t)setTimeout(askInvites,0);if(!t){lss(CRATE_SIG,'');lss(CRATE_HAS,'')}paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!t}}))}catch(e){}}
 function headers(extra){
   var h={'X-GMX-App-Key':cfg.app_key,'X-GMX-Device':deviceId()};
   var ss=token();if(ss)h['X-GMX-Session']=ss;
@@ -108,7 +108,11 @@ function whoami(force){
     .then(function(j){remember(j);return j}).catch(function(){return me||((c&&c.me)||null)});
   return meP;
 }
-function remember(m){me=m;lss(ME,JSON.stringify({me:m,at:Date.now()}));paint();fire('me')}
+function remember(m){
+  /* a late or a stored answer never brings back an invite this page already answered (2026-12-29) */
+  if(m&&m.invites)m.invites=m.invites.filter(function(v){return !answered[v.role_id]});
+  if(askDue){askDue=false;setTimeout(askInvites,0)}
+  me=m;lss(ME,JSON.stringify({me:m,at:Date.now()}));paint();fire('me')}
 function snapshot(){if(me)return me;var c=lsj(ME);return c&&c.me?c.me:null}
 function badge(role){return BADGE[role]||''}
 function handleOf(url){var m=/(?:instagram\.com|soundcloud\.com)\/([^\/?#]+)/.exec(url||'');return m?'@'+m[1]:(url||'').replace(/^https?:\/\//,'').replace(/\/$/,'')}
@@ -763,14 +767,19 @@ function startDelete(btn){
 /* ---- team invites (2026-12-29). signing in never puts anyone on a team: GET /me lists the invites waiting for this address and
    only the yes here takes the seat. asked once after each sign-in, in the line at the bottom of the screen, and waiting on /more
    under the profile card until it is answered. closing the line is not an answer. an older api sends no list, and then nothing shows. */
-var askLater=false,foreignTok='';
+/* askLater: a sheet is in front, ask when it closes. askDue: /me did not answer yet, ask when it does. answered: by role id */
+var askLater=false,askDue=false,foreignTok='',answered={};
+/* the question belongs to one account: it goes when the session goes or changes. the other lines stay */
+function dropAsk(){askLater=askDue=false;var q=document.querySelector('.gmx-acct-line [data-hold]');if(q)q.closest('.gmx-acct-line').remove()}
 function inviteText(v){
   return '<b>'+esc(v.by)+'</b> <span>invited you to the team of</span> <b>'+esc(v.name)+'</b><span>. on the team you act for them here: name their tracks, say which are out, send files. you are not on it unless you say yes.</span>';
 }
 function askInvites(fresh){
   var t=token();if(!t)return;
   whoami(fresh===true).then(function(m){
-    var v=m&&m.invites&&m.invites[0];if(!v||token()!==t)return;
+    if(token()!==t)return;
+    if(!m){askDue=true;return}
+    var v=m.invites&&m.invites[0];if(!v)return;
     /* /more has a place for it under the profile card, so no line on top of that */
     if(document.getElementById('acctrows')){paintInvites(m);return}
     if(sheet&&!sheet.hidden){askLater=true;return}
@@ -784,6 +793,9 @@ function askInvites(fresh){
 }
 function answerInvite(v,yes){
   return api('/team/invites/'+encodeURIComponent(v.role_id),{method:'POST',json:{accept:yes}}).then(function(r){
+    /* the hourly budget is shared with scans: asking again right away would only be refused again */
+    if(r.status===429){toast('too many tries this hour. it waits for you on the more page.');return}
+    if(r.ok||r.status===410){answered[v.role_id]=1;if(me)remember(me)}
     if(r.status===404||r.status===410)toast('that invite is not open any more.');
     else if(r.status===401)toast('your sign-in ran out. sign in again to answer.');
     else if(!r.ok)throw new Error(r.status);
@@ -794,7 +806,11 @@ function answerInvite(v,yes){
       /* more than one was waiting: the next question */
       if(m.invites&&m.invites[0]&&!document.getElementById('gmx-invites'))askInvites();
     });
-  }).catch(function(){toast('did not go through. the invite is still open, try again in a minute.')});
+  }).catch(function(){
+    /* no answer, or a server that is too busy: the yes may or may not have landed. a fresh /me knows, and an invite that is
+       still open is asked about again */
+    toast('could not confirm that. if the question comes back, answer it again.');askInvites(true);
+  });
 }
 function paintInvites(m){
   var box=document.getElementById('gmx-invites'),rows=(m&&m.invites)||[],host=document.getElementById('acctrows');
@@ -808,6 +824,8 @@ function paintInvites(m){
       answerInvite(v,b.dataset.inv==='yes').then(function(){box.querySelectorAll('button').forEach(function(x){x.disabled=false})});
     });
   }
+  /* the same cards are there already: left alone, so a tap or a focus on them is never lost to a repaint */
+  if(rows.length&&[].map.call(box.querySelectorAll('.inv'),function(x){return x.dataset.role}).join()===rows.map(function(v){return v.role_id}).join())return;
   box.innerHTML=rows.map(function(v){
     return '<div class="inv" data-role="'+esc(v.role_id)+'"><p class="gmx-acct-p">'+inviteText(v)+'</p><div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-inv="yes">join the team</button>'+
       '<button type="button" class="gmx-acct-btn ghost" data-inv="no">no thanks</button></div></div>';
@@ -1173,7 +1191,7 @@ function boot(){
 /* another tab or the installed app signed in or out: drop what this page cached about the old session and repaint */
 window.addEventListener('storage',function(e){
   if(e.key!==SESSION&&e.key!==null)return;
-  me=null;meP=null;if(token())stopTimer();
+  me=null;meP=null;dropAsk();if(token())stopTimer();
   /* the link opened in another tab and signed this browser in: a sheet still asking for the digits is done */
   if(token()&&sheet&&!sheet.hidden&&body.querySelector('form[data-form=code]'))close();
   paint();fire('session');try{document.dispatchEvent(new CustomEvent('gmx-account',{detail:{signedIn:!!token()}}))}catch(x){}
