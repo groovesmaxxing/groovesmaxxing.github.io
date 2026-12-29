@@ -874,25 +874,33 @@ function wireLeave(cl){
     }
     if(li.classList.contains('hold'))return;
     if(b.hasAttribute('data-stay')){say('');li.classList.remove('asks');w.innerHTML=leaveBtn(id);w.querySelector('button').focus();return}
+    /* an answer belongs to the account that asked, and the focus moves only if it is still in this row */
+    var t=token(),other=function(){return token()!==t},here=function(){var a=document.activeElement;return !a||a===document.body||li.contains(a)};
     var bs=w.querySelectorAll('button');bs.forEach(function(x){x.disabled=true});say('');
     var gone=function(){
+      toast('you left the team.');
+      if(!cl.contains(li)){whoami(true);paintClaims();return}
       li.classList.remove('asks');w.remove();li.querySelector('small').textContent='team seat · closed';
       var box=document.getElementById('gmx-tools'),sets=box?[].filter.call(box.querySelectorAll('.gmx-toolset'),function(x){return x.dataset.slug===li.dataset.slug}):[];
       if(sets.length)sets[sets.length-1].remove();
       if(box&&!box.querySelector('.gmx-toolset'))box.innerHTML='';
-      toast('you left the team.');li.querySelector('a').focus();whoami(true);
-    },back=function(x){bs.forEach(function(y){y.disabled=false});say(x);if(w.contains(b))b.focus()};
+      if(here())li.querySelector('a').focus();
+      whoami(true);
+    },back=function(x){bs.forEach(function(y){y.disabled=false});say(x);if(w.contains(b)&&here())b.focus()};
     api('/team/'+encodeURIComponent(id),{method:'DELETE'}).then(function(r){
+      if(other())return;
       if(r.ok){gone();return}
       if(r.status===429){back('too many tries this hour. you are still on the team.');return}
-      if(r.status===401){toast('your sign-in ran out. sign in again to leave.');whoami(true);return}
+      if(r.status===401){toast('your sign-in ran out. sign in again to leave.');back('');whoami(true);return}
       if(r.status===403||r.status===404){back('that did not go through. you are still on the team.');return}
       throw new Error(r.status);
     }).catch(function(){
+      if(other())return;
       /* the reply got lost, so it may have landed: the server knows */
       return api('/verify/mine').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(rows){
+        if(other())return;
         if(rows.some(function(r){return r.role_id===id&&r.state==='verified'}))back('that did not go through. you are still on the team.');else gone();
-      }).catch(function(){back('could not confirm that. try again in a minute.')});
+      }).catch(function(){if(!other())back('could not confirm that. try again in a minute.')});
     });
   });
 }

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-bzABeJPn9dWfufW7JSTwToFO3XPTEQJYq/9I/REihPk=' 'sha256-ye+765wPiVDd0wC9ic88vjOsGiiFtGytJMfxRegA51k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-LvH+3ByfzjhzPvK1v9bvypv+xul/xXTz7oPWZ6611bs=' 'sha256-VwXNsnBKPr/+EMv8Z6E7miSXNtL3ZmyFBbVq8EbS5QI=' 'sha256-Yzz0W75C/p37Mm2Y7XXlhzFXd7rSoenh66wLjKEiCa8=' 'sha256-ye+765wPiVDd0wC9ic88vjOsGiiFtGytJMfxRegA51k='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>more · groovesMAXXING</title>
@@ -426,7 +426,9 @@ A.resumeWait(signedIn);
 /* any session that appears or goes (the link poll, another tab's sign out) repaints the card */
 A.on(function(w){
   /* joined or left a team while the page is open: only the badge changes, an open handle form stays */
-  if(w==='me'&&meNow){var s=A.snapshot(),at=body.querySelector('.prof .at');if(!s||!at||s.role===meNow.role)return;
+  if(w==='me'&&meNow){var s=A.snapshot(),at=body.querySelector('.prof .at');if(!s||!at)return;
+    if(s.email!==meNow.email){paintIn(s);return}
+    if(s.role===meNow.role)return;
     var o=at.querySelector('.badge'),bt=A.badge(s.role);if(o)o.remove();if(bt)at.insertAdjacentHTML('beforeend','<span class="badge">'+esc(bt)+'</span>');meNow=s;return}
   if(w!=='session')return;var inNow=document.body.classList.contains('signed-in');if(!A.token()&&inNow)paintOut();else if(A.token()&&!inNow)render()});
 })();
