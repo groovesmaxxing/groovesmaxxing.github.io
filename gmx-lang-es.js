@@ -274,6 +274,7 @@ words:{
 'the recognizer did not answer. try again in a minute.':'el recognizer no respondió. inténtalo de nuevo en un minuto.',
 'this sign-in is over. if your delete went through before, the account is gone, and signing in with that email starts a new one.':'esta sesión terminó. si tu borrado ya se había completado, la cuenta ya no existe, y entrar con ese correo crea una nueva.',
 'your account is gone.':'tu cuenta ya no existe.',
+'closed. nothing was deleted from this page.':'cerrado. desde esta página no se borró nada.',
 'closed. the last try may still have gone through.':'cerrado. puede que el último intento sí se haya completado.',
 'no answer came back, so it may have gone through. try again in a minute.':'no llegó respuesta, así que puede que sí se haya completado. inténtalo otra vez en un minuto.',
 'too many tries this hour. try again later.':'demasiados intentos en esta hora. inténtalo más tarde.',

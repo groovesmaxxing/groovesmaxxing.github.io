@@ -748,6 +748,7 @@ function exportData(btn){
 function leaving(){lss(LEAVING,String(Date.now()))}
 var GONE='your account is gone. the crate on this phone stays yours.', GONE_HERE='your account is gone.',
   NO_ANSWER='no answer came back, so it may have gone through. try again in a minute.', MAYBE='closed. the last try may still have gone through.',
+  NOT_HERE='closed. nothing was deleted from this page.',
   OVER='this sign-in is over. if your delete went through before, the account is gone, and signing in with that email starts a new one.';
 /* what a confirm that was neither a yes nor a 410 or 401 says. a 4xx is a clear no, anything else leaves it open */
 function delNo(r){if(r.status===429)return 'too many tries this hour. try again later.';if(r.status>=400&&r.status<500)return 'did not go through. try again in a minute.';throw new Error(r.status)}
@@ -779,9 +780,9 @@ function startDelete(btn){
         '<div class="gmx-acct-row"><button class="gmx-acct-btn red" type="submit">delete it all</button><button class="gmx-acct-btn ghost" type="button" data-delcancel>keep my account</button></div></form>';
       var di=box.querySelector('#gmx-acct-del');if(di)try{di.focus()}catch(e){}
       box.querySelector('[data-delcancel]').addEventListener('click',function(){
-        var kept='kept. nothing was deleted.';box.innerHTML='';
-        if(!lost){note(msg,kept,true);return}
-        note(msg,MAYBE);stillIn(asked).then(function(y){if(y)note(msg,kept,true);else if(y===false)note(msg,OVER)});
+        /* the link in the same mail may have been used in another browser: only the api knows, so it is asked */
+        box.innerHTML='';note(msg,lost?MAYBE:NOT_HERE,!lost);
+        stillIn(asked).then(function(y){if(y)note(msg,'kept. nothing was deleted.',true);else if(y===false)note(msg,OVER)});
       });
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
@@ -1192,7 +1193,7 @@ function wireDeleteLink(){
   setTimeout(function(){try{c.querySelector('[data-del="no"]').focus({preventScroll:true})}catch(e){}},50);
   c.addEventListener('click',function(e){
     var b=e.target.closest('[data-del]');if(!b)return;
-    if(b.dataset.del==='no'){c.innerHTML='<p class="gmx-acct-p">'+(lost?MAYBE:'kept. nothing was deleted.')+'</p>';return}
+    if(b.dataset.del==='no'){c.innerHTML='<p class="gmx-acct-p">'+(lost?MAYBE:NOT_HERE)+'</p>';return}
     /* this browser may hold the account's own session, another account's, or none. the mark is only kept for its own */
     var sent=token();
     if(sent&&!ls(LEAVING)){leaving();wrote=true}
