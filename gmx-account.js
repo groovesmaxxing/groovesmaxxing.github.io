@@ -744,7 +744,8 @@ function exportData(btn){
 }
 function startDelete(btn){
   var box=document.getElementById('gmx-delete'),msg=dataMsg();
-  if(!confirm('delete your groovesmaxxing account? we mail you a code first. nothing is deleted until you type it.'))return;
+  var sure='delete your groovesmaxxing account? we mail you a code first. nothing is deleted until you type it.';
+  if(!confirm(window.gmxLang&&gmxLang.tr&&gmxLang.tr(sure)||sure))return;
   btn.disabled=true;note(msg,'sending the mail');
   api('/me/delete',{method:'POST'}).then(function(r){
     if(r.status===429){note(msg,'too many delete mails this hour.');return}
@@ -754,19 +755,32 @@ function startDelete(btn){
       if(!j.mail_sent)return;
       box.innerHTML='<form class="gmx-acct-form on" data-form="delcode" autocomplete="off">'+
         /* the code sits in the mail's subject, so the mail itself is often never opened: say it here too */
-        (j.team?'<p class="gmx-acct-p" data-team>the people you added to your team lose their access too.</p>':'')+'<label for="gmx-acct-del">the six digits from the mail</label><input id="gmx-acct-del" inputmode="numeric" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
+        (j.team?'<p class="gmx-acct-p" id="gmx-acct-delteam" data-team>the people you added to your team lose their access too.</p>':'')+'<label for="gmx-acct-del">the six digits from the mail</label><input id="gmx-acct-del"'+(j.team?' aria-describedby="gmx-acct-delteam"':'')+' inputmode="numeric" maxlength="7" autocomplete="one-time-code" placeholder="000 000">'+
         '<div class="gmx-acct-row"><button class="gmx-acct-btn red" type="submit">delete it all</button><button class="gmx-acct-btn ghost" type="button" data-delcancel>keep my account</button></div></form>';
       var di=box.querySelector('#gmx-acct-del');if(di)try{di.focus()}catch(e){}
-      box.querySelector('[data-delcancel]').addEventListener('click',function(){box.innerHTML='';note(msg,'kept.',true)});
+      box.querySelector('[data-delcancel]').addEventListener('click',function(){box.innerHTML='';note(msg,'kept. nothing was deleted.',true)});
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
         var go=box.querySelector('[type=submit]');if(go.disabled)return;
-        go.disabled=true;note(msg,'deleting');
+        /* both buttons rest while it runs: "keep my account" cannot call back a delete that is on its way */
+        function busy(on){box.querySelectorAll('button').forEach(function(x){x.disabled=on})}
+        function again(t){busy(false);note(msg,t);var f=box.querySelector('#gmx-acct-del');if(f)try{f.focus();f.select()}catch(e){}}
+        function gone(){note(msg,'your account is gone. the crate on this phone stays yours.',true);setToken('');lss(CRATE_SIG,'');lss(OWNER,'');toast('your account is gone. the crate on this phone stays yours.')}
+        busy(true);note(msg,'deleting');
         api('/me/delete/confirm',{method:'POST',json:{code:code}}).then(function(r){
-          if(r.status===410){go.disabled=false;note(msg,'that code is wrong, used or too old. ask for a new mail.');return}
+          if(r.status===410){again('that code is wrong, used or too old. ask for a new mail.');return}
+          /* 401: this sign-in is over. an earlier tap may have gone through while its answer got lost, or it was ended elsewhere */
+          if(r.status===401){
+            /* the owner is cleared for the sign out, so the crate on this phone stays, and put back when there is none */
+            var was=ls(OWNER);lss(OWNER,'');
+            return whoami(true).then(function(){
+              if(token()){if(was&&!ls(OWNER))lss(OWNER,was);again('did not go through. try again in a minute.');return}
+              note(msg,'this sign-in is over. sign in again to see whether the account is still there.');
+            });
+          }
           if(!r.ok)throw new Error(r.status);
-          return r.json().then(function(){setToken('');lss(CRATE_SIG,'');lss(OWNER,'');toast('your account is gone. the crate on this phone stays yours.')});
-        }).catch(function(){go.disabled=false;note(msg,'did not go through. try again in a minute.')});
+          return r.json().catch(function(){return null}).then(gone);
+        }).catch(function(){again('did not go through. try again in a minute.')});
       });
     });
   }).catch(function(){note(msg,'the recognizer did not answer. try again in a minute.')}).then(function(){btn.disabled=false});
@@ -1146,8 +1160,8 @@ function wireDeleteLink(){
   q.delete('delete');var rest=q.toString();
   try{history.replaceState(null,'',location.pathname+(rest?'?'+rest:'')+location.hash)}catch(e){}
   var c=document.createElement('div');c.className='gmx-you gmx-delcard';c.setAttribute('role','region');c.setAttribute('aria-label','delete your account');
-  c.innerHTML='<p class="gmx-acct-p">delete your account for good? your crate, follows, scan history and sign-ins go.</p><p class="gmx-acct-p">if you added people to a team, they lose their access too.</p>'+
-    '<div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-del="yes">delete it</button><button type="button" class="gmx-acct-btn ghost" data-del="no">keep it</button></div><p class="gmx-acct-msg" role="status"></p>';
+  c.innerHTML='<div id="gmx-acct-delwhat"><p class="gmx-acct-p">delete your account for good? your crate, follows, scan history and sign-ins go.</p><p class="gmx-acct-p">if you added people to a team, they lose their access too.</p></div>'+
+    '<div class="gmx-acct-row"><button type="button" class="gmx-acct-btn red" data-del="yes" aria-describedby="gmx-acct-delwhat">delete it</button><button type="button" class="gmx-acct-btn ghost" data-del="no" aria-describedby="gmx-acct-delwhat">keep it</button></div><p class="gmx-acct-msg" role="status"></p>';
   var at=document.querySelector('header.mast');
   if(at&&at.parentNode)at.parentNode.insertBefore(c,at.nextSibling);else (document.querySelector('.wrap')||document.body).insertBefore(c,(document.querySelector('.wrap')||document.body).firstChild);
   var msg=c.querySelector('.gmx-acct-msg');
