@@ -244,6 +244,7 @@ words:{
 'join the team':'entrar al equipo','no thanks':'no, gracias',
 'you are on the team.':'ya estás en el equipo.','invite turned down. nothing changed.':'invitación rechazada. nada cambió.',
 'too many tries this hour. it waits for you on the more page.':'demasiados intentos en esta hora. te espera en la página más.',
+'they are on the team already':'ya está en el equipo','that is your own address':'ese es tu propio correo',
 'that invite is not open any more.':'esa invitación ya no está abierta.',
 'your sign-in ran out. sign in again to answer.':'tu sesión venció. entra otra vez para responder.',
 'could not confirm that. if the question comes back, answer it again.':'no se pudo confirmar. si la pregunta vuelve, contéstala otra vez.',

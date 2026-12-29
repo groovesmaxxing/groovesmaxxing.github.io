@@ -104,8 +104,10 @@ function whoami(force){
   var c=lsj(ME);
   if(c&&c.me&&!force&&Date.now()-(c.at||0)<ME_TTL){me=c.me;return Promise.resolve(me)}
   if(meP&&!force)return meP;
-  meP=api('/me').then(function(r){if(r.status===401){ended();return null}if(!r.ok)throw new Error(r.status);return r.json()})
-    .then(function(j){remember(j);return j}).catch(function(){return me||((c&&c.me)||null)});
+  /* an answer belongs to the session that asked: one that lands after a switch or a sign-out is dropped (2026-12-29) */
+  var t=token();
+  meP=api('/me').then(function(r){if(token()!==t)return null;if(r.status===401){ended();return null}if(!r.ok)throw new Error(r.status);return r.json()})
+    .then(function(j){if(token()!==t)return null;remember(j);return j}).catch(function(){return token()!==t?null:me||((c&&c.me)||null)});
   return meP;
 }
 function remember(m){
@@ -778,7 +780,8 @@ function askInvites(fresh){
   var t=token();if(!t)return;
   whoami(fresh===true).then(function(m){
     if(token()!==t)return;
-    if(!m){askDue=true;return}
+    /* one more try for the pages that never ask /me again by themselves. /scan does after 6 s, so this waits longer than that */
+    if(!m){if(!askDue)setTimeout(function(){if(askDue&&token()===t)whoami(true)},9000);askDue=true;return}
     var v=m.invites&&m.invites[0];if(!v)return;
     /* /more has a place for it under the profile card, so no line on top of that */
     if(document.getElementById('acctrows')){paintInvites(m);return}
@@ -809,7 +812,8 @@ function answerInvite(v,yes){
   }).catch(function(){
     /* no answer, or a server that is too busy: the yes may or may not have landed. a fresh /me knows, and an invite that is
        still open is asked about again */
-    toast('could not confirm that. if the question comes back, answer it again.');askInvites(true);
+    toast('could not confirm that. if the question comes back, answer it again.');
+    whoami(true).then(function(m){if(m&&yes)paintClaims(m);askInvites()});
   });
 }
 function paintInvites(m){
