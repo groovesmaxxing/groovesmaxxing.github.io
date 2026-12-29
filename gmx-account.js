@@ -785,7 +785,7 @@ function startDelete(btn){
       box.querySelector('[data-delcancel]').addEventListener('click',function(){
         /* the link in the same mail may have been used in another browser: only the api knows, so it is asked */
         box.innerHTML='';note(msg,lost?MAYBE:NOT_HERE,!lost);
-        stillIn(asked).then(function(y){if(round!==delRound)return;if(y)note(msg,'kept. nothing was deleted.',true);else if(y===false)note(msg,OVER)});
+        stillIn(asked).then(function(y){if(y){if(round===delRound)note(msg,'kept. nothing was deleted.',true)}else if(y===false)note(msg,OVER)});
       });
       box.querySelector('form').addEventListener('submit',function(ev){
         ev.preventDefault();var code=(box.querySelector('input').value||'').replace(/\D/g,'');if(code.length!==6){note(msg,'six digits.');return}
