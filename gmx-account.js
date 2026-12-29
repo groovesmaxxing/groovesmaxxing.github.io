@@ -47,7 +47,7 @@ var CSS='.wrap > .top,.gmx-top{display:flex;align-items:center;justify-content:s
  '.gmx-acct-line .lb{border:2px solid #26262b;border-radius:999px;background:none;color:#F2F2EF;padding:10px 16px;min-height:44px;letter-spacing:.06em;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}'+
  '.gmx-acct-line .lb.red{border-color:#FF1C02;background:#FF1C02;color:#0B0B0D}'+
  '.gmx-acct-line p[tabindex]{flex-basis:100%;outline:none}.gmx-acct-line .who{flex:1 1 60%;font-size:.92em}.gmx-acct-line .lrow .lx{margin-left:auto;align-self:center}'+
- '.gmx-leave{flex:none;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}.gmx-leave button{min-height:44px;padding:0 4px}.gmx-leave .hot{color:#FF1C02}.gmx-you-list li.asks{flex-wrap:wrap}.asks .gmx-leave{flex-basis:100%;justify-content:flex-start;gap:4px 22px}'+
+ '.gmx-leave{flex:none;display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:flex-end}.gmx-leave button{min-height:44px;padding:0 4px}.gmx-leave .hot{color:#FF1C02}.gmx-you-list li.asks{flex-wrap:wrap}.gmx-you-list li.hold a{pointer-events:none}.asks .gmx-leave{flex-basis:100%;justify-content:flex-start;gap:4px 22px}'+
  '.gmx-leave [data-stay]:hover,.gmx-leave [data-stay]:focus-visible{color:#F2F2EF}.gmx-leave button:focus-visible{outline:2px solid #8A8A93;outline-offset:0;border-radius:6px}'+
  '#gmx-invites:empty{display:none}#gmx-invites{margin:18px 0 6px}#gmx-invites .inv{border:1px solid rgba(255,28,2,.55);border-radius:16px;padding:14px 16px;margin:0 0 10px;overflow-wrap:anywhere}#gmx-invites p{margin:0 0 12px}'+
  '.gmx-acct-line .ln:focus-visible,.gmx-acct-line .lx:focus-visible,.gmx-acct-line .lb:focus-visible{outline:3px solid #FF1C02;outline-offset:2px}'+
@@ -839,42 +839,61 @@ function paintInvites(m){
 }
 function paintClaims(m){
   var cl=document.getElementById('gmx-claims');if(!cl)return;
-  api('/verify/mine').then(function(r){return r.ok?r.json():[]}).then(function(rows){
-    if(!rows.length){cl.innerHTML=document.getElementById('gmx-you')?'<h4>for artists</h4><p class="gmx-acct-p small">an artist or a label on here? open your page and tap "this is me".</p>':'';return}
+  var t=token(),clear=function(id){var x=document.getElementById(id);if(x)x.innerHTML=''};
+  /* no answer is not an empty answer: what is on screen stays */
+  api('/verify/mine').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(rows){
+    if(token()!==t)return;
+    if(!rows.length){clear('gmx-team');clear('gmx-tools');cl.innerHTML=document.getElementById('gmx-you')?'<h4>for artists</h4><p class="gmx-acct-p small">an artist or a label on here? open your page and tap "this is me".</p>':'';return}
     cl.innerHTML='<h4>my claims</h4><ul class="gmx-you-list">'+rows.map(function(r){
       var st=r.state==='verified'?'verified':r.state==='revoked'?'closed':(r.needs_pipeline?'waiting on your official accounts':(r.match_result||'waiting on your proof'));
-      return '<li><a href="/'+esc(r.entity_kind==='label'?'labels':'artists')+'/'+esc(r.slug)+'"><b>'+esc(r.name||r.slug)+'</b> <small>'+esc(r.kind==='team'?'team seat':r.kind)+' · '+esc(st)+'</small></a>'+
-        (r.kind==='team'&&r.state==='verified'?'<span class="gmx-leave"><button type="button" class="gmx-acct-link" data-leave="'+esc(r.role_id)+'">leave</button></span>':'')+'</li>';
+      return '<li data-slug="'+esc(r.slug)+'"><a id="clm-'+esc(r.role_id)+'" href="/'+esc(r.entity_kind==='label'?'labels':'artists')+'/'+esc(r.slug)+'"><b>'+esc(r.name||r.slug)+'</b> <small>'+esc(r.kind==='team'?'team seat':r.kind)+' · '+esc(st)+'</small></a>'+
+        (r.kind==='team'&&r.state==='verified'?'<span class="gmx-leave" data-id="'+esc(r.role_id)+'">'+leaveBtn(r.role_id)+'</span>':'')+'</li>';
     }).join('')+'</ul><p class="gmx-acct-msg" role="status" data-leavemsg></p>';
     wireLeave(cl);
     var owned=rows.filter(function(r){return r.state==='verified'&&(r.kind==='artist'||r.kind==='label')});
-    if(owned.length)paintTeam(owned);
+    if(owned.length)paintTeam(owned);else clear('gmx-team');
     /* a team seat acts too, through the entity it sits on */
     var acting=owned.concat(rows.filter(function(r){return r.state==='verified'&&r.kind==='team'}));
-    if(acting.length)paintTools(acting);
-    else{var tb=document.getElementById('gmx-tools');if(tb)tb.innerHTML=''}
+    if(acting.length)paintTools(acting);else clear('gmx-tools');
   }).catch(function(){});
 }
-/* a team seat is left by the person on it (2026-12-29). the first tap asks, the second one leaves. wired once: the list is repainted on every account event */
+/* a team seat is left by the person on it (2026-12-29). the first tap asks, the second one leaves. only that row and its
+   tools change, so a file on its way for another page is not lost. wired once: the list is repainted on every account event */
+function leaveBtn(id){return '<button type="button" class="gmx-acct-link" data-leave aria-describedby="clm-'+esc(id)+'">leave</button>'}
 function wireLeave(cl){
-  if(cl.dataset.leave)return;cl.dataset.leave='1';
+  if(cl.dataset.wired)return;cl.dataset.wired='1';
   cl.addEventListener('click',function(ev){
-    var b=ev.target.closest('[data-leave],[data-leaveyes],[data-stay]');if(!b)return;
-    var w=b.closest('.gmx-leave'),id=w.dataset.id||b.dataset.leave,li=w.closest('li');
+    var b=ev.target.closest('button'),w=b&&b.closest('.gmx-leave');if(!w)return;
+    var id=w.dataset.id,li=w.closest('li'),say=function(x){var p=cl.querySelector('[data-leavemsg]');if(p)note(p,x)};
     if(b.hasAttribute('data-leave')){
-      li.classList.add('asks');w.dataset.id=id;w.innerHTML='<button type="button" class="gmx-acct-link hot" data-leaveyes>leave the team</button> <button type="button" class="gmx-acct-link" data-stay>stay</button>';
-      w.querySelector('[data-stay]').focus();return;
+      say('');li.classList.add('asks','hold');
+      w.innerHTML='<button type="button" class="gmx-acct-link hot" data-leaveyes aria-describedby="clm-'+esc(id)+'">leave the team</button> <button type="button" class="gmx-acct-link" data-stay aria-describedby="clm-'+esc(id)+'">stay</button>';
+      w.querySelector('[data-stay]').focus();
+      /* the second half of a double tap must not open the page or answer the question */
+      setTimeout(function(){li.classList.remove('hold')},400);return;
     }
-    if(b.hasAttribute('data-stay')){
-      li.classList.remove('asks');
-      w.innerHTML='<button type="button" class="gmx-acct-link" data-leave="'+esc(id)+'">leave</button>';w.querySelector('button').focus();return;
-    }
-    var bs=w.querySelectorAll('button');bs.forEach(function(x){x.disabled=true});
+    if(li.classList.contains('hold'))return;
+    if(b.hasAttribute('data-stay')){say('');li.classList.remove('asks');w.innerHTML=leaveBtn(id);w.querySelector('button').focus();return}
+    var bs=w.querySelectorAll('button');bs.forEach(function(x){x.disabled=true});say('');
+    var gone=function(){
+      li.classList.remove('asks');w.remove();li.querySelector('small').textContent='team seat · closed';
+      var box=document.getElementById('gmx-tools'),sets=box?[].filter.call(box.querySelectorAll('.gmx-toolset'),function(x){return x.dataset.slug===li.dataset.slug}):[];
+      if(sets.length)sets[sets.length-1].remove();
+      if(box&&!box.querySelector('.gmx-toolset'))box.innerHTML='';
+      toast('you left the team.');li.querySelector('a').focus();whoami(true);
+    },back=function(x){bs.forEach(function(y){y.disabled=false});say(x);if(w.contains(b))b.focus()};
     api('/team/'+encodeURIComponent(id),{method:'DELETE'}).then(function(r){
-      if(!r.ok)throw new Error(r.status);
-      toast('you left the team.');
-      return whoami(true).then(paintClaims);
-    }).catch(function(){bs.forEach(function(x){x.disabled=false});note(cl.querySelector('[data-leavemsg]'),'could not confirm that. try again in a minute.')});
+      if(r.ok){gone();return}
+      if(r.status===429){back('too many tries this hour. you are still on the team.');return}
+      if(r.status===401){toast('your sign-in ran out. sign in again to leave.');whoami(true);return}
+      if(r.status===403||r.status===404){back('that did not go through. you are still on the team.');return}
+      throw new Error(r.status);
+    }).catch(function(){
+      /* the reply got lost, so it may have landed: the server knows */
+      return api('/verify/mine').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(rows){
+        if(rows.some(function(r){return r.role_id===id&&r.state==='verified'}))back('that did not go through. you are still on the team.');else gone();
+      }).catch(function(){back('could not confirm that. try again in a minute.')});
+    });
   });
 }
 function paintTeam(owned){
