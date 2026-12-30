@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-30T01:17:27Z",
+ "generated": "2026-12-30T08:33:17Z",
  "events": [
+  {
+   "at": "2026-12-30T08:33:17Z",
+   "what": "freshness F-42",
+   "from": "fail",
+   "to": "ok",
+   "detail": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-29, 1 days old"
+  },
+  {
+   "at": "2026-12-30T08:33:17Z",
+   "what": "site watch",
+   "from": "wrong",
+   "to": "ok",
+   "detail": "recognizer up"
+  },
   {
    "at": "2026-12-29T11:39:09Z",
    "what": "workflow recognizer uptime",
