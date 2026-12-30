@@ -1,35 +1,8 @@
 {
-"generated": "2026-12-29T17:23:15+00:00",
+"generated": "2026-12-30T17:10:47+00:00",
 "artist_count": 705,
-"artists_with_events": 115,
+"artists_with_events": 116,
 "events": [
-{
-"date": "2026-12-29",
-"event": "Beltran - Ages 21+",
-"venue": "District - GA",
-"city": "Atlanta",
-"region": "GA",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvEvw",
-"artist": "Beltran"
-},
-{
-"date": "2026-12-29",
-"event": "Gorgon City - Ages 18+",
-"venue": "Radius - Chicago",
-"city": "Chicago",
-"region": "IL",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA43v",
-"artist": "Gorgon City"
-},
-{
-"date": "2026-12-29",
-"event": "Tiesto",
-"venue": "LIV Nightclub Miami",
-"city": "Miami Beach",
-"region": "FL",
-"url": "https://www.ticketweb.com/event/tiesto-liv-nightclub-miami-tickets/15102273",
-"artist": "Tiësto"
-},
 {
 "date": "2026-12-30",
 "event": "Beltran (18 and Over with Valid Government ID)",
@@ -2179,6 +2152,15 @@
 "city": "Tampa",
 "region": "FL",
 "url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
+"artist": "Sapian"
+},
+{
+"date": "2027-04-16",
+"event": "Breakaway Tampa 2027",
+"venue": "Raymond James Stadium Grounds",
+"city": "Tampa",
+"region": "FL",
+"url": "https://www.universe.com/events/breakaway-tampa-2027-tickets-G6ZKJ7?ref=ticketmaster",
 "artist": "Willo"
 },
 {
@@ -2279,6 +2261,15 @@
 "region": "MA",
 "url": "https://www.ticketmaster.com/midnight-generation-rooted-tour-2027-boston-massachusetts-05-03-2027/event/01006564B0238BE7",
 "artist": "Midnight Generation"
+},
+{
+"date": "2027-05-04",
+"event": "G-POL",
+"venue": "Hyde Beach",
+"city": "Muğla",
+"region": "TR",
+"url": "https://www.biletix.com/performance/6EBT3/001/TURKIYE/tr",
+"artist": "G-POL"
 },
 {
 "date": "2027-05-04",
