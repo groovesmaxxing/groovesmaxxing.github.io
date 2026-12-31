@@ -1,6 +1,20 @@
 {
- "generated": "2026-12-31T18:10:07Z",
+ "generated": "2026-12-31T23:51:53Z",
  "events": [
+  {
+   "at": "2026-12-31T23:51:53Z",
+   "what": "recognizer",
+   "from": "up",
+   "to": "down",
+   "detail": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
+  },
+  {
+   "at": "2026-12-31T23:51:53Z",
+   "what": "site watch",
+   "from": "ok",
+   "to": "down",
+   "detail": "recognizer down"
+  },
   {
    "at": "2026-12-31T18:10:07Z",
    "what": "workflow site check",
