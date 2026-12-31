@@ -41,7 +41,8 @@
     +'.gpa-posts img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.gpa-posts a:hover img{transform:scale(1.04)}'
     +'@media(max-width:640px){.gpa-posts{margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}.gpa-posts a{flex-basis:46%}}';
   D.head.appendChild(st);
-  function ytok(i){return /^[A-Za-z0-9_-]{11}$/.test(i||'')}
+  /* a youtube still's id, or an artist's own photo when their page has no video (2026-12-31) */
+  function src(v){return /^[A-Za-z0-9_-]{11}$/.test(v||'')?'https://i.ytimg.com/vi/'+v+'/mqdefault.jpg':/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(v||'')?v:''}
   function slugOf(a){return a?(a.getAttribute('href')||'').replace(/^\/(artists|labels)\//,'').replace(/[?#].*$/,''):''}
   function pic(src,cls,gone){
     var im=new Image();
@@ -53,9 +54,9 @@
   /* a row or card that sits on a still. name=true turns a row with no still into a name card */
   function onStill(el,id,name){
     if(el.classList.contains('gpa-pic'))return;
-    if(!ytok(id)){if(name)el.classList.add('gpa-pic','gpa-nm');return}
+    if(!src(id)){if(name)el.classList.add('gpa-pic','gpa-nm');return}
     el.classList.add('gpa-pic');
-    el.insertBefore(pic(YT+id+'/mqdefault.jpg','gpa-bg',function(){if(name)el.classList.add('gpa-nm');else el.classList.remove('gpa-pic')}),el.firstChild);
+    el.insertBefore(pic(src(id),'gpa-bg',function(){if(name)el.classList.add('gpa-nm');else el.classList.remove('gpa-pic')}),el.firstChild);
   }
   function banner(el,src){
     var box=D.createElement('span');
@@ -79,9 +80,9 @@
     });
     [].forEach.call(cal,function(c){
       var links=c.querySelectorAll('a[href^="/artists/"]'),id='';
-      for(var i=0;i<links.length&&!id;i++){var v=page[slugOf(links[i])];if(ytok(v))id=v}
+      for(var i=0;i<links.length&&!id;i++){var v=page[slugOf(links[i])];if(src(v))id=v}
       if(!id)id=CALPICK[c.getAttribute('data-n')]||'';
-      if(ytok(id))banner(c,YT+id+'/mqdefault.jpg');
+      if(src(id))banner(c,src(id));
     });
   });
 

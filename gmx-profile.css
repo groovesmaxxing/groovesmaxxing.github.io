@@ -15,6 +15,7 @@ h1 .rd{color:var(--racing)}
 .lede{color:#c9c9c4;font-size:1.05rem;line-height:1.6;max-width:640px}
 .rule{height:1px;background:var(--line);margin:54px 0}
 .artist{padding:8px 0 10px}
+.aphoto{display:block;width:148px;height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:16px;margin:12px 0 4px}
 .aname{margin:0;font-weight:900;font-size:clamp(2rem,5.6vw,2.9rem);line-height:1.05;letter-spacing:-.02em}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 26px}
 .tag{font-family:'Space Mono',monospace;font-size:.76rem;letter-spacing:.06em;color:var(--steel);border:1px solid var(--line);border-radius:999px;padding:6px 13px}

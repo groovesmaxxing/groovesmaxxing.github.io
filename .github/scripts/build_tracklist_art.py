@@ -86,8 +86,10 @@ PROFILE_PICK = {
 
 
 def profile_stills(folder='artists'):
-    """the first video still on each artist page, keyed by the artist slug: the picture next to a followed
-    artist in the crate. a page with no still is left out and the crate draws the rings."""
+    """the first video still on each artist page, keyed by the artist slug: the picture on their row in every
+    list. a page with no still gives the artist's own photo as a path, media/artists/<slug>.jpg (2026-12-31, G-MO:
+    everything should have a picture), which GMX_tools artistphotos.py saves. one with neither is left out and the
+    lists draw the rings. every script that reads this map takes a youtube id or a /media/artists/ path."""
     out = {}
     for path in sorted(glob.glob(os.path.join(folder, '*.html'))):
         slug = os.path.basename(path)[:-5]
@@ -100,7 +102,37 @@ def profile_stills(folder='artists'):
             m = STILL.search(f.read())
         if m:
             out[slug] = m.group(1)
+        elif os.path.isfile(os.path.join('media', 'artists', slug + '.jpg')):
+            out[slug] = '/media/artists/' + slug + '.jpg'
     return out
+
+
+PHOTO_BLOCK = re.compile(r'\n?<!-- photo:start -->.*?<!-- photo:end -->', re.S)
+H1 = re.compile(r'<h1 class="aname">(.*?)</h1>', re.S)
+
+
+def photo_blocks(profiles, folder='artists'):
+    """an artist page with no video still opens on the artist's photo: one img under the name, between photo
+    markers, which gmx-artist.js lifts into the hero. it leaves again once the page has a video."""
+    changed = 0
+    for path in sorted(glob.glob(os.path.join(folder, '*.html'))):
+        slug = os.path.basename(path)[:-5]
+        with open(path, encoding='utf-8', newline='') as f:
+            old = f.read()
+        if 'http-equiv="refresh"' in old:
+            continue
+        src, h1 = PHOTO_BLOCK.sub('', old), None
+        photo = profiles.get(slug, '')
+        if photo.startswith('/'):
+            h1 = H1.search(src)
+        if h1:
+            name = re.sub(r'<[^>]+>', '', h1.group(1)).strip().replace('"', '&quot;')
+            src = src[:h1.end()] + '\n<!-- photo:start --><img class="aphoto" src="%s" alt="%s" width="320" height="320" decoding="async"><!-- photo:end -->' % (photo, name) + src[h1.end():]
+        if src != old:
+            with open(path, 'w', encoding='utf-8', newline='') as f:
+                f.write(src)
+            changed += 1
+    return changed
 
 
 ROSTER_LINK = re.compile(r'href="/artists/([a-z0-9-]+)"')
@@ -135,6 +167,7 @@ if __name__ == '__main__':
     profiles = profile_stills()
     labels = label_stills(profiles)
     photos = photo_stills()
+    print('artist photos: %d artist pages open on a photo, %d page(s) changed' % (sum(v.startswith('/') for v in profiles.values()), photo_blocks(profiles)))
     old = None
     if os.path.isfile('tracklist-art.json'):
         with open('tracklist-art.json', encoding='utf-8') as f:
@@ -143,4 +176,4 @@ if __name__ == '__main__':
         with open('tracklist-art.json', 'w', encoding='utf-8', newline='\n') as f:
             json.dump({'generated': date.today().isoformat(), 'yt': art, 'artist': borrowed, 'page': profiles, 'label': labels, 'photo': photos}, f, ensure_ascii=False, separators=(',', ':'))
             f.write('\n')
-    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a still, %d labels with roster stills' % (len(art), len(borrowed), len(profiles), len(labels)))
+    print('tracklist-art.json: %d tracklists with a video still, %d with a still from the artist page, %d artist pages with a picture, %d labels with roster stills' % (len(art), len(borrowed), len(profiles), len(labels)))

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-PjYV2GKhtqYZ6RQtEwb3mWb0grN5telqhwEkA31B1nc='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://www.youtube.com https://w.soundcloud.com https://static.cloudflareinsights.com 'unsafe-inline' 'sha256-23gOmCWSV/db4iFTdxE+fMBZvW3FdSQtdwaK+1+nkAo=' 'sha256-c/D2ebd+kG+ROftrW8pbHUaHigJ0oAacqJZqDsr9r1s='; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob: https:; media-src 'self'; connect-src 'self' https://envy.tail6da5ec.ts.net wss://envy.tail6da5ec.ts.net https://cloudflareinsights.com; frame-src https://open.spotify.com https://w.soundcloud.com https://www.youtube-nocookie.com https://www.youtube.com https://www.instagram.com https://embed.beatport.com; worker-src 'self'; manifest-src 'self'; form-action 'self' https://buttondown.com https://buttondown.email; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <link rel="manifest" href="/manifest.webmanifest">
@@ -234,7 +234,7 @@ function still(it){
 }
 function pic(it){
   var id=still(it),k=(it.t==='artist'||it.t==='label'||it.t==='issue')?' rd':'';
-  return '<span class="hp'+k+(id?'':' none')+'" aria-hidden="true">'+(id?'<img src="https://i.ytimg.com/vi/'+id+'/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">':'')+'</span>';
+  return '<span class="hp'+k+(id?'':' none')+'" aria-hidden="true">'+(id?'<img src="'+(id.charAt(0)==='/'?esc(id):'https://i.ytimg.com/vi/'+id+'/mqdefault.jpg')+'" alt="" width="320" height="180" loading="lazy" decoding="async">':'')+'</span>';
 }
 /* an empty box is not an empty page: the newest tracklists as picture cards, so there is something to tap */
 function idle(){

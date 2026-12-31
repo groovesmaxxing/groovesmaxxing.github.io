@@ -350,6 +350,10 @@ function heroTwin(h,it){
 }
 /* the lane line, the badges fold, the follow and links row */
 function idBlock(h){
+  /* the artist's own photo (build_tracklist_art.py, 2026-12-31): it opens a page with no filmed set. a set on top is
+     picture enough, so there the photo is put away */
+  var face=sec.querySelector('img.aphoto');
+  if(face){if(h.classList.contains('gmxa-type')){h.classList.add('gmxa-face');h.insertBefore(face,h.firstChild);}else move(face,stash);}
   var id=h.querySelector('.gmxa-id'),meta=sec.querySelector('.meta'),h1=sec.querySelector('h1.aname'),links=sec.querySelector('.links');
   move(h1,id);
   var plain=arr(meta.querySelectorAll('.tag')).filter(function(t){return !t.classList.contains('badge')&&!t.classList.contains('gmx-follow')&&t.parentNode===meta;});

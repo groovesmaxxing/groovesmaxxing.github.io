@@ -64,6 +64,10 @@ section.artist.gmxa-on .gmxa-media :focus-visible,section.artist.gmxa-on .gmxa-s
 .gmxa-playing .gmxa-eye,.gmxa-playing .gmx-stage .set-meta{display:none}
 .gmxa-type{padding-top:34px}
 .gmxa-type::before{content:'';display:block;width:44px;height:3px;border-radius:3px;background:var(--racing,#FF1C02);margin-bottom:18px}
+/* the artist's own photo opens a page with no filmed set (2026-12-31), in place of the red dash */
+.gmxa-face{padding-top:18px}
+.gmxa-face::before{display:none}
+.gmxa-face .aphoto{display:block;width:clamp(148px,42vw,220px);height:auto;aspect-ratio:1/1;object-fit:cover;border-radius:18px;margin:0 0 18px;background:#16161a}
 section.artist.gmxa-on .gmxa-id .aname{font-weight:900;font-size:clamp(2.5rem,11vw,4.4rem);line-height:.98;letter-spacing:-.03em;text-shadow:0 2px 18px rgba(0,0,0,.5);margin:0;overflow-wrap:anywhere}
 /* the name's ribbon gets its final box at once: gmx-fonts.css draws it .85em tall, then gmx-motion swaps it to 24 px and
    30 px as it plays, and each step moved everything under the name */

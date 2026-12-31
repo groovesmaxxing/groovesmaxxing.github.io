@@ -10,6 +10,7 @@
   var W='.wrap:has(#az-open) .drow.pic',st=document.createElement('style');
   st.textContent=W+'{position:relative;isolation:isolate;overflow:hidden;min-height:64px;padding:10px 14px;margin:5px 0;border-radius:12px;border-bottom:0}'
     +W+' .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .3s}'
+    +W+' .bg.ph{object-position:50% 18%}'
     +W+'::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(11,11,13,.92) 0%,rgba(11,11,13,.7) 45%,rgba(11,11,13,.25) 100%)}'
     +W+':hover .bg{transform:scale(1.04)}'
     +W+' .dav{display:none}'
@@ -20,18 +21,20 @@
     +W+'.nm::before{background:linear-gradient(90deg,rgba(11,11,13,.55) 0%,rgba(60,8,2,.35) 60%,rgba(255,28,2,.12) 100%)}'
     +W+'.nm .dn{font-weight:900;letter-spacing:-.01em}';
   document.head.appendChild(st);
+  /* a youtube still's id, or the artist's own photo when their page has no video (2026-12-31) */
+  function src(v){return /^[A-Za-z0-9_-]{11}$/.test(v||'')?'https://i.ytimg.com/vi/'+v+'/mqdefault.jpg':/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(v||'')?v:''}
   fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).then(function(j){
     var pg=(j&&j.page)||{};
     [].forEach.call(rows,function(a){
-      var slug=(a.getAttribute('href')||'').slice(9),id=pg[slug];
-      if(!/^[A-Za-z0-9_-]{11}$/.test(id||'')){a.classList.add('pic','nm');return}
+      var slug=(a.getAttribute('href')||'').slice(9),u=src(pg[slug]);
+      if(!u){a.classList.add('pic','nm');return}
       var im=new Image();
-      im.alt='';im.loading='lazy';im.decoding='async';im.className='bg';
+      im.alt='';im.loading='lazy';im.decoding='async';im.className=u.charAt(0)==='/'?'bg ph':'bg';
       /* a still that will not load, or youtube's grey placeholder, turns the row into a name card */
       function back(){a.classList.add('nm');if(im.parentNode)im.parentNode.removeChild(im)}
       im.onerror=back;
       im.onload=function(){if(im.naturalWidth<=120)back()};
-      im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg';
+      im.src=u;
       a.classList.add('pic');a.insertBefore(im,a.firstChild);
     });
   }).catch(function(){});

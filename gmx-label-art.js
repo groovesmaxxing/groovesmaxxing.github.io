@@ -6,7 +6,8 @@
   if(!sec||!window.fetch)return;
   var key=(location.pathname.replace(/\/+$/,'').split('/').pop()||'').replace(/\.html$/,'');
   if(!/^[a-z0-9-]+$/.test(key))return;
-  function ok(i){return /^[A-Za-z0-9_-]{11}$/.test(i||'')}
+  /* a youtube still's id, or an artist's own photo when their page has no video (2026-12-31) */
+  function src(v){return /^[A-Za-z0-9_-]{11}$/.test(v||'')?'https://i.ytimg.com/vi/'+v+'/mqdefault.jpg':/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(v||'')?v:''}
   fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():null}).then(function(j){
     var ids=j&&j.label&&j.label[key],page=(j&&j.page)||{};
     if(!ids||!ids.length)return;
@@ -23,7 +24,7 @@
     var box=document.createElement('div'),n=0;
     box.className='gmx-lhero';
     ids.slice(0,4).forEach(function(id){
-      if(!ok(id))return;
+      if(!src(id))return;
       var slug=who[id],t=document.createElement(slug?'a':'span'),im=new Image(),name='';
       if(slug){
         t.href='/artists/'+slug;
@@ -34,7 +35,7 @@
       im.alt='';im.decoding='async';im.width=320;im.height=180;
       im.onerror=function(){if(t.parentNode)t.parentNode.removeChild(t);if(!box.children.length&&box.parentNode)box.parentNode.removeChild(box);box.className='gmx-lhero'+(box.children.length===1?' n1':'')};
       im.onload=function(){if(im.naturalWidth<=120)im.onerror()};
-      im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg';
+      im.src=src(id);
       t.appendChild(im);
       if(name){var b=document.createElement('b');b.textContent=name;t.appendChild(b)}
       box.appendChild(t);n++;

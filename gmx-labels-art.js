@@ -18,10 +18,12 @@
     +W+'.nm{background:#121215 radial-gradient(circle at 78% 50%,rgba(255,28,2,.85) 0 5px,transparent 6px 15px,rgba(255,28,2,.5) 16px 18px,transparent 19px 30px,rgba(255,28,2,.34) 31px 33px,transparent 34px 46px,rgba(255,28,2,.2) 47px 49px,transparent 50px)}'
     +W+'.nm::before{background:linear-gradient(90deg,rgba(11,11,13,.55) 0%,rgba(60,8,2,.35) 60%,rgba(255,28,2,.12) 100%)}';
   document.head.appendChild(st);
+  /* a youtube still's id, or an artist's own photo when their page has no video (2026-12-31) */
+  function src(v){return /^[A-Za-z0-9_-]{11}$/.test(v||'')?'https://i.ytimg.com/vi/'+v+'/mqdefault.jpg':/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(v||'')?v:''}
   fetch('/tracklist-art.json').then(function(r){return r.ok?r.json():{}}).then(function(j){
     var lb=(j&&j.label)||{};
     [].forEach.call(rows,function(a){
-      var slug=(a.getAttribute('href')||'').slice(8),ids=(lb[slug]||[]).filter(function(i){return /^[A-Za-z0-9_-]{11}$/.test(i)}).slice(0,4);
+      var slug=(a.getAttribute('href')||'').slice(8),ids=(lb[slug]||[]).filter(src).slice(0,4);
       a.classList.add('pic');
       if(!ids.length){a.classList.add('nm');return}
       var bg=document.createElement('span');bg.className='bg';bg.setAttribute('aria-hidden','true');
@@ -32,7 +34,7 @@
         function drop(){if(im.parentNode)im.parentNode.removeChild(im);if(!bg.children.length){a.classList.add('nm');if(bg.parentNode)bg.parentNode.removeChild(bg)}}
         im.onerror=drop;
         im.onload=function(){if(im.naturalWidth<=120)drop()};
-        im.src='https://i.ytimg.com/vi/'+id+'/mqdefault.jpg';
+        im.src=src(id);
         bg.appendChild(im);
       });
       a.insertBefore(bg,a.firstChild);

@@ -9,10 +9,11 @@ function day(d){var p=String(d||'').split('-');return p.length===3?(+p[2])+' '+M
 function json(u){return fetch(u).then(function(r){if(!r.ok)throw r.status;return r.json()})}
 /* a set picture behind a row (2026-12-16): the still sits under a dark fade so the name stays readable.
    a still that fails to load takes itself out and the row reads as before */
-function pic(a,id){if(!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;
+/* id: a youtube still's id, or an artist's own photo when their page has no video (2026-12-31) */
+function pic(a,id){var ph=/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(id||'');if(!ph&&!/^[A-Za-z0-9_-]{11}$/.test(id||''))return;
   var im=new Image();im.alt='';im.loading='lazy';im.decoding='async';im.className='bg';
   im.onerror=function(){if(im.parentNode)im.parentNode.removeChild(im);a.classList.remove('pic')};
-  im.src='https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';a.classList.add('pic');a.insertBefore(im,a.firstChild)}
+  im.src=ph?id:'https://i.ytimg.com/vi/'+id+'/hqdefault.jpg';a.classList.add('pic');a.insertBefore(im,a.firstChild)}
 var artP=null;function art(){return artP||(artP=json('/tracklist-art.json').catch(function(){return {}}))}
 function soon(sec,fn){if(!sec)return;if(!('IntersectionObserver' in window))return fn();
   var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting})){io.disconnect();fn()}},{rootMargin:'400px 0px'});io.observe(sec)}

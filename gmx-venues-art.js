@@ -72,7 +72,8 @@
     try{n=n.normalize('NFKD').replace(/[\u0300-\u036f]/g,'')}catch(e){}
     return n.replace(/[^\x00-\x7f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');
   }
-  function ok(i){return /^[A-Za-z0-9_-]{11}$/.test(i||'')}
+  /* a youtube still's id, or an artist's own photo when their page has no video (2026-12-31) */
+  function src(v){return /^[A-Za-z0-9_-]{11}$/.test(v||'')?'https://i.ytimg.com/vi/'+v+'/mqdefault.jpg':/^\/media\/artists\/[a-z0-9-]+\.jpg$/.test(v||'')?v:''}
   /* picked by eye for a card with no bill yet: an artist's own video of his set there */
   var EVPICK={'ev-proper-nye':'VwaxGSHauYQ'};
   var page=null;
@@ -81,13 +82,13 @@
     [].forEach.call(list.querySelectorAll('.tour:not(.pic)'),function(r){
       var a=r.querySelector('.a'),id=a?page[slug(a.textContent)]:'';
       r.classList.add('pic');
-      if(!ok(id)){r.classList.add('nm');return}
+      if(!src(id)){r.classList.add('nm');return}
       var im=new Image();
       im.className='bg';im.alt='';im.loading='lazy';im.decoding='async';
       function back(){if(im.parentNode)im.parentNode.removeChild(im);r.classList.add('nm')}
       im.onerror=back;
       im.onload=function(){if(im.naturalWidth<=120)back()};
-      im.src=YT+id+'/mqdefault.jpg';
+      im.src=src(id);
       r.insertBefore(im,r.firstChild);
     });
   }
@@ -97,7 +98,7 @@
       var links=c.querySelectorAll('a[href^="/artists/"]'),id=EVPICK[c.id]||'';
       for(var i=0;i<links.length&&!id;i++){
         var s=(links[i].getAttribute('href')||'').replace(/^\/artists\//,'').replace(/[?#].*$/,'');
-        if(ok(page[s]))id=page[s];
+        if(src(page[s]))id=page[s];
       }
       if(!id)return;
       var box=document.createElement('span'),im=new Image();
@@ -106,7 +107,7 @@
       function back(){c.classList.remove('pic');if(box.parentNode)box.parentNode.removeChild(box)}
       im.onerror=back;
       im.onload=function(){if(im.naturalWidth<=120)back()};
-      im.src=YT+id+'/mqdefault.jpg';
+      im.src=src(id);
       box.appendChild(im);c.classList.add('pic');c.insertBefore(box,c.firstChild);
     });
   }

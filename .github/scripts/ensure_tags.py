@@ -41,20 +41,20 @@ T = {
     # the tracklists hub as picture cards (2026-12-16): each set row shows its video still
     'hub_art_js': '<script src="/gmx-hub-art.js?v=4" defer></script>',
     # the artists list with faces (2026-12-16): a still from each artist's own page in the row's disc
-    'artists_art_js': '<script src="/gmx-artists-art.js?v=1" defer></script>',
+    'artists_art_js': '<script src="/gmx-artists-art.js?v=2" defer></script>',
     # the labels list with pictures (2026-12-16): stills of each label's roster behind its row
-    'labels_art_js': '<script src="/gmx-labels-art.js?v=1" defer></script>',
-    'label_art_js': '<script src="/gmx-label-art.js?v=1" defer></script>',
+    'labels_art_js': '<script src="/gmx-labels-art.js?v=2" defer></script>',
+    'label_art_js': '<script src="/gmx-label-art.js?v=2" defer></script>',
     'chart_art_js': '<script src="/gmx-chart-art.js?v=1" defer></script>',
-    'page_art_js': '<script src="/gmx-page-art.js?v=2" defer></script>',
+    'page_art_js': '<script src="/gmx-page-art.js?v=3" defer></script>',
     # the denver venues with pictures (2026-12-16): a still from each room on top of its card
-    'venues_art_js': '<script src="/gmx-venues-art.js?v=2" defer></script>',
+    'venues_art_js': '<script src="/gmx-venues-art.js?v=3" defer></script>',
     # the name reels on the home page (2026-10-14)
     'reel_js': '<script src="/gmx-reel.js?v=1" defer></script>',
     # the artist profile tabs layout (2026-11-10, direction B): artist pages only. the js loads right after the player
     # and before motion, so the player's stages exist and motion measures the reorganised page
-    'artist_css': '<link rel="stylesheet" href="/gmx-artist.css?v=6">',
-    'artist_js': '<script src="/gmx-artist.js?v=4" defer></script>',
+    'artist_css': '<link rel="stylesheet" href="/gmx-artist.css?v=7">',
+    'artist_js': '<script src="/gmx-artist.js?v=5" defer></script>',
 }
 
 # an older or repeated copy of a tagged shared tag (2026-11-05): a page the laptop wrote with last month's ?v=
