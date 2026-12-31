@@ -107,7 +107,7 @@ def profile_stills(folder='artists'):
     return out
 
 
-PHOTO_BLOCK = re.compile(r'\n?<!-- photo:start -->.*?<!-- photo:end -->', re.S)
+PHOTO_BLOCK = re.compile(r'(?:\r?\n)?<!-- photo:start -->.*?<!-- photo:end -->', re.S)
 H1 = re.compile(r'<h1 class="aname">(.*?)</h1>', re.S)
 
 
@@ -127,7 +127,7 @@ def photo_blocks(profiles, folder='artists'):
             h1 = H1.search(src)
         if h1:
             name = re.sub(r'<[^>]+>', '', h1.group(1)).strip().replace('"', '&quot;')
-            src = src[:h1.end()] + '\n<!-- photo:start --><img class="aphoto" src="%s" alt="%s" width="320" height="320" decoding="async"><!-- photo:end -->' % (photo, name) + src[h1.end():]
+            src = src[:h1.end()] + ('\r\n' if '\r\n' in src else '\n') + '<!-- photo:start --><img class="aphoto" src="%s" alt="%s" width="320" height="320" decoding="async"><!-- photo:end -->' % (photo, name) + src[h1.end():]
         if src != old:
             with open(path, 'w', encoding='utf-8', newline='') as f:
                 f.write(src)
