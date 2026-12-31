@@ -499,6 +499,8 @@ words:{
 'know it? name it':'¿la conoces? ponle nombre',
 'send the name':'mandar el nombre',
 'the title came in with the clip. not confirmed.':'el título llegó con el clip. sin confirmar.',
+'the title came in with a clip that still waits for review. not confirmed.':'el título llegó con un clip que todavía espera revisión. sin confirmar.',
+'an unnamed clip that still waits for review':'un clip sin nombre que todavía espera revisión',
 'in our library. the title came in with the clip, not a name yet':'en nuestra biblioteca. el título llegó con el clip, todavía no es un nombre',
 'our tracklists list a record with this title by':'en nuestros tracklists hay un track con este título de',
 'it showed as':'apareció como',

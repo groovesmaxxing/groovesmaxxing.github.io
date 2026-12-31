@@ -13,8 +13,8 @@ import glob, json, os, re, sys
 from datetime import date
 
 urls = ['/', '/scan', '/more', '/search', '/sets', '/artists', '/events', '/radio', '/crate', '/upcoming', '/open-ids', '/tracklists/',
-        '/gmx-nav.js?v=62', '/gmx-lang.js?v=33', '/gmx-nav.css?v=22', '/gmx-sheet.js?v=5', '/gmx-sheet.css?v=4','/gmx-player.js?v=1', '/gmx-player.css?v=3', '/gmx-motion.js?v=4', '/gmx-motion.css?v=3',
-        '/gmx-refresh.js?v=1', '/gmx-scan.js?v=15', '/gmx-clips.js', '/gmx-sets.js?v=2', '/gmx-follow.js?v=2', '/gmx-crate.js?v=1', '/gmx-upcoming.js?v=6','/gmx-profile.css?v=5', '/gmx-label.css?v=3',
+        '/gmx-nav.js?v=63', '/gmx-lang.js?v=34', '/gmx-nav.css?v=22', '/gmx-sheet.js?v=5', '/gmx-sheet.css?v=4','/gmx-player.js?v=1', '/gmx-player.css?v=3', '/gmx-motion.js?v=4', '/gmx-motion.css?v=3',
+        '/gmx-refresh.js?v=1', '/gmx-scan.js?v=16', '/gmx-clips.js', '/gmx-sets.js?v=2', '/gmx-follow.js?v=2', '/gmx-crate.js?v=1', '/gmx-upcoming.js?v=6','/gmx-profile.css?v=5', '/gmx-label.css?v=3',
         '/gmx-capture-worklet.js', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/favicon.svg',
         '/sets-index.json', '/set-tags.json', '/search-index.json', '/artists-index.json', '/radar-denver.json', '/names-index.json', '/related-index.json', '/gmx-related.js?v=3', '/tracks-index.json', '/open-ids.json']
 urls += ['/upcoming.json', '/gmx-nextup.js?v=1']   # the home page's next up band (ui build 3)
@@ -29,7 +29,7 @@ urls += ['/gmx-home.js?v=6']   # the home page script (home v2, 2026-12-10)
 urls += ['/gmx-hub-art.js?v=4', '/tracklist-art.json', '/gmx-artists-art.js?v=2', '/gmx-labels-art.js?v=2', '/gmx-label-art.js?v=2', '/gmx-chart-art.js?v=1', '/gmx-page-art.js?v=3', '/gmx-venues-art.js?v=3', '/gmx-logos.js?v=1']   # the tracklists hub picture cards and the stills map (2026-12-16)
 # what the precached pages load that was missing (web review 2026-11-09): the events radar's tour list, the
 # october overlay on the home page, the spanish words for a visitor who picked es
-urls += ['/radar-events.json', '/gmx-spooky.js?v=6', '/gmx-lang-es.js?v=33']
+urls += ['/radar-events.json', '/gmx-spooky.js?v=6', '/gmx-lang-es.js?v=34']
 # the hubs the tracklist footer links, the friday list, the newsletter and its two newest issues
 urls += ['/labels', '/interviews', '/picks', '/friday', '/calendar', '/badges', '/newsletter', '/gmx-hubs.js?v=1']
 urls += ['/' + f.replace(os.sep, '/')[:-5] for f in sorted(glob.glob('newsletter/fgf-*.html'))[-2:]]

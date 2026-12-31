@@ -1091,9 +1091,12 @@ function resultCard(cur){
     /* the tracklist already named the row at this spot: a guess under the bar that names something else
        folds away under its own line, the tracklist leads (G-MO, 2026-10-13). one that agrees shows as before */
     var other=!!placed&&!guessMatchesRow(g,cur.in_set.row);
+    /* 2026-12-31: a clip that nobody has reviewed yet is no library entry, and the card says so. without
+       still_waits the lines read as before */
+    var waits=cand.still_waits===true;
     out+=placed||'<p class="kw"><b>no match</b></p><h2>nothing we\'re sure of.</h2><div class="row"><button class="btn red" data-act="listen">listen again</button></div><p class="note">best on a drop or a vocal.</p>';
     out+=inSetRows(cur);
-    out+=(other?'<details class="guess"><summary class="kw">the catalog heard something else</summary>':'<div class="guess"><p class="kw">closest guess</p>')+'<p class="nm">'+(g?esc(g.artist)+(g.artist&&g.title?' - ':'')+esc(g.title):'an unnamed library entry')+'</p>'+(cand.title_from==='upload'&&g&&g.title?'<p class="pc">the title came in with the clip. not confirmed.</p>':'')+'<p class="pc">'+sureLine(cand)+'</p><div id="hear"></div>';
+    out+=(other?'<details class="guess"><summary class="kw">the catalog heard something else</summary>':'<div class="guess"><p class="kw">closest guess</p>')+'<p class="nm">'+(g?esc(g.artist)+(g.artist&&g.title?' - ':'')+esc(g.title):(waits?'an unnamed clip that still waits for review':'an unnamed library entry'))+'</p>'+(cand.title_from==='upload'&&g&&g.title?'<p class="pc">'+(waits?'the title came in with a clip that still waits for review. not confirmed.':'the title came in with the clip. not confirmed.')+'</p>':'')+'<p class="pc">'+sureLine(cand)+'</p><div id="hear"></div>';
     out+=answerRow('guess',cand)+(other?'</details>':'</div>');
     out+=correctionForm();
     out+=followRow(cand);
