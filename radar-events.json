@@ -1,89 +1,8 @@
 {
-"generated": "2026-12-30T17:10:47+00:00",
+"generated": "2026-12-31T17:19:46+00:00",
 "artist_count": 705,
-"artists_with_events": 116,
+"artists_with_events": 113,
 "events": [
-{
-"date": "2026-12-30",
-"event": "Beltran (18 and Over with Valid Government ID)",
-"venue": "Radius - Chicago",
-"city": "Chicago",
-"region": "IL",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkACo",
-"artist": "Beltran"
-},
-{
-"date": "2026-12-30",
-"event": "Josh Baker (18 and Over)",
-"venue": "SILO",
-"city": "Dallas",
-"region": "TX",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAYft",
-"artist": "Josh Baker"
-},
-{
-"date": "2026-12-30",
-"event": "Mindchatter (DJ Set)",
-"venue": "Outset",
-"city": "Chicago",
-"region": "IL",
-"url": "https://www.ticketmaster.com/mindchatter-dj-set-chicago-illinois-12-30-2026/event/040065667B152CFF",
-"artist": "Mindchatter"
-},
-{
-"date": "2026-12-30",
-"event": "Odd Mob",
-"venue": "History Toronto",
-"city": "Toronto",
-"region": "ON",
-"url": "https://www.ticketmaster.ca/odd-mob-toronto-ontario-12-30-2026/event/10006545AA1E976C",
-"artist": "Odd Mob"
-},
-{
-"date": "2026-12-30",
-"event": "Odd Mob | The Official Afterparty | 4AM LICENSE",
-"venue": "CODA",
-"city": "Toronto",
-"region": "ON",
-"url": "https://www.ticketweb.ca/event/odd-mob-the-official-coda-tickets/14402294",
-"artist": "Odd Mob"
-},
-{
-"date": "2026-12-30",
-"event": "Eternal NYE",
-"venue": "Orlando Amphitheater at the Central Florida Fair",
-"city": "Orlando",
-"region": "FL",
-"url": "https://on.fgtix.com/trk/zUfcc",
-"artist": "RL Grime"
-},
-{
-"date": "2026-12-30",
-"event": "NYE on the Hill 2026",
-"venue": "The Farm",
-"city": "Kernot",
-"region": "VIC",
-"url": "https://www.moshtix.com.au/v2/event/nye-on-the-hill-2026/195738",
-"artist": "Torren Foot"
-},
-{
-"date": "2026-12-30",
-"event": "Vandelux DJ Set",
-"venue": "The Grand (Boston)",
-"city": "Boston",
-"region": "MA",
-"url": "https://www.ticketmaster.com/vandelux-dj-set-boston-massachusetts-12-30-2026/event/0100657194908493",
-"artist": "Vandelux"
-},
-{
-"date": "2026-12-30",
-"event": "it's murph (NYW)",
-"venue": "Echostage",
-"city": "Washington",
-"region": "DC",
-"url": "https://www.ticketmaster.com/its-murph-nyw-washington-district-of-columbia-12-30-2026/event/150065378FD3449D",
-"artist": "it's murph"
-},
 {
 "date": "2026-12-31",
 "event": "Insomniac Countdown",
@@ -137,15 +56,6 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/new-years-eve-defected-glitterbox-manchester-31-12-2026/event/350064EEEAB1ECCE",
 "artist": "Eats Everything"
-},
-{
-"date": "2026-12-31",
-"event": "New Year's At The Bowl",
-"venue": "Arts Centre Melbourne, Sidney Myer Music Bowl",
-"city": "Linlithgow Ave",
-"region": "VIC",
-"url": "https://www.moshtix.com.au/v2/event/new-year-s-at-the-bowl/199647",
-"artist": "Flight Facilities"
 },
 {
 "date": "2026-12-31",
@@ -236,15 +146,6 @@
 "region": "GB",
 "url": "https://www.ticketmaster.co.uk/new-years-eve-defected-glitterbox-manchester-31-12-2026/event/350064EEEAB1ECCE",
 "artist": "Oden & Fatzo"
-},
-{
-"date": "2026-12-31",
-"event": "PAWSA | NEW YEAR’S EVE — PACHA ICONS",
-"venue": "FIVE Luxe JBR",
-"city": "Dubai",
-"region": "AE",
-"url": "https://www.ticketmaster.ae/event/pawsa-%7C-new-years-eve--pacha-icons-tickets/1967242251",
-"artist": "PAWSA"
 },
 {
 "date": "2026-12-31",
