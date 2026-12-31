@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-30T17:57:58Z",
- "pages": 1381,
+ "generated": "2026-12-31T18:05:36Z",
+ "pages": 1383,
  "links": {
-  "checkable": 21380,
+  "checkable": 21430,
   "by_kind": {
-   "other": 11207,
-   "spotify": 7070,
-   "soundcloud": 1705,
-   "youtube": 1398
+   "other": 11225,
+   "spotify": 7097,
+   "soundcloud": 1709,
+   "youtube": 1399
   },
-  "checked_within_recheck": 6995,
+  "checked_within_recheck": 7695,
   "asked_this_run": 700,
-  "unknown": 11246,
+  "unknown": 11656,
   "budget": 700,
   "recheck_days": 10
  },
@@ -1759,22 +1759,6 @@
    "first_seen": "2026-11-06T17:39:48Z"
   },
   {
-   "url": "https://soundcloud.com/maccabihouse/rock-it-editt",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "Lipps Inc. - Rock it (Michael & CL1CK Maccabi Edit) by Maccabi House",
-   "pages": [
-    "/artists/michael-me",
-    "/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
-    "/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026",
-    "/upcoming"
-   ],
-   "page_count": 4,
-   "checked": "2026-12-23T17:31:32Z",
-   "first_seen": "2026-12-30T17:57:58Z"
-  },
-  {
    "url": "https://soundcloud.com/maccabihouse/what-is-luv",
    "kind": "soundcloud",
    "code": 200,
@@ -2954,6 +2938,21 @@
    "first_seen": "2026-12-28T21:05:38Z"
   },
   {
+   "url": "https://open.spotify.com/track/5j1hHCiEJi3V7IXWA2xg68",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Profill - Extended",
+   "pages": [
+    "/tracklists/dansyn-the-terrace-club-space-miami-2026",
+    "/tracklists/yuvee-anjunadeep-explorations-2026",
+    "/tracklists/yuvee-boiler-six-dead-sea-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-31T18:05:36Z",
+   "first_seen": "2026-12-31T18:05:36Z"
+  },
+  {
    "url": "https://open.spotify.com/track/5nNmj1cLH3r4aA4XDJ2bgY",
    "kind": "spotify",
    "code": 200,
@@ -3344,6 +3343,36 @@
    "first_seen": "2026-12-28T21:05:38Z"
   },
   {
+   "url": "https://open.spotify.com/track/7vUK3xMzgfLMO4bdGenXNu",
+   "kind": "spotify",
+   "code": 200,
+   "note": "page says: listen on spotify",
+   "title": "Been a Long Time",
+   "pages": [
+    "/tracklists/vintage-culture-affairs-pacha-new-york-2026",
+    "/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set",
+    "/tracklists/vintage-culture-warung-beach-club-closing-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-31T18:05:36Z",
+   "first_seen": "2026-12-31T18:05:36Z"
+  },
+  {
+   "url": "https://soundcloud.com/adamten/beat-goes-on-extended-mix",
+   "kind": "soundcloud",
+   "code": 200,
+   "note": "page says: listen on soundcloud",
+   "title": "Beat Goes On (Extended Mix) by Adam Ten",
+   "pages": [
+    "/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026",
+    "/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026",
+    "/tracklists/yuvee-anjunadeep-explorations-2026"
+   ],
+   "page_count": 3,
+   "checked": "2026-12-12T03:40:44Z",
+   "first_seen": "2026-12-31T18:05:36Z"
+  },
+  {
    "url": "https://soundcloud.com/adriatique/back-to-life",
    "kind": "soundcloud",
    "code": 200,
@@ -3387,38 +3416,8 @@
    "page_count": 3,
    "checked": "2026-12-14T02:10:08Z",
    "first_seen": "2026-10-31T15:51:03Z"
-  },
-  {
-   "url": "https://soundcloud.com/ayybo/rizz-2",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "RIZZ by AYYBO",
-   "pages": [
-    "/tracklists/ayybo-crssd-festival-fall-san-diego-2026",
-    "/tracklists/ayybo-knockdown-center-nyc-2026",
-    "/tracklists/ayybo-lollapalooza-chicago-2026"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-14T02:10:08Z",
-   "first_seen": "2026-10-31T15:51:03Z"
-  },
-  {
-   "url": "https://soundcloud.com/bibi-87/michael-bibi-kinahau-ft-audiobullys-different-side",
-   "kind": "soundcloud",
-   "code": 200,
-   "note": "page says: listen on soundcloud",
-   "title": "Michael Bibi, Kinahau Ft AudioBully's - Different Side by MichaelBibi",
-   "pages": [
-    "/tracklists/michael-bibi-circoloco-amsterdam-ndsm-werf-2026",
-    "/tracklists/michael-bibi-nyc-block-party-brooklyn-navy-yard-2025",
-    "/tracklists/michael-bibi-one-life-london-2024"
-   ],
-   "page_count": 3,
-   "checked": "2026-12-20T15:47:56Z",
-   "first_seen": "2026-11-30T23:38:44Z"
   }
  ],
  "anchors_broken": [],
- "summary": "13 broken, 5 moved, 3291 read differently, 0 broken anchors, 6995 of 21380 links checked in the last 10 days"
+ "summary": "13 broken, 5 moved, 3341 read differently, 0 broken anchors, 7695 of 21430 links checked in the last 10 days"
 }
