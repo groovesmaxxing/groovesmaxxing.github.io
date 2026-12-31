@@ -1,94 +1,94 @@
 {
- "generated": "2026-12-31T10:36:28Z",
+ "generated": "2026-12-31T18:10:07Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 138,
+   "ms": 304,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 152,
+   "ms": 145,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 100,
+   "ms": 115,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 66,
+   "ms": 209,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 86,
+   "ms": 135,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 181,
+   "ms": 193,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 152,
+   "ms": 158,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 179,
+   "ms": 160,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 227,
+   "ms": 134,
    "state": "ok",
    "note": "generated 2026-12-31"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 183,
+   "ms": 116,
    "state": "ok",
    "note": "generated 2026-12-31"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 86,
+   "ms": 191,
    "state": "ok",
-   "note": "generated 2026-12-30T17:10:47"
+   "note": "generated 2026-12-31T17:19:46"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 146,
+   "ms": 161,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 68,
+   "ms": 91,
    "state": "ok",
    "note": null
   }
@@ -96,7 +96,7 @@
  "recognizer": {
   "state": "up",
   "code": 200,
-  "ms": 760,
+  "ms": 745,
   "health": {
    "status": "ok",
    "version": "0.1.2",
@@ -104,11 +104,8 @@
   }
  },
  "workflows": {
-  "state": "failed",
-  "failed": [
-   "site check",
-   "site data"
-  ],
+  "state": "ok",
+  "failed": [],
   "runs": [
    {
     "name": "events radar sweep",
@@ -116,8 +113,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-30T17:11:22Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52798323232",
+    "at": "2026-12-31T17:20:20Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53006771665",
     "state": "ok"
    },
    {
@@ -136,8 +133,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-30T17:58:15Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52807759528",
+    "at": "2026-12-31T18:06:08Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53013777814",
     "state": "ok"
    },
    {
@@ -146,8 +143,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2026-12-31T03:29:33Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52894035877",
+    "at": "2026-12-31T17:21:24Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53007301481",
     "state": "ok"
    },
    {
@@ -156,29 +153,29 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2026-12-31T03:52:04Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52896897898",
+    "at": "2026-12-31T11:57:07Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52960243876",
     "state": "ok"
    },
    {
     "name": "site check",
     "status": "completed",
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-31T03:29:29Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52893817580",
-    "state": "failed"
+    "at": "2026-12-31T14:01:57Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52977462771",
+    "state": "ok"
    },
    {
     "name": "site data",
     "status": "completed",
-    "conclusion": "failure",
+    "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2026-12-31T03:29:55Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52893817648",
-    "state": "failed"
+    "at": "2026-12-31T14:02:29Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/52977462970",
+    "state": "ok"
    }
   ]
  },
@@ -193,7 +190,7 @@
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2026-12-30, 1 days old"
+    "text": "dropping soon says when it was last refreshed: 2026-12-31, 0 days old"
    },
    {
     "state": "ok",
@@ -203,12 +200,12 @@
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2026-12-30, 1 days old"
+    "text": "the events radar data is refreshed nightly: 2026-12-31, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2026-12-30, 1 days old"
+    "text": "the denver radar data is refreshed nightly: 2026-12-31, 0 days old"
    },
    {
     "state": "ok",
@@ -242,6 +239,6 @@
    }
   ]
  },
- "state": "wrong",
- "summary": "recognizer up; failed workflows: site check, site data"
+ "state": "ok",
+ "summary": "recognizer up"
 }
