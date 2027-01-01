@@ -501,6 +501,8 @@ words:{
 'the title came in with the clip. not confirmed.':'el título llegó con el clip. sin confirmar.',
 'the title came in with a clip that still waits for review. not confirmed.':'el título llegó con un clip que todavía espera revisión. sin confirmar.',
 'an unnamed clip that still waits for review':'un clip sin nombre que todavía espera revisión',
+'an unnamed library entry':'un track sin nombre de nuestra biblioteca',
+'unnamed library entry':'track sin nombre de nuestra biblioteca',
 'in our library. the title came in with the clip, not a name yet':'en nuestra biblioteca. el título llegó con el clip, todavía no es un nombre',
 'our tracklists list a record with this title by':'en nuestros tracklists hay un track con este título de',
 'it showed as':'apareció como',
@@ -1141,6 +1143,10 @@ scoped:[
 'groovesmaxxing support map':'mapa de apoyo de groovesmaxxing','our own tracklists only':'solo nuestros propios tracklists'}]
 ],
 rules:[
+/* the scan card's confidence line (2026-12-31): the recognizer writes the percent into the sentence */
+['our best guess, (\\d+)%\\. not it\\? tell us below','nuestra mejor suposición, $1%. ¿no es esa? dinos abajo'],
+['our best guess, (\\d+)%','nuestra mejor suposición, $1%'],
+['very likely, (\\d+)%','casi seguro, $1%'],
 /* the studio (2026-12-07): the looks count and the tag rate refusal gmx-studio.js writes, the sample cover tiles' aria-labels */
 ['looks picked: (\\d+) \\(they ride along with your request\\)','estilos elegidos: $1 (se van con tu solicitud)'],
 ['the tag rate doesn\'t apply to (the newsletter spot|the support report|the leak watch), untick it\\.','el descuento por tag no aplica para ~1, desmárcalo.'],
