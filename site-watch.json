@@ -1,107 +1,103 @@
 {
- "generated": "2027-01-01T21:48:35Z",
+ "generated": "2027-01-02T02:38:10Z",
  "site": [
   {
    "path": "/",
    "code": 200,
-   "ms": 129,
+   "ms": 144,
    "state": "ok",
    "note": null
   },
   {
    "path": "/about",
    "code": 200,
-   "ms": 76,
+   "ms": 125,
    "state": "ok",
    "note": null
   },
   {
    "path": "/playlists",
    "code": 200,
-   "ms": 123,
+   "ms": 128,
    "state": "ok",
    "note": null
   },
   {
    "path": "/scan",
    "code": 200,
-   "ms": 182,
+   "ms": 96,
    "state": "ok",
    "note": null
   },
   {
    "path": "/gmx-config.json",
    "code": 200,
-   "ms": 91,
+   "ms": 96,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sets",
    "code": 200,
-   "ms": 139,
+   "ms": 229,
    "state": "ok",
    "note": null
   },
   {
    "path": "/artists",
    "code": 200,
-   "ms": 131,
+   "ms": 208,
    "state": "ok",
    "note": null
   },
   {
    "path": "/tracklists/",
    "code": 200,
-   "ms": 95,
+   "ms": 168,
    "state": "ok",
    "note": null
   },
   {
    "path": "/search-index.json",
    "code": 200,
-   "ms": 137,
+   "ms": 272,
    "state": "ok",
-   "note": "generated 2027-01-01"
+   "note": "generated 2027-01-02"
   },
   {
    "path": "/upcoming.json",
    "code": 200,
-   "ms": 155,
+   "ms": 159,
    "state": "ok",
-   "note": "generated 2027-01-01"
+   "note": "generated 2027-01-02"
   },
   {
    "path": "/radar-events.json",
    "code": 200,
-   "ms": 116,
+   "ms": 127,
    "state": "ok",
    "note": "generated 2027-01-01T17:34:13"
   },
   {
    "path": "/sitemap.xml",
    "code": 200,
-   "ms": 265,
+   "ms": 238,
    "state": "ok",
    "note": null
   },
   {
    "path": "/sw.js",
    "code": 200,
-   "ms": 83,
+   "ms": 55,
    "state": "ok",
    "note": null
   }
  ],
  "recognizer": {
-  "state": "up",
-  "code": 200,
-  "ms": 892,
-  "health": {
-   "status": "ok",
-   "version": "0.1.2",
-   "mail": true
-  }
+  "state": "down",
+  "code": 0,
+  "ms": 79,
+  "note": "no answer: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of "
  },
  "workflows": {
   "state": "ok",
@@ -143,8 +139,8 @@
     "conclusion": "success",
     "event": "dynamic",
     "branch": "main",
-    "at": "2027-01-01T20:40:05Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53196384854",
+    "at": "2027-01-02T00:59:31Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53226307635",
     "state": "ok"
    },
    {
@@ -153,8 +149,8 @@
     "conclusion": "success",
     "event": "schedule",
     "branch": "main",
-    "at": "2027-01-01T16:29:28Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53166099124",
+    "at": "2027-01-01T22:26:20Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53209161064",
     "state": "ok"
    },
    {
@@ -163,8 +159,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2027-01-01T20:40:34Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53196251160",
+    "at": "2027-01-02T01:00:24Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53226187864",
     "state": "ok"
    },
    {
@@ -173,8 +169,8 @@
     "conclusion": "success",
     "event": "push",
     "branch": "main",
-    "at": "2027-01-01T20:40:26Z",
-    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53196251072",
+    "at": "2027-01-02T01:00:23Z",
+    "url": "https://github.com/groovesmaxxing/groovesmaxxing.github.io/actions/runs/53226187887",
     "state": "ok"
    }
   ]
@@ -185,52 +181,52 @@
    {
     "state": "ok",
     "id": "F-18",
-    "text": "friday.html carries the newest week: 2026-12-25, 7 days old"
+    "text": "friday.html carries the newest week: 2026-12-25, 8 days old"
    },
    {
     "state": "ok",
     "id": "F-21",
-    "text": "dropping soon says when it was last refreshed: 2027-01-01, 0 days old"
+    "text": "dropping soon says when it was last refreshed: 2027-01-01, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-24",
-    "text": "the newsletter hub carries the newest issue: 2026-12-25, 7 days old"
+    "text": "the newsletter hub carries the newest issue: 2026-12-25, 8 days old"
    },
    {
     "state": "ok",
     "id": "F-30",
-    "text": "the events radar data is refreshed nightly: 2027-01-01, 0 days old"
+    "text": "the events radar data is refreshed nightly: 2027-01-01, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-31",
-    "text": "the denver radar data is refreshed nightly: 2027-01-01, 0 days old"
+    "text": "the denver radar data is refreshed nightly: 2027-01-01, 1 days old"
    },
    {
     "state": "ok",
     "id": "F-32",
-    "text": "the tracks index was rebuilt after the newest tracklist: 2027-01-01, 0 days old"
+    "text": "the tracks index was rebuilt after the newest tracklist: 2027-01-02, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-33",
-    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2027-01-01, 0 days old"
+    "text": "upcoming.json (the home page's next up band) was rebuilt after the newest dropping soon render: 2027-01-02, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-34",
-    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2027-01-01, 0 days old"
+    "text": "search-index.json (site search and the quick search sheet) is fresh and not emptied: 2027-01-02, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-35",
-    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2027-01-01, 0 days old"
+    "text": "open-ids.json (the open IDs board) is fresh and not emptied: 2027-01-02, 0 days old"
    },
    {
     "state": "ok",
     "id": "F-42",
-    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-29, 3 days old"
+    "text": "moods-index.json (the mood picker) was rebuilt from the lane dumps. moodindex.py runs on the laptop, nothing schedules it yet: 2026-12-29, 4 days old"
    },
    {
     "state": "ok",
@@ -239,6 +235,6 @@
    }
   ]
  },
- "state": "ok",
- "summary": "recognizer up"
+ "state": "down",
+ "summary": "recognizer down"
 }
