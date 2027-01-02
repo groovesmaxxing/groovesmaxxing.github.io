@@ -295,7 +295,7 @@ def check_sitemap(page_list, redirects):
         if not t or not os.path.exists(t):
             fail("sitemap.xml", "url has no file: %s" % u)
         # a listed url must be indexable: a noindex page or a refresh stub in the sitemap is a mixed signal (seo p2-9)
-        elif re.search(r'<meta name="robots" content="[^"]*noindex|http-equiv="refresh"', open(t, encoding="utf-8").read(), re.I):
+        elif re.search(r'<meta name="(?:robots|googlebot)" content="[^"]*noindex|http-equiv="refresh"', open(t, encoding="utf-8").read(), re.I):
             fail("sitemap.xml", "url is noindex or a redirect stub, drop it from the sitemap: %s" % u)
     for f in page_list:
         if "/" in f and not f.startswith(("artists/", "labels/", "tracklists/", "newsletter/")):

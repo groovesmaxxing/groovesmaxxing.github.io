@@ -20,6 +20,7 @@ python3 .github/scripts/build_reels.py
 python3 .github/scripts/ensure_tags.py
 python3 .github/scripts/copy_pass.py
 python3 .github/scripts/sync_counts.py
+python3 .github/scripts/index_hold.py   # unchecked copied tracklists wait out of google. before sitemap_lastmod.py
 python3 .github/scripts/sitemap_lastmod.py
 python3 .github/scripts/crosslink_audit.py
 # share cards (only the pages whose name or subtitle changed). playwright is installed by the workflow step before.
