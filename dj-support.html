@@ -10,14 +10,14 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
 <meta name="apple-mobile-web-app-title" content="groovesMAXX">
 <meta name="theme-color" content="#0B0B0D">
-<title>gaining dj support · groovesMAXXING</title>
-<meta name="description" content="tracks we watch that more djs picked up this week, by the number of different djs playing them in published sets. rounded on purpose, credited to songstats.">
+<title>dj support · groovesMAXXING</title>
+<meta name="description" content="the tracks played by the most different djs, counted from the tracklists on groovesmaxxing. tap a dj to open the set.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta property="og:title" content="gaining dj support · groovesMAXXING">
-<meta property="og:description" content="tracks we watch that more djs picked up this week, by the number of different djs playing them in published sets. rounded on purpose, credited to songstats.">
+<meta property="og:title" content="dj support · groovesMAXXING">
+<meta property="og:description" content="the tracks played by the most different djs, counted from the tracklists on groovesmaxxing. tap a dj to open the set.">
 <meta property="og:image" content="https://groovesmaxxing.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://groovesmaxxing.com/dj-support">
@@ -56,11 +56,12 @@
   .where a:hover{color:var(--racing);border-color:var(--racing)}
   .pills{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 100%}
   .pill{font-family:'Space Mono',monospace;font-size:.72rem;letter-spacing:.06em;color:var(--day);border:1px solid rgba(242,242,239,.34);background:rgba(242,242,239,.05);border-radius:999px;padding:5px 12px}
-  .pill.up{color:var(--racing);border-color:rgba(255,28,2,.42);background:transparent}
   .ev a.go{font-family:'Space Mono',monospace;font-size:12.5px;color:var(--racing);text-decoration:none;white-space:nowrap}
   .ev a.go:hover{text-decoration:underline}
-  .pills a.via{font-family:'Space Mono',monospace;font-size:.68rem;letter-spacing:.04em;color:var(--steel);text-decoration:none;align-self:center;margin-left:4px}
-  .pills a.via:hover{color:var(--racing)}
+  .legend b{color:var(--day);font-weight:600}
+  .djs{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 100%}
+  .djs a.dj{font-size:.8rem;line-height:1.3;color:#c9c9c4;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+  .djs a.dj:hover{color:var(--racing);border-color:var(--racing)}
   .empty{color:var(--steel);font-size:14px;margin-bottom:12px}
   .fix{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:36px;font-size:14px}
   .fix a{color:var(--racing);text-decoration:none}
@@ -84,85 +85,410 @@
 <body>
 <div class="wrap">
   <a class="back" href="/">← groovesmaxxing</a>
-  <div class="kicker">dj support · weekly</div>
-  <h1>gaining <span>dj support</span></h1>
-  <p class="sub">tracks we watch that more djs picked up this week, by the number of different djs playing them in published sets. the tracks below moved up a tier this week.</p>
-  <div class="legend">158 tracks watched · numbers as of 1 jan 2027 · data <a href="https://songstats.com/" target="_blank" rel="noopener">via songstats</a></div>
+  <div class="kicker">counted from the tracklists</div>
+  <h1><span>dj support</span></h1>
+  <p class="sub">the tracks played by the most different djs, counted from the tracklists on this site. tap a dj to open the set.</p>
+  <div class="legend"><b class="n-tracks">96</b> tracks played by 3 or more djs · counted from <b class="n-sets">273</b> tracklists</div>
 
+<!-- support:start -->
   <div class="ev hot">
     <div class="rank">01</div>
-    <h3>So Fly (feat. Riton) <small><a href="/artists/ruze">RUZE</a>, Kid Enigma, Riton</small></h3>
-    <div class="where">Ministry of Sound Recordings</div>
-    <a class="go" href="https://open.spotify.com/track/6IQ6Ybxf0hzzcmGpmfhDS7" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 75+ dj sets</span><span class="pill up">up from 50+</span><a class="via" href="https://songstats.com/track/mywlc957" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Stay <small><a href="/artists/bipolar-sunshine">Bipolar Sunshine</a>, <a href="/artists/nariman">Nariman</a> &amp; Hardt Antoine</small></h3>
+    <div class="where">VOD</div>
+    <a class="go" href="https://open.spotify.com/track/6LpbTB4QYX68oKwO0PCTWd" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 9 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ajna-b2b-samm-voodoo-village-2026">Ajna</a><a class="dj" href="/tracklists/gudfella-terms-conditions-hacienda-viborillas-queretaro-2026">GUDFELLA</a><a class="dj" href="/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026">Mahmut Orhan</a><a class="dj" href="/tracklists/me-vs-rampa-circoloco-dc-10-ibiza-2026">&amp;ME</a><a class="dj" href="/tracklists/millero-maccabi-house-cdmx-hacienda-de-mexico-2026">Millero</a><a class="dj" href="/tracklists/me-vs-rampa-circoloco-dc-10-ibiza-2026">Rampa</a><a class="dj" href="/tracklists/ajna-b2b-samm-voodoo-village-2026">Samm</a><a class="dj" href="/tracklists/tom-collins-pink-mammoth-burning-man-2026">Tom &amp; Collins</a><a class="dj" href="/tracklists/vintage-culture-affairs-158">Vintage Culture</a></div>
   </div>
   <div class="ev hot">
     <div class="rank">02</div>
-    <h3>2026 Girls <small><a href="/artists/volkoder">Volkoder</a></small></h3>
-    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
-    <a class="go" href="https://open.spotify.com/track/1RNhur7TI1mZsOMJFvJcFr" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 50+ dj sets</span><span class="pill up">up from 40+</span><a class="via" href="https://songstats.com/track/ahrydvcg" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Banger <small><a href="/artists/dedro">DEDRO</a></small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://soundcloud.com/noah-demauro/banger-extended-mix" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 8 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026">Adam Ten</a><a class="dj" href="/tracklists/dansyn-the-terrace-club-space-miami-2026">Dansyn</a><a class="dj" href="/tracklists/gudfella-the-concourse-project-austin-2026">GUDFELLA</a><a class="dj" href="/tracklists/jackie-it-messy-sessions-x-norish-fm">Jackie (IT)</a><a class="dj" href="/tracklists/max-styler-portola-music-festival-2026">Max Styler</a><a class="dj" href="/tracklists/no-static-experts-only-festival-nyc-2026">NO STATIC</a><a class="dj" href="/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026">Rafael</a><a class="dj" href="/tracklists/sidepiece-club-space-miami-2026">SIDEPIECE</a></div>
   </div>
   <div class="ev hot">
     <div class="rank">03</div>
-    <h3>Miss This <small><a href="/artists/volkoder">Volkoder</a></small></h3>
-    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
-    <a class="go" href="https://open.spotify.com/track/5qfgjTQSIKyQR4ZHE6bkn4" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 25+ dj sets</span><span class="pill up">up from 20+</span><a class="via" href="https://songstats.com/track/sgbp94na" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Pacha <small><a href="/artists/zaro">ZARO</a></small></h3>
+    <div class="where"><a href="/labels/magnifik-music">Magnifik Music</a></div>
+    <a class="go" href="https://open.spotify.com/track/5QuiMSE8sWvGQ60RxUSvET" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 7 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ajna-b2b-samm-voodoo-village-2026">Ajna</a><a class="dj" href="/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza">Bruno Be</a><a class="dj" href="/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026">HUGEL</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Reznik</a><a class="dj" href="/tracklists/samm-be-shelter-amsterdam-2026">Samm</a><a class="dj" href="/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza">Vintage Culture</a><a class="dj" href="/tracklists/vinter-la-fabrica-cordoba-argentina-2026">Vinter</a></div>
   </div>
   <div class="ev">
     <div class="rank">04</div>
-    <h3>Want To Know <small><a href="/artists/rooleh">Rooléh</a></small></h3>
-    <div class="where">Atlantic Records UK</div>
-    <a class="go" href="https://open.spotify.com/track/3hvH3Ecc4NCvUhX9hMwXlo" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 75+ dj sets</span><span class="pill up">up from 50+</span><a class="via" href="https://songstats.com/track/69ck7fdi" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Landlords Nightmare <small><a href="/artists/camelphat">CamelPhat</a></small></h3>
+    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
+    <a class="go" href="https://open.spotify.com/track/3WkdjUhq7DCqvtanW7TjSg" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 6 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026">Adam Ten</a><a class="dj" href="/tracklists/genesi-knockdown-center-new-york-2026">GENESI</a><a class="dj" href="/tracklists/no-static-experts-only-festival-nyc-2026">NO STATIC</a><a class="dj" href="/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026">Solomun</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-11">Sonora</a><a class="dj" href="/tracklists/vintage-culture-affairs-157">Vintage Culture</a></div>
   </div>
   <div class="ev">
     <div class="rank">05</div>
-    <h3>Talking Slow <small>Bontan</small></h3>
-    <div class="where"><a href="/labels/hot-creations">Hot Creations</a></div>
-    <div class="pills"><span class="pill">in 40+ dj sets</span><span class="pill up">up from 30+</span><a class="via" href="https://songstats.com/track/ecjm357d" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Talk To You <small><a href="/artists/anotr">ANOTR</a> ft. 54 Ultra</small></h3>
+    <div class="where">No Art</div>
+    <a class="go" href="https://open.spotify.com/track/0kl6Ozan3fuUdCl6TlB15v" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 6 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026">Chris Lake</a><a class="dj" href="/tracklists/claptone-thuishaven-amsterdam-2026">Claptone</a><a class="dj" href="/tracklists/cloonee-live-at-red-rocks">Cloonee</a><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026">FISHER</a><a class="dj" href="/tracklists/vintage-culture-warung-beach-club-closing-2026">Vintage Culture</a></div>
   </div>
   <div class="ev">
     <div class="rank">06</div>
-    <h3>Great <small><a href="/artists/volkoder">Volkoder</a></small></h3>
-    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
-    <a class="go" href="https://open.spotify.com/track/4ZJjOEQLYmIPgsMBhl9a1l" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 30+ dj sets</span><span class="pill up">up from 25+</span><a class="via" href="https://songstats.com/track/od5zxift" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Whisper To Me (Assaf Michael &amp; Reef Kopel Edit) <small>Jimi Jules &amp; Modern Tales</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 6 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026">Adam Ten</a><a class="dj" href="/tracklists/gudfella-terms-conditions-hacienda-viborillas-queretaro-2026">GUDFELLA</a><a class="dj" href="/tracklists/no-static-experts-only-festival-nyc-2026">NO STATIC</a><a class="dj" href="/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026">Peace Control</a><a class="dj" href="/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026">Rafael</a><a class="dj" href="/tracklists/yamagucci-the-terrace-club-space-miami-2026">Yamagucci</a></div>
   </div>
   <div class="ev">
     <div class="rank">07</div>
-    <h3>You Are In My System - Bask Day By Day Remix <small>Kerri Chandler, <a href="/artists/dennis-quin">Dennis Quin</a>, Bask, Troy Denari</small></h3>
-    <div class="where">Kaoz Theory</div>
-    <a class="go" href="https://open.spotify.com/track/6Gyvj5TrftjOaNO0x8Y6Zy" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 25+ dj sets</span><span class="pill up">up from 20+</span><a class="via" href="https://songstats.com/track/ehgqxc3k" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Panteras <small>Carloh &amp; <a href="/artists/reboot">Reboot</a></small></h3>
+    <div class="where">Cécille Records</div>
+    <a class="go" href="https://open.spotify.com/track/4DbMsA1xfyIJ1aDeoaw0fa" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 6 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ajna-b2b-samm-voodoo-village-2026">Ajna</a><a class="dj" href="/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026">Mochakk</a><a class="dj" href="/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026">Peace Control</a><a class="dj" href="/tracklists/ajna-b2b-samm-voodoo-village-2026">Samm</a><a class="dj" href="/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026">Seth Troxler</a><a class="dj" href="/tracklists/yamagucci-friends-la-2026-strange-house">Yamagucci</a></div>
   </div>
   <div class="ev">
     <div class="rank">08</div>
-    <h3>Tell You Why <small>Vlad, Route 94, <a href="/artists/mason-collective">Mason Collective</a></small></h3>
-    <div class="where"><a href="/labels/defected">Defected</a></div>
-    <a class="go" href="https://open.spotify.com/track/00yg4F2H3joRtA2ptT3fwI" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 40+ dj sets</span><span class="pill up">up from 30+</span><a class="via" href="https://songstats.com/track/kjizghem" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>I Belong To You (Verso Maccabi Edit) <small>Lenny Kravitz</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 5 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026">CamelPhat</a><a class="dj" href="/tracklists/gabss-the-terrace-club-space-miami-2026">GABSS</a><a class="dj" href="/tracklists/gudfella-the-concourse-project-austin-2026">GUDFELLA</a><a class="dj" href="/tracklists/rafael-cheetah-print-showcase-lost-beach-club-montanita-2026">Rafael</a><a class="dj" href="/tracklists/tom-collins-pink-mammoth-burning-man-2026">Tom &amp; Collins</a></div>
   </div>
   <div class="ev">
     <div class="rank">09</div>
-    <h3>Deep Dive <small><a href="/artists/devault">Devault</a>, Amanda Cy</small></h3>
-    <div class="where"><a href="/labels/experts-only">Experts Only</a></div>
-    <div class="pills"><span class="pill">in 20+ dj sets</span><span class="pill up">up from 15+</span><a class="via" href="https://songstats.com/track/zcpy64an" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Discombobulated <small>TB-203</small></h3>
+    <div class="where"><a href="/labels/slacker-85">SLACKER 85</a></div>
+    <a class="go" href="https://open.spotify.com/track/2Ll6gBvEOvytlQc1d7N6Hu" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 5 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ame-dj-circoloco-dc-10-ibiza-2026">Âme DJ</a><a class="dj" href="/tracklists/me-vs-rampa-circoloco-dc-10-ibiza-2026">&amp;ME</a><a class="dj" href="/tracklists/me-vs-rampa-circoloco-dc-10-ibiza-2026">Rampa</a><a class="dj" href="/tracklists/seth-troxler-nova-stage-kappa-futurfestival-turin-2026">Seth Troxler</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-11">Sonora</a></div>
   </div>
   <div class="ev">
     <div class="rank">10</div>
-    <h3>Burn Me Down <small>Jamek Ortega, <a href="/artists/luch">Luch</a></small></h3>
-    <div class="where">Places &amp; Spaces</div>
-    <a class="go" href="https://open.spotify.com/track/56xw1tdkoN3xeGvessiHqb" target="_blank" rel="noopener">listen →</a>
-    <div class="pills"><span class="pill">in 20+ dj sets</span><span class="pill up">up from 15+</span><a class="via" href="https://songstats.com/track/8kejvldz" target="_blank" rel="noopener">via songstats</a></div>
+    <h3>Flashing Lights <small><a href="/artists/trace">Trace</a>, Disla &amp; Danis</small></h3>
+    <div class="where">Lapsus Music</div>
+    <a class="go" href="https://open.spotify.com/track/6T43o0Jt5xqTz78j5XVhg7" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 5 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/acraze-paradox-radio-084">ACRAZE</a><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/hugel-make-the-girls-dance-on-the-beach-art-basel-miami-2026">HUGEL</a><a class="dj" href="/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026">Max Styler</a><a class="dj" href="/tracklists/sidepiece-club-space-miami-2026">SIDEPIECE</a></div>
   </div>
+  <div class="ev">
+    <div class="rank">11</div>
+    <h3>Put It Down <small><a href="/artists/adam-ten">Adam Ten</a> &amp; <a href="/artists/viot">Viot</a></small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 5 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-mixmag-lab-london">CamelPhat</a><a class="dj" href="/tracklists/jord-club-space-miami-2026">JØRD</a><a class="dj" href="/tracklists/rafael-cheetah-print-showcase-lost-beach-club-montanita-2026">Rafael</a><a class="dj" href="/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set">Vintage Culture</a><a class="dj" href="/tracklists/vinter-la-fabrica-cordoba-argentina-2026">Vinter</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">12</div>
+    <h3>Who Loves The Sun (Luch Remix) <small>Nu ft. Jo.Ke</small></h3>
+    <div class="where">Bar 25 Music</div>
+    <a class="go" href="https://open.spotify.com/track/1JrHF4m9tdRi3Nuc3eYxqn" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 5 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza">Bruno Be</a><a class="dj" href="/tracklists/mahmut-orhan-loveland-ade-theater-amsterdam-2026">Mahmut Orhan</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Reznik</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Samm (BE)</a><a class="dj" href="/tracklists/bruno-be-b2b-vintage-culture-festa-intro-2026-fortaleza">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">13</div>
+    <h3>Keep Workin' <small><a href="/artists/adam-ten">Adam Ten</a> &amp; <a href="/artists/yamagucci">Yamagucci</a></small></h3>
+    <div class="where">Rekids</div>
+    <a class="go" href="https://open.spotify.com/track/5NJe4tTqytnpRDEZAEzZzw" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026">CamelPhat</a><a class="dj" href="/tracklists/gudfella-the-concourse-project-austin-2026">GUDFELLA</a><a class="dj" href="/tracklists/jord-club-space-miami-2026">JØRD</a><a class="dj" href="/tracklists/lp-giobbi-solomun-warm-up-los-angeles-2026">LP Giobbi</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">14</div>
+    <h3>My Life Is A Disco (In The Mix) <small>Mellizos &amp; Mix-Masters</small></h3>
+    <div class="where">High Fashion Music</div>
+    <a class="go" href="https://open.spotify.com/track/4QNEi4zAOm0FwfwJXLgp7s" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/hugel-reframe-outdoors-los-angeles-2026">HUGEL</a><a class="dj" href="/tracklists/layton-giordani-electric-island-toronto-2026">Layton Giordani</a><a class="dj" href="/tracklists/natasha-wax-birthday-party-community-2026">Natasha Wax</a><a class="dj" href="/tracklists/seth-troxler-nova-stage-kappa-futurfestival-turin-2026">Seth Troxler</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">15</div>
+    <h3>Pump Up The Jam (AYYBO Edit) <small><a href="/artists/technotronic">Technotronic</a></small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://soundcloud.com/ayybo/pump-up-the-jam-ayybo-edit" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026">Chris Lake</a><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/fisher-chris-lake-under-construction-head-trip-indio-2026">FISHER</a><a class="dj" href="/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026">Rafael</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">16</div>
+    <h3>Put Up Your Hands <small><a href="/artists/deomid">Deomid</a></small></h3>
+    <div class="where">Diynamic Music</div>
+    <a class="go" href="https://open.spotify.com/track/05BsBK4EG1yakbUamQwNI0" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-ironworks-london-2026">CamelPhat</a><a class="dj" href="/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026">Solomun</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-11">Sonora</a><a class="dj" href="/tracklists/vintage-culture-affairs-pacha-new-york-2026">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">17</div>
+    <h3>Feel The Power <small>IDEMI</small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://open.spotify.com/track/15H4AkVcMFNG5CFTjxwIB2" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/acraze-paradox-radio-086">ACRAZE</a><a class="dj" href="/tracklists/dombresky-process-radio-129">Dombresky</a><a class="dj" href="/tracklists/oliver-heldens-heldeep-radio-647">Oliver Heldens</a><a class="dj" href="/tracklists/tiesto-prismatic-046">Tiësto</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">18</div>
+    <h3>Free Your Mind <small><a href="/artists/prospa">Prospa</a> &amp; <a href="/artists/cloonee">Cloonee</a></small></h3>
+    <div class="where">CircoLoco Records</div>
+    <a class="go" href="https://open.spotify.com/track/6TWbY1dq8eYtFiMiGdBlOa" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/chris-lake-los-angeles-historic-park-2026">Chris Lake</a><a class="dj" href="/tracklists/gordo-summer-mix-ibiza-2026">GORDO</a><a class="dj" href="/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026">Rafael</a><a class="dj" href="/tracklists/sam-divine-defected-radio-show-nye-special-2026">Sam Divine</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">19</div>
+    <h3>Get Messy <small><a href="/artists/mishell">Mishell</a> &amp; <a href="/artists/toni-b">Toni B</a></small></h3>
+    <div class="where"><a href="/labels/maccabi-house">Maccabi House</a></div>
+    <a class="go" href="https://open.spotify.com/track/6MtO1ovgogUUTK5C8EN3KZ" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026">CamelPhat</a><a class="dj" href="/tracklists/gabss-the-terrace-club-space-miami-2026">GABSS</a><a class="dj" href="/tracklists/tobehonest-splash-house-2026">TOBEHONEST</a><a class="dj" href="/tracklists/yamagucci-friends-la-2026-strange-house">Yamagucci</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">20</div>
+    <h3>Heart Moves <small>REBRN</small></h3>
+    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
+    <a class="go" href="https://open.spotify.com/track/13hAF508C16rubwkXF0iBe" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-ironworks-london-2026">CamelPhat</a><a class="dj" href="/tracklists/solomun-voyager-stage-kappa-futurfestival-parco-dora-turin-2026">Solomun</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-13">Sonora</a><a class="dj" href="/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026">Volkoder</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">21</div>
+    <h3>Let Me House U <small><a href="/artists/n-o-y">N.O.Y</a> &amp; Jackie</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026">Adam Ten</a><a class="dj" href="/tracklists/rafael-norish-fm">Rafael</a><a class="dj" href="/tracklists/tobehonest-splash-house-2026">TOBEHONEST</a><a class="dj" href="/tracklists/yamagucci-the-terrace-club-space-miami-2026">Yamagucci</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">22</div>
+    <h3>Shut Up (Mishell &amp; Mosko Edit) <small>Black Eyed Peas</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ayybo-lollapalooza-chicago-2026">AYYBO</a><a class="dj" href="/tracklists/no-static-experts-only-festival-nyc-2026">NO STATIC</a><a class="dj" href="/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set">Vintage Culture</a><a class="dj" href="/tracklists/yamagucci-friends-la-2026-strange-house">Yamagucci</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">23</div>
+    <h3>Want To Know <small><a href="/artists/rooleh">Rooléh</a></small></h3>
+    <div class="where">Atlantic Records UK</div>
+    <a class="go" href="https://open.spotify.com/track/3hvH3Ecc4NCvUhX9hMwXlo" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-ironworks-london-2026">CamelPhat</a><a class="dj" href="/tracklists/chasewest-crssd-festival-fall-san-diego-2026">ChaseWest</a><a class="dj" href="/tracklists/tom-collins-pink-mammoth-burning-man-2026">Tom &amp; Collins</a><a class="dj" href="/tracklists/vinter-la-fabrica-cordoba-argentina-2026">Vinter</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">24</div>
+    <h3>Woop Woop <small><a href="/artists/space-motion">Space Motion</a></small></h3>
+    <div class="where"><a href="/labels/diynamic">Diynamic</a></div>
+    <a class="go" href="https://open.spotify.com/track/6ZANC8pf6BWj5riTyk2eYc" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/max-styler-portola-music-festival-2026">Max Styler</a><a class="dj" href="/tracklists/pete-tong-b2b-vintage-culture-starlight-festival-great-pyramids-of-giz">Pete Tong</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-12">Sonora</a><a class="dj" href="/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">25</div>
+    <h3>Celebration (Antdot &amp; Maz Edit) <small>Supermini &amp; Frankie Romano</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/ben-sterling-b2b-seth-troxler-head-trip-indio-2026">Ben Sterling</a><a class="dj" href="/tracklists/jackie-it-messy-sessions-x-norish-fm">Jackie (IT)</a><a class="dj" href="/tracklists/ben-sterling-b2b-seth-troxler-head-trip-indio-2026">Seth Troxler</a><a class="dj" href="/tracklists/vintage-culture-affairs-pacha-new-york-2026">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">26</div>
+    <h3>Doin' It All For The Culture <small><a href="/artists/luch">Luch</a></small></h3>
+    <div class="where">Human By Default</div>
+    <a class="go" href="https://open.spotify.com/track/40fHcs9WzWosKvLO0dq3O8" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/lee-burridge-robot-heart-burning-man-2026">Lee Burridge</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Reznik</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Samm (BE)</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">27</div>
+    <h3>Kingston Groove (Cassimm Remix) <small><a href="/artists/nico-de-andrea">Nico de Andrea</a> &amp; Baron (FR) ft. D-Prezzy</small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://open.spotify.com/track/5mV3SAs5u4pBxVU7dyFoXp" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/daniel-dash-play-and-tonic-radio-show-121">Daniel Dash</a><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Franky Rizardo</a><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Michael Bibi</a><a class="dj" href="/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026">Peace Control</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">28</div>
+    <h3>Sun is Shining (Lovelee Dae) <small>Tommy Phillips</small></h3>
+    <div class="where">Safelight Records</div>
+    <a class="go" href="https://open.spotify.com/track/4BnF9lzg2f7kc7wxydPhby" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/joseph-capriati-3-5-hour-dj-set-live-from-metamorfosi-at-amnesia-ibiza">Joseph Capriati</a><a class="dj" href="/tracklists/max-dean-b2b-luke-dean-kappa-futurfestival-turin-2026">Luke Dean</a><a class="dj" href="/tracklists/max-dean-b2b-luke-dean-kappa-futurfestival-turin-2026">Max Dean</a><a class="dj" href="/tracklists/samm-be-shelter-amsterdam-2026">Samm (BE)</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">29</div>
+    <h3>The 11th Hour <small><a href="/artists/brunello">Brunello</a> &amp; Celia Babini</small></h3>
+    <div class="where">Mellow Circus Records</div>
+    <a class="go" href="https://open.spotify.com/track/5rsbEsAcHDNMS6HmWKvZ4m" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/dox-majahuitas-puerto-vallarta-2026">DOX</a><a class="dj" href="/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026">Mochakk</a><a class="dj" href="/tracklists/seth-troxler-vs-mochakk-circoloco-dc-10-ibiza-2026">Seth Troxler</a><a class="dj" href="/tracklists/yamagucci-friends-la-2026-strange-house">Yamagucci</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">30</div>
+    <h3>Unusual Concepts <small>Maxim Lany &amp; Guychu</small></h3>
+    <div class="where"><a href="/labels/magnifik-music">Magnifik Music</a></div>
+    <a class="go" href="https://open.spotify.com/track/4DGPNfcKiXAE3XL8jbpFve" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Adriatique</a><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Cloonee</a><a class="dj" href="/tracklists/dox-majahuitas-puerto-vallarta-2026">DOX</a><a class="dj" href="/tracklists/vintage-culture-affairs-157">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">31</div>
+    <h3>You Don't Know Me (feat. Duane Harden) <small><a href="/artists/armand-van-helden">Armand Van Helden</a></small></h3>
+    <div class="where">London Records</div>
+    <a class="go" href="https://open.spotify.com/track/7BpyfQEmvi0sUmOq29plEE" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Adriatique</a><a class="dj" href="/tracklists/beave-love-to-be-arts-club-liverpool-2026">Beave</a><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Cloonee</a><a class="dj" href="/tracklists/joseph-capriati-3-5-hour-dj-set-live-from-metamorfosi-at-amnesia-ibiza">Joseph Capriati</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">32</div>
+    <h3>Give It To Me <small>Lychon</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Adriatique</a><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Cloonee</a><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Franky Rizardo</a><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Michael Bibi</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">33</div>
+    <h3>I Want Your Soul <small><a href="/artists/armand-van-helden">Armand van Helden</a></small></h3>
+    <div class="where">Ultra</div>
+    <a class="go" href="https://open.spotify.com/track/0hMX0WnzLZrFOxcAzb0GdW" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Adriatique</a><a class="dj" href="/tracklists/cloonee-b2b-adriatique-ade-afterparty-the-loft-2026">Cloonee</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Reznik</a><a class="dj" href="/tracklists/reznik-samm-wecandance-beachfestival">Samm (BE)</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">34</div>
+    <h3>This Jam Is Fresh <small><a href="/artists/sidney-charles">Sidney Charles</a></small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 4 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/job-de-jong-b2b-locky-thuishaven-amsterdam-2026">Job de Jong</a><a class="dj" href="/tracklists/job-de-jong-b2b-locky-thuishaven-amsterdam-2026">Locky</a><a class="dj" href="/tracklists/max-dean-b2b-luke-dean-kappa-futurfestival-turin-2026">Luke Dean</a><a class="dj" href="/tracklists/max-dean-b2b-luke-dean-kappa-futurfestival-turin-2026">Max Dean</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">35</div>
+    <h3>Baby Do You Wanna Bump <small><a href="/artists/jord">JØRD</a></small></h3>
+    <div class="where"><a href="/labels/affairs">Affairs</a></div>
+    <a class="go" href="https://open.spotify.com/track/6dL7IcJKZsMk2ClvsW65GX" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026">CamelPhat</a><a class="dj" href="/tracklists/dedro-live-sound-nightclub-los-angeles">DEDRO</a><a class="dj" href="/tracklists/vintage-culture-warung-beach-club-closing-2026">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">36</div>
+    <h3>Blow Ya Mind <small>Beave &amp; TYGE x Lock n Load</small></h3>
+    <div class="where">Armada</div>
+    <a class="go" href="https://open.spotify.com/track/725qN8zkQD5CvY46LNlYOb" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/acraze-paradox-radio-086">ACRAZE</a><a class="dj" href="/tracklists/dombresky-process-radio-129">Dombresky</a><a class="dj" href="/tracklists/vintage-culture-the-terrace-club-space-miami-5h-sunrise-set">Vintage Culture</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">37</div>
+    <h3>Help <small><a href="/artists/tobehonest">TOBEHONEST</a></small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://open.spotify.com/track/1QAv5mHFk1U9WJgxSVT0wH" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/acraze-paradox-radio-085">ACRAZE</a><a class="dj" href="/tracklists/essel-toolroom-radio-ep870">ESSEL</a><a class="dj" href="/tracklists/no-static-experts-only-radio-068">NO STATIC</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">38</div>
+    <h3>So Fly <small><a href="/artists/ruze">Ruze</a>, Kid Enigma &amp; Riton</small></h3>
+    <div class="where">Ministry of Sound Recordings</div>
+    <a class="go" href="https://open.spotify.com/track/6IQ6Ybxf0hzzcmGpmfhDS7" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/acraze-paradox-radio-085">ACRAZE</a><a class="dj" href="/tracklists/dombresky-process-radio-129">Dombresky</a><a class="dj" href="/tracklists/sidepiece-club-space-miami-2026">SIDEPIECE</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">39</div>
+    <h3>Acid All Night <small><a href="/artists/fancy-inc">Fancy Inc</a> &amp; <a href="/artists/knorst">Knorst</a></small></h3>
+    <div class="where"><a href="/labels/nu-moda">Nu Moda</a></div>
+    <a class="go" href="https://open.spotify.com/track/1u44zorhtLVHDGzgl7XT2m" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-ironworks-london-2026">CamelPhat</a><a class="dj" href="/tracklists/max-styler-portola-music-festival-2026">Max Styler</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-13">Sonora</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">40</div>
+    <h3>AY MAMÁ! <small><a href="/artists/jord">JØRD</a> &amp; Firty Darry</small></h3>
+    <div class="where"></div>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/no-static-experts-only-festival-nyc-2026">NO STATIC</a><a class="dj" href="/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026">Rafael</a><a class="dj" href="/tracklists/tom-collins-pink-mammoth-burning-man-2026">Tom &amp; Collins</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">41</div>
+    <h3>Be Like You <small><a href="/artists/jord">JORD</a> &amp; <a href="/artists/dodi">Dodi</a></small></h3>
+    <div class="where"><a href="/labels/in-rotation">IN / ROTATION</a></div>
+    <a class="go" href="https://open.spotify.com/track/70uF3LB1l5dNQNderUw7wx" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/amour-propre-long-feng-burning-man-2026">Amour Propre</a><a class="dj" href="/tracklists/rafael-cheetah-print-showcase-lost-beach-club-montanita-2026">Rafael</a><a class="dj" href="/tracklists/yamagucci-friends-la-2026-strange-house">Yamagucci</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">42</div>
+    <h3>Brickell <small><a href="/artists/kashovski">Kashovski</a> &amp; <a href="/artists/zaro">ZARO</a></small></h3>
+    <div class="where">Gozar Records</div>
+    <a class="go" href="https://open.spotify.com/track/3JzhzyUl00wqzkvB5ruawj" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/essel-toolroom-radio-ep870">ESSEL</a><a class="dj" href="/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026">Peace Control</a><a class="dj" href="/tracklists/vinter-la-fabrica-cordoba-argentina-2026">Vinter</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">43</div>
+    <h3>Cardio <small><a href="/artists/viot">Viot</a></small></h3>
+    <div class="where"><a href="/labels/nu-moda">Nu Moda</a></div>
+    <a class="go" href="https://open.spotify.com/track/3sCdCkVglGCFx5ZtOjS4wC" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026">Max Styler</a><a class="dj" href="/tracklists/sidepiece-club-space-miami-2026">SIDEPIECE</a><a class="dj" href="/tracklists/tobehonest-splash-house-2026">TOBEHONEST</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">44</div>
+    <h3>Chase The 80's <small><a href="/artists/ugo-banchi">Ugo Banchi</a></small></h3>
+    <div class="where">Diynamic Music</div>
+    <a class="go" href="https://open.spotify.com/track/47RSRxsYj3DNZKiq76DA5O" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/camelphat-audio-obscura-at-the-loft-amsterdam-2026">CamelPhat</a><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/max-styler-nu-moda-gallagher-square-san-diego-2026">Max Styler</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">45</div>
+    <h3>DANGER DANGER <small><a href="/artists/dom-dolla">Dom Dolla</a>, <a href="/artists/solomun">Solomun</a> &amp; Skepta</small></h3>
+    <div class="where">Three Six Zero Recordings</div>
+    <a class="go" href="https://open.spotify.com/track/49fqtR2gcZXvJRQNbwrGkU" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/genesi-knockdown-center-new-york-2026">GENESI</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-12">Sonora</a><a class="dj" href="/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026">Volkoder</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">46</div>
+    <h3>Disco Rally <small>ANATTA</small></h3>
+    <div class="where">Lapsus Music</div>
+    <a class="go" href="https://open.spotify.com/track/6MDZKTIdM80TCNAtI5pPoF" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/dansyn-sound-nightclub-los-angeles-2026">Dansyn</a><a class="dj" href="/tracklists/kevin-mckay-gu-radio-week-47">Kevin McKay</a><a class="dj" href="/tracklists/sam-divine-defected-radio-show-nye-special-2026">Sam Divine</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">47</div>
+    <h3>Freak <small><a href="/artists/dansyn">Dansyn</a> &amp; <a href="/artists/sam-collins">Sam Collins</a></small></h3>
+    <div class="where">Armada Music</div>
+    <a class="go" href="https://open.spotify.com/track/7akMS4xGza1nzFDYPXclk9" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/roddy-lima-arca-sao-paulo-2026">Roddy Lima</a><a class="dj" href="/tracklists/sonora-dj-mix-episode-13">Sonora</a><a class="dj" href="/tracklists/volkoder-oasis-open-air-elements-club-buenos-aires-2026">Volkoder</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">48</div>
+    <h3>Free Bird (Mich &amp; Soda Edit) <small>Jimi Jules</small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://soundcloud.com/itsmichmusic/jimi-jules-free-bird-mich-2" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/adam-ten-sunset-brunch-electronik-barcelona-2026">Adam Ten</a><a class="dj" href="/tracklists/dox-majahuitas-puerto-vallarta-2026">DOX</a><a class="dj" href="/tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026">Rafael</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">49</div>
+    <h3>Funky Feeling <small>Simes</small></h3>
+    <div class="where"></div>
+    <a class="go" href="https://open.spotify.com/track/3e9nqr6iW1wcYlOSkiDp1r" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Franky Rizardo</a><a class="dj" href="/tracklists/kevin-mckay-roast-electrowerkz-london-2026">Kevin McKay</a><a class="dj" href="/tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026">Michael Bibi</a></div>
+  </div>
+  <div class="ev">
+    <div class="rank">50</div>
+    <h3>Ghost Dance <small><a href="/artists/brunello">Brunello</a> &amp; Vargas</small></h3>
+    <div class="where">Mellow Circus Records</div>
+    <a class="go" href="https://open.spotify.com/track/3x6CEyquRREaQ9ZBbBhrGe" target="_blank" rel="noopener">listen →</a>
+    <div class="pills"><span class="pill">played by 3 djs</span></div>
+    <div class="djs"><a class="dj" href="/tracklists/gabss-the-terrace-club-space-miami-2026">GABSS</a><a class="dj" href="/tracklists/peace-control-la-siesta-x-playa-padre-marbella-2026">Peace Control</a><a class="dj" href="/tracklists/rafael-la-siesta-x-playa-padre-marbella-2026">Rafael</a></div>
+  </div>
+<!-- support:end -->
 
   <div class="fix">spotted a wrong name or a track that shouldn't be here? <a href="https://www.instagram.com/groovesmaxxing/" target="_blank" rel="noopener">tell us on instagram</a> and we'll fix it asap 🤝</div>
 
-  <div class="method"><b>how this list is built:</b> <a href="https://songstats.com/" target="_blank" rel="noopener">songstats</a> counts how many different djs have played a track in a published set. we only show tracks we were already watching, only when that count crossed a tier in the last 7 days, and only the tier, never the exact number. no set lists and no dj names live here, go dig those yourself.</div>
+  <div class="method"><b>how this list is built:</b> every tracklist on this site is read, and a track moves up when another dj plays it. a dj playing their own record or remix doesn't count. a row still marked (?) doesn't count until the name is sure. some of these lists were posted by other people and still wait for our own audio check. one missing? <a href="/tracklists/">the tracklists</a> are where it starts.</div>
 
-  <footer>groovesmaxxing dj support · refreshed every friday · last refresh 1 jan 2027 · dj support data <a href="https://songstats.com/" target="_blank" rel="noopener">via songstats</a></footer>
+  <footer>groovesmaxxing dj support · counted again every time a tracklist goes up · last refresh 2 jan 2027</footer>
 </div>
 <script src="/gmx-motion.js?v=4" defer></script>
 <script src="/gmx-hubs.js?v=1" defer></script>
