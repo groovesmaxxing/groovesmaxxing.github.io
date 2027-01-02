@@ -14,3 +14,28 @@
 /t/rafael-bm26/ /tracklists/rafael-sunrise-set-nova-heaven-x-eden-x-favela-burning-man-2026 301
 /t/bibi-franky-bm26 /tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026 301
 /t/bibi-franky-bm26/ /tracklists/michael-bibi-b2b-franky-rizardo-maxa-x-robot-heart-burning-man-2026 301
+# doors: one short address per platform, each shows /fresh and keeps its own name in the address bar (200, not 301).
+# the visit counter keeps the path and drops everything after the ?, so the path is the only tag it can count.
+# the names are the source labels fresh.html writes on a sign-up: a new door needs its name in that list too.
+/ig /fresh 200
+/igstory /fresh 200
+/igdm /fresh 200
+/yt /fresh 200
+/tt /fresh 200
+/x /fresh 200
+/sc /fresh 200
+/th /fresh 200
+/fb /fresh 200
+/bc /fresh 200
+/kofi /fresh 200
+/ig/ /ig 301
+/igstory/ /igstory 301
+/igdm/ /igdm 301
+/yt/ /yt 301
+/tt/ /tt 301
+/x/ /x 301
+/sc/ /sc 301
+/th/ /th 301
+/fb/ /fb 301
+/bc/ /bc 301
+/kofi/ /kofi 301
