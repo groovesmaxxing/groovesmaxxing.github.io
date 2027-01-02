@@ -1,6 +1,20 @@
 {
- "generated": "2027-01-02T02:38:10Z",
+ "generated": "2027-01-02T10:10:55Z",
  "events": [
+  {
+   "at": "2027-01-02T10:10:55Z",
+   "what": "recognizer",
+   "from": "down",
+   "to": "up",
+   "detail": "514 ms"
+  },
+  {
+   "at": "2027-01-02T10:10:55Z",
+   "what": "site watch",
+   "from": "down",
+   "to": "ok",
+   "detail": "recognizer up"
+  },
   {
    "at": "2027-01-02T02:38:10Z",
    "what": "recognizer",
