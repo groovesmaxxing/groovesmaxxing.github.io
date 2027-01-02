@@ -1,62 +1,8 @@
 {
-"generated": "2027-01-01T17:34:13+00:00",
+"generated": "2027-01-02T16:24:05+00:00",
 "artist_count": 705,
-"artists_with_events": 103,
+"artists_with_events": 101,
 "events": [
-{
-"date": "2027-01-01",
-"event": "AYYBO - Ages 21+",
-"venue": "1015 Folsom",
-"city": "San Francisco",
-"region": "CA",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA70__",
-"artist": "AYYBO"
-},
-{
-"date": "2027-01-01",
-"event": "Beltran - Ages 21+",
-"venue": "Pier 48",
-"city": "San Francisco",
-"region": "CA",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb7P",
-"artist": "Beltran"
-},
-{
-"date": "2027-01-01",
-"event": "Insomniac Presents: Fisher (18+)",
-"venue": "WAMU Theater",
-"city": "Seattle",
-"region": "WA",
-"url": "https://www.ticketmaster.com/insomniac-presents-fisher-18-seattle-washington-01-01-2027/event/0F0065559F599F04",
-"artist": "FISHER"
-},
-{
-"date": "2027-01-01",
-"event": "GORGON CITY",
-"venue": "REBEL",
-"city": "Toronto",
-"region": "ON",
-"url": "https://www.ticketweb.ca/event/gorgon-city-rebel-tickets/15085653",
-"artist": "Gorgon City"
-},
-{
-"date": "2027-01-01",
-"event": "Max Dean b2b Luke Dean (18 and Over)",
-"venue": "SILO",
-"city": "Dallas",
-"region": "TX",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAekfZ",
-"artist": "Max Dean"
-},
-{
-"date": "2027-01-01",
-"event": "Wax Motif",
-"venue": "Nova SD",
-"city": "San Diego",
-"region": "CA",
-"url": "https://www.ticketweb.com/event/wax-motif-nova-sd-tickets/15086023",
-"artist": "WAX MOTIF"
-},
 {
 "date": "2027-01-02",
 "event": "D.O.D",
@@ -92,6 +38,15 @@
 "region": "DC",
 "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7sqA",
 "artist": "Polo & Pan"
+},
+{
+"date": "2027-01-02",
+"event": "Sofi Tukker - Ages 21+",
+"venue": "XS Nightclub at Wynn Las Vegas",
+"city": "Las Vegas",
+"region": "NV",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASx9",
+"artist": "SOFI TUKKER"
 },
 {
 "date": "2027-01-02",
@@ -230,6 +185,15 @@
 },
 {
 "date": "2027-01-16",
+"event": "Sofi Tukker - Ages 21+",
+"venue": "XS Nightclub at Wynn Las Vegas",
+"city": "Las Vegas",
+"region": "NV",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASxp",
+"artist": "SOFI TUKKER"
+},
+{
+"date": "2027-01-16",
 "event": "One Hit & Gustavo ft. Tobiahs",
 "venue": "ivy Sydney",
 "city": "Sydney",
@@ -299,6 +263,15 @@
 "region": "QC",
 "url": "https://www.ticketmaster.ca/infected-mushroom-montreal-quebec-01-22-2027/event/3100655DC04DC168",
 "artist": "Infected Mushroom"
+},
+{
+"date": "2027-01-22",
+"event": "Mau P - Ages 21+",
+"venue": "XS Nightclub at Wynn Las Vegas",
+"city": "Las Vegas",
+"region": "NV",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAASx4",
+"artist": "Mau P"
 },
 {
 "date": "2027-01-22",
