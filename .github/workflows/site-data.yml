@@ -21,8 +21,9 @@ jobs:
   build:
     if: github.actor != 'github-actions[bot]'
     # pinned, not ubuntu-latest: the label moved to 26.04 on 2026-11-16 and playwright 1.56.1 has no browser
-    # build for it. move this and the playwright version together
+    # build for it. move this and the version in install_browser.sh together
     runs-on: ubuntu-24.04
+    timeout-minutes: 30
     steps:
       # no token in the checkout's git config: npm, the playwright browser download and node all run before the
       # commit step, and only that step holds the push credential
@@ -39,14 +40,7 @@ jobs:
         run: bash .github/scripts/bot_gate.sh before
 
       - name: a browser for the share cards and the page check
-        run: |
-          npm install --no-save playwright@1.56.1
-          for i in 1 2 3; do
-            npx playwright install --with-deps chromium && exit 0
-            echo "::warning::browser install attempt $i failed, trying again in 20 s"
-            sleep 20
-          done
-          exit 1
+        run: bash .github/scripts/install_browser.sh
 
       - name: the derived files, share cards and security tags (site_data_build.sh)
         run: bash .github/scripts/site_data_build.sh
